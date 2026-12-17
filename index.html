@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edu-hub — Open Academic Library (1,000,000+ Goal)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f7ff;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --primary: #4f46e5;
+      --primary-dark: #3730a3;
+      --accent-teal: #0d9488;
+      --accent-coral: #f97316;
+      --accent-pink: #ec4899;
+      --accent-amber: #f59e0b;
+      --accent-sky: #0284c7;
+      --shadow-sm: 0 4px 12px rgba(17, 24, 39, 0.05);
+      --shadow-md: 0 12px 30px rgba(79, 70, 229, 0.12);
+      --shadow-lg: 0 20px 50px rgba(17, 24, 39, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: "Outfit", system-ui, sans-serif;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #4f46e5, #ec4899);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 1.2rem;
+      box-shadow: 0 6px 14px rgba(79, 70, 229, 0.35);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--text);
+      color: #fff !important;
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      font-size: 0.88rem !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links a:not(.nav-cta) {
+        display: none;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 4rem 0 4.5rem;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(236, 72, 153, 0.18), transparent 38%),
+        radial-gradient(circle at 88% 15%, rgba(14, 165, 233, 0.22), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(245, 158, 11, 0.16), transparent 42%),
+        linear-gradient(180deg, #ffffff 0%, #f4f7ff 100%);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #eef2ff;
+      color: var(--primary);
+      border: 1px solid #c7d2fe;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.35rem, 5.2vw, 3.7rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #4f46e5 0%, #ec4899 52%, #f97316 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      margin: 0 0 2rem;
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 56ch;
+    }
+
+    @media (max-width: 880px) {
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    /* Search Bar in Hero */
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      padding: 0.45rem 0.45rem 0.45rem 1.15rem;
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(79, 70, 229, 0.14);
+      max-width: 560px;
+      gap: 0.6rem;
+    }
+
+    @media (max-width: 880px) {
+      .search-box {
+        margin: 0 auto;
+      }
+    }
+
+    .search-box input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      font-family: inherit;
+      color: var(--text);
+      min-width: 0;
+    }
+
+    .search-btn {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: #fff;
+      border: none;
+      padding: 0.78rem 1.35rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+      white-space: nowrap;
+    }
+
+    .search-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(79, 70, 229, 0.35);
+    }
+
+    /* Hero Stats Card Stack */
+    .hero-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .stat-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 1.4rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      text-align: left;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-card.wide {
+      grid-column: span 2;
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #4f46e5 100%);
+      color: #fff;
+    }
+
+    .stat-emoji {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .stat-num {
+      font-family: "Outfit", sans-serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-label {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .stat-card.wide .stat-label {
+      color: #c7d2fe;
+    }
+
+    /* Section Headers */
+    .section {
+      padding: 3.5rem 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .section-head h2 {
+      margin: 0 0 0.3rem;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* Colorful Subject Cards */
+    .subject-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .subject-tile {
+      position: relative;
+      border: none;
+      border-radius: 20px;
+      padding: 1.35rem;
+      color: #fff;
+      text-align: left;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+      font-family: inherit;
+    }
+
+    .subject-tile:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .subject-tile.active {
+      outline: 4px solid #111827;
+      outline-offset: 2px;
+    }
+
+    .subject-tile .tile-icon {
+      font-size: 1.8rem;
+      margin-bottom: 0.65rem;
+      display: block;
+    }
+
+    .subject-tile .tile-title {
+      font-family: "Outfit", sans-serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+      display: block;
+    }
+
+    .subject-tile .tile-count {
+      font-size: 0.82rem;
+      opacity: 0.9;
+      font-weight: 600;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 6px 14px rgba(79, 70, 229, 0.28);
+    }
+
+    /* Demo Banner when running on CodePen */
+    .preview-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: linear-gradient(90deg, #fffbeb, #fef3c7);
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      padding: 0.75rem 1rem;
+      border-radius: 14px;
+      margin-bottom: 1.25rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .preview-banner.show {
+      display: flex;
+    }
+
+    /* PDF Cards Grid */
+    .pdf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .pdf-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 1.4rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .pdf-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: var(--card-accent, var(--primary));
+    }
+
+    .pdf-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: #c7d2fe;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      color: var(--card-accent, var(--primary));
+      background: var(--card-soft, #eef2ff);
+    }
+
+    .pdf-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #dc2626;
+      background: #fee2e2;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+    }
+
+    .pdf-title {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 0.85rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .meta-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .btn-open {
+      text-decoration: none;
+      background: var(--text);
+      color: #fff;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 0.58rem 1rem;
+      border-radius: 10px;
+      transition: background 0.15s, transform 0.15s;
+      white-space: nowrap;
+    }
+
+    .btn-open:hover {
+      background: var(--card-accent, var(--primary));
+      transform: translateX(2px);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      background: #fff;
+      border: 2px dashed #cbd5e1;
+      border-radius: 20px;
+      padding: 3rem 1.5rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 2.5rem 0;
+      margin-top: 3rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-brand {
+      font-family: "Outfit", sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    footer a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-icon">📚</span>
+        Edu-hub
+      </a>
+      <div class="nav-links">
+        <a href="#subjects">Subjects</a>
+        <a href="#library">Library</a>
+        <a class="nav-cta" href="#library">Browse PDFs</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill-badge">🚀 Scaling Toward 1,000,000+ Documents &bull; Free &amp; Open</span>
+        <h1>
+          Learn faster with <span class="gradient-text">over a million study notes</span>
+        </h1>
+        <p>
+          Explore lecture notes, module overviews, and research PDFs across multiple disciplines—growing steadily toward over 1,000,000 documents with free, instant access.
+        </p>
+
+        <div class="search-box">
+          <span>🔍</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search macroeconomics, public health, stats..."
+            aria-label="Search PDFs"
+          />
+          <button class="search-btn" type="button" onclick="scrollToLibrary()">
+            Explore
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="stat-card wide">
+          <div class="stat-num" id="heroTotal">1,000,000+</div>
+          <div class="stat-label">Over 1 Million Academic PDFs &amp; Study Notes Target</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-emoji" style="background: #fce7f3; color: #db2777;">🗂️</div>
+          <div class="stat-num" id="heroSubjects">5</div>
+          <div class="stat-label">Subject Tracks</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-emoji" style="background: #ccfbf1; color: #0d9488;">⚡</div>
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free &amp; No Login</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="subjects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Browse by Subject</h2>
+            <p>Tap a colorful track below to filter the library instantly.</p>
+          </div>
+        </div>
+        <div id="subjectGrid" class="subject-grid"></div>
+      </div>
+    </section>
+
+    <section id="library" class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Featured Documents</h2>
+            <p id="statusText">Loading catalog...</p>
+          </div>
+        </div>
+
+        <div id="previewBanner" class="preview-banner">
+          <span>👀 CodePen preview mode: showing 6 sample items because <code>pdfs.json</code> is not in CodePen. In your repo, <code>pdfs.json</code> supplies the loaded document list.</span>
+        </div>
+
+        <div id="filterBar" class="filter-bar"></div>
+        <div id="pdfGrid" class="pdf-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Edu-hub</div>
+        <div style="font-size: 0.88rem; margin-top: 0.25rem;">
+          Open academic notes growing toward over 1,000,000 documents on GitHub Pages.
+        </div>
+      </div>
+      <div style="font-size: 0.88rem;">
+        <a href="#subjects">Subjects</a> &nbsp;&middot;&nbsp;
+        <a href="#library">Full Library</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PALETTES = [
+      { bg: "linear-gradient(135deg, #4f46e5, #7c3aed)", accent: "#4f46e5", soft: "#eef2ff", icon: "📊" },
+      { bg: "linear-gradient(135deg, #0d9488, #06b6d4)", accent: "#0d9488", soft: "#ccfbf1", icon: "🏥" },
+      { bg: "linear-gradient(135deg, #ec4899, #f43f5e)", accent: "#db2777", soft: "#fce7f3", icon: "🧬" },
+      { bg: "linear-gradient(135deg, #f97316, #f59e0b)", accent: "#ea580c", soft: "#ffedd5", icon: "🌍" },
+      { bg: "linear-gradient(135deg, #0284c7, #2563eb)", accent: "#0284c7", soft: "#e0f2fe", icon: "📘" }
+    ];
+
+    const SAMPLE_DATA = [
+      {
+        title: "Module Overview: Macroeconomic Stability & Policy Mix",
+        subject: "Business Finance Economics",
+        url: "pdfs/business-finance-economics/Module%20Overview-MacroEconomic%20stability.pdf"
+      },
+      {
+        title: "Public Health Epidemiology & Disease Surveillance Basics",
+        subject: "Public Health",
+        url: "#"
+      },
+      {
+        title: "Biostatistics Study Guide: Regression & Hypothesis Testing",
+        subject: "Research & Statistics",
+        url: "#"
+      },
+      {
+        title: "Health Economics: Financing Universal Care Systems",
+        subject: "Business Finance Economics",
+        url: "#"
+      },
+      {
+        title: "Environmental Health & Community Water Safety Manual",
+        subject: "Environmental Science",
+        url: "#"
+      },
+      {
+        title: "Global Health Policy & Institutional Governance Notes",
+        subject: "Public Health",
+        url: "#"
+      }
+    ];
+
+    const searchInput = document.getElementById("searchInput");
+    const subjectGrid = document.getElementById("subjectGrid");
+    const filterBar = document.getElementById("filterBar");
+    const pdfGrid = document.getElementById("pdfGrid");
+    const statusText = document.getElementById("statusText");
+    const previewBanner = document.getElementById("previewBanner");
+    const heroTotal = document.getElementById("heroTotal");
+    const heroSubjects = document.getElementById("heroSubjects");
+
+    let allItems = [];
+    let subjectStyles = {};
+    let activeSubject = "All";
+
+    function scrollToLibrary() {
+      document.getElementById("library").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function formatSubject(raw) {
+      if (!raw) return "General";
+      return String(raw)
+        .replace(/[-_]+/g, " ")
+        .replace(/\b\w/g, (c) => c.toUpperCase());
+    }
+
+    function normalizeRecord(entry) {
+      if (typeof entry === "string") {
+        const cleanPath = entry.replace(/^\/+/, "");
+        const parts = cleanPath.split("/");
+        const folder = parts.length > 2 ? parts[1] : "General";
+        const fileName = decodeURIComponent(parts[parts.length - 1] || cleanPath).replace(/\.pdf$/i, "");
+        return {
+          title: fileName.replace(/[-_]+/g, " "),
+          subject: formatSubject(folder),
+          url: cleanPath
+        };
+      }
+
+      const rawUrl = entry.url || entry.path || entry.file || "#";
+      const cleanUrl = rawUrl === "#" ? "#" : String(rawUrl).replace(/^\/+/, "");
+      const parts = cleanUrl.split("/");
+      const inferredSubject = entry.subject || entry.category || (parts.length > 2 ? parts[1] : "General");
+      const fallbackTitle = decodeURIComponent(parts[parts.length - 1] || "Document").replace(/\.pdf$/i, "");
+
+      return {
+        title: entry.title || entry.name || fallbackTitle,
+        subject: formatSubject(inferredSubject),
+        url: cleanUrl
+      };
+    }
+
+    function assignPalettes(subjects) {
+      subjects.forEach((subj, i) => {
+        subjectStyles[subj] = PALETTES[i % PALETTES.length];
+      });
+    }
+
+    function renderSubjects() {
+      const counts = {};
+      allItems.forEach((item) => {
+        counts[item.subject] = (counts[item.subject] || 0) + 1;
+      });
+      const subjects = Object.keys(counts);
+      assignPalettes(subjects);
+
+      heroSubjects.textContent = subjects.length;
+
+      subjectGrid.innerHTML = "";
+      subjects.forEach((subj) => {
+        const p = subjectStyles[subj];
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "subject-tile" + (activeSubject === subj ? " active" : "");
+        btn.style.background = p.bg;
+        btn.innerHTML = `
+          <span class="tile-icon">${p.icon}</span>
+          <span class="tile-title">${subj}</span>
+          <span class="tile-count">${counts[subj]} ${counts[subj] === 1 ? "document" : "documents"}</span>
+        `;
+        btn.addEventListener("click", () => {
+          activeSubject = activeSubject === subj ? "All" : subj;
+          renderSubjects();
+          renderFilters();
+          renderList();
+          scrollToLibrary();
+        });
+        subjectGrid.appendChild(btn);
+      });
+    }
+
+    function renderFilters() {
+      const subjects = ["All", ...new Set(allItems.map((i) => i.subject))];
+      filterBar.innerHTML = "";
+      subjects.forEach((subj) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "filter-pill" + (activeSubject === subj ? " active" : "");
+        btn.textContent = subj;
+        btn.addEventListener("click", () => {
+          activeSubject = subj;
+          renderSubjects();
+          renderFilters();
+          renderList();
+        });
+        filterBar.appendChild(btn);
+      });
+    }
+
+    function renderList() {
+      const query = searchInput.value.trim().toLowerCase();
+      const filtered = allItems.filter((item) => {
+        const matchSubj = activeSubject === "All" || item.subject === activeSubject;
+        const matchQuery =
+          !query ||
+          item.title.toLowerCase().includes(query) ||
+          item.subject.toLowerCase().includes(query);
+        return matchSubj && matchQuery;
+      });
+
+      statusText.textContent = `Showing ${filtered.length} of ${allItems.length} documents in catalog`;
+      pdfGrid.innerHTML = "";
+
+      if (filtered.length === 0) {
+        pdfGrid.innerHTML = `
+          <div class="empty-state">
+            <h3>No matching documents found</h3>
+            <p>Try a different keyword or select "All" above to see everything.</p>
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach((item) => {
+        const p = subjectStyles[item.subject] || PALETTES[0];
+        const card = document.createElement("article");
+        card.className = "pdf-card";
+        card.style.setProperty("--card-accent", p.accent);
+        card.style.setProperty("--card-soft", p.soft);
+
+        const href = item.url === "#" ? "#library" : encodeURI(item.url);
+        const target = item.url === "#" ? "" : `target="_blank" rel="noopener"`;
+
+        card.innerHTML = `
+          <div>
+            <div class="card-top">
+              <span class="tag">${item.subject}</span>
+              <span class="pdf-badge">PDF</span>
+            </div>
+            <h3 class="pdf-title">${item.title}</h3>
+          </div>
+          <div class="card-footer">
+            <span class="meta-note">Free download</span>
+            <a class="btn-open" href="${href}" ${target}>Open PDF →</a>
+          </div>
+        `;
+        pdfGrid.appendChild(card);
+      });
+    }
+
+    async function init() {
+      heroTotal.textContent = "1,000,000+";
+      try {
+        const res = await fetch("pdfs.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("Missing pdfs.json");
+        const data = await res.json();
+        const rawList = Array.isArray(data) ? data : (data.pdfs || data.files || data.items || []);
+        allItems = rawList.map(normalizeRecord).filter((x) => x.url);
+        if (!allItems.length) throw new Error("Empty pdfs.json");
+      } catch (e) {
+        allItems = SAMPLE_DATA.map(normalizeRecord);
+        previewBanner.classList.add("show");
+      }
+
+      renderSubjects();
+      renderFilters();
+      renderList();
+    }
+
+    searchInput.addEventListener("input", renderList);
+    init();
+  </script>
+</body>
+</html>
