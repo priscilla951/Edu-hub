@@ -865,7 +865,8 @@
         card.style.setProperty("--card-accent", p.accent);
         card.style.setProperty("--card-soft", p.soft);
 
-        const href = item.url === "#" ? "#library" : encodeURI(item.url);
+        const safeUrl = String(item.url || "#").trim().replace(/%(?![0-9A-Fa-f]{2})/g, "%25").replace(/ /g, "%20");
+      const href = safeUrl === "#" ? "#library" : safeUrl;
         const target = item.url === "#" ? "" : `target="_blank" rel="noopener"`;
 
         card.innerHTML = `
@@ -879,6 +880,7 @@
           <div class="card-footer">
             <span class="meta-note">Free download</span>
             <a class="btn-open" href="${href}" ${target}>Open PDF →</a>
+              <button type="button" class="btn-open" data-dl-url="${href}" data-dl-name="${String(item.title || "document").replace(/"/g, "&quot;")}" style="margin-left:8px;cursor:pointer;">Download</button>
           </div>
         `;
         pdfGrid.appendChild(card);
@@ -982,6 +984,35 @@
     }
   }, true);
 })();
+</script>
+
+
+<script>
+/* EDU_HUB_DIRECT_DL */
+document.addEventListener("click", async function(e) {
+  const btn = e.target.closest("[data-dl-url]");
+  if (!btn) return;
+  e.preventDefault();
+  const url = btn.getAttribute("data-dl-url");
+  const rawName = (btn.getAttribute("data-dl-name") || "document").replace(/[\\/:*?"<>|]+/g, "_");
+  const fileName = rawName.toLowerCase().endsWith(".pdf") ? rawName : rawName + ".pdf";
+  if (!url || url === "#library") return;
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const blob = await res.blob();
+    const blobUrl = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = blobUrl;
+    a.download = fileName;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(blobUrl), 4000);
+  } catch (_) {
+    window.open(url, "_blank", "noopener,noreferrer");
+  }
+});
 </script>
 
 </body>
