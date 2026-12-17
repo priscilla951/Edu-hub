@@ -582,7 +582,7 @@
 <body>
   <nav>
     <div class="container nav-inner">
-      <a class="brand" href="#">
+      <a target="_blank" rel="noopener noreferrer" class="brand">
         <span class="brand-icon">📚</span>
         Edu-hub
       </a>
@@ -907,5 +907,82 @@
     searchInput.addEventListener("input", renderList);
     init();
   </script>
+
+<script>
+/* EDU_HUB_PDF_OPEN_FIX */
+(function() {
+  function resolvePdfUrl(rawUrl) {
+    if (!rawUrl || rawUrl === "#") return "";
+    const s = String(rawUrl).trim();
+    if (/^https?:\/\//i.test(s)) return s;
+    return s.replace(/^\/+/, "");
+  }
+
+  window.eduHubOpenPdf = function(rawUrl) {
+    const url = resolvePdfUrl(rawUrl);
+    if (!url) return false;
+    window.open(url, "_blank", "noopener,noreferrer");
+    return true;
+  };
+
+  window.eduHubDownloadPdf = async function(rawUrl, suggestedName) {
+    const url = resolvePdfUrl(rawUrl);
+    if (!url) return false;
+    const fallbackName = (suggestedName || decodeURIComponent(url.split("/").pop() || "document.pdf"))
+      .replace(/[\\/:*?"<>|]+/g, "_");
+    const fileName = fallbackName.toLowerCase().endsWith(".pdf") ? fallbackName : fallbackName + ".pdf";
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const blob = await res.blob();
+      const blobUrl = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = blobUrl;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 4000);
+    } catch (_) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+    return true;
+  };
+
+  document.addEventListener("click", function(e) {
+    const dlBtn = e.target.closest("[data-download-url], .download-btn, .btn-download, a[download]");
+    if (dlBtn) {
+      const url = dlBtn.getAttribute("data-download-url") || dlBtn.getAttribute("data-url") || dlBtn.getAttribute("href");
+      if (url && url !== "#" && !url.startsWith("javascript:")) {
+        if (!dlBtn.hasAttribute("data-handled-by-edu-hub")) {
+          e.preventDefault();
+          window.eduHubDownloadPdf(url, dlBtn.getAttribute("data-title") || dlBtn.getAttribute("download"));
+        }
+      }
+      return;
+    }
+
+    const link = e.target.closest("a[href]");
+    if (link) {
+      const href = link.getAttribute("href") || "";
+      if (href === "#" || href.trim() === "") {
+        const fallbackUrl = link.getAttribute("data-url") || link.getAttribute("data-href") || "";
+        if (fallbackUrl) {
+          e.preventDefault();
+          window.eduHubOpenPdf(fallbackUrl);
+        }
+      }
+    }
+  }, true);
+})();
+</script>
+
 </body>
 </html>
