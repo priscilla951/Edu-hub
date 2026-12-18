@@ -989,7 +989,7 @@
 
 <script>
 /* EDU_HUB_DIRECT_DL */
-document.addEventListener("click", async function(e) {
+document.addEventListener("click", function(e) {
   const btn = e.target.closest("[data-dl-url]");
   if (!btn) return;
   const url = btn.getAttribute("data-dl-url");
@@ -998,38 +998,16 @@ document.addEventListener("click", async function(e) {
   e.stopPropagation();
 
   const origText = btn.textContent;
-  const rawName = (btn.getAttribute("data-dl-name") || "document").replace(/[\/:*?"<>|]+/g, "_");
-  const fileName = rawName.toLowerCase().endsWith(".pdf") ? rawName : rawName + ".pdf";
+  btn.textContent = "Opening...";
 
-  btn.textContent = "Saving...";
-  btn.disabled = true;
-
-  try {
-    const res = await fetch(url, { mode: "cors" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const blob = await res.blob();
-    const pdfBlob = blob.type === "application/pdf" ? blob : new Blob([blob], { type: "application/pdf" });
-    const blobUrl = URL.createObjectURL(pdfBlob);
-
-    const a = document.createElement("a");
-    a.href = blobUrl;
-    a.download = fileName;
-    a.style.display = "none";
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-
-    setTimeout(() => URL.revokeObjectURL(blobUrl), 10000);
-    btn.textContent = "Saved";
-  } catch (_) {
-    window.open(url, "_blank", "noopener,noreferrer");
-    btn.textContent = "Opened";
-  } finally {
-    setTimeout(() => {
-      btn.textContent = origText || "Download";
-      btn.disabled = false;
-    }, 2000);
+  const win = window.open(url, "_blank", "noopener,noreferrer");
+  if (!win) {
+    window.location.href = url;
   }
+
+  setTimeout(() => {
+    btn.textContent = origText || "Download";
+  }, 1500);
 }, true);
 </script>
 
