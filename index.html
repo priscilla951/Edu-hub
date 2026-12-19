@@ -779,7 +779,10 @@
       const fallbackTitle = decodeURIComponent(parts[parts.length - 1] || "Document").replace(/\.pdf$/i, "");
 
       return {
-        title: entry.title || entry.name || fallbackTitle,
+        title: String(entry.title || entry.name || fallbackTitle)
+          .replace(/_+/g, " ")
+          .replace(/\s+/g, " ")
+          .trim(),
         subject: formatSubject(inferredSubject),
         url: cleanUrl
       };
