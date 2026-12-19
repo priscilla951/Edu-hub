@@ -831,7 +831,10 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "filter-pill" + (activeSubject === subj ? " active" : "");
-        btn.textContent = subj;
+        const count = subj === "All"
+          ? allItems.length
+          : allItems.filter((it) => it.subject === subj).length;
+        btn.textContent = `${subj} (${count})`;
         btn.addEventListener("click", () => {
           activeSubject = subj;
           renderSubjects();
