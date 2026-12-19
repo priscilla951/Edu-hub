@@ -676,7 +676,7 @@
         </div>
 
         <div id="previewBanner" class="preview-banner">
-          <span>👀 Catalog temporarily unavailable. Unable to load <code>pdfs.json</code>.</span>
+          <span>Unable to load the document catalog right now. Please refresh to try again.</span>
         </div>
 
         <div id="filterBar" class="filter-bar"></div>
@@ -918,7 +918,7 @@
         allItems = rawList.map(normalizeRecord).filter((x) => x.url);
         if (!allItems.length) throw new Error("Empty pdfs.json");
       } catch (e) {
-        allItems = SAMPLE_DATA.map(normalizeRecord);
+        allItems = [];
         previewBanner.classList.add("show");
       }
 
