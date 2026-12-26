@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,27 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Cryptography Attacks And Countermeasures</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Cryptography Attacks And Countermeasures. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Secure communication is critical, for e-commerce, e-banking, and even e-mail. Additionally, systems are becoming even more distributed (pervasive computing, grid computing, as well as other systems - on-line gambing or MMOGs). We know that the real world has many people who will try to gain advantage. Mischief in the virtual world is typically remote and faceless.</p>
+    <p>In the real world, we want confidentiality, secrecy and privacy - criminal offences exist to prosecute unauthorised opening of mail. Integrity is also an important aspect, it should be apparent when artefacts have been altered - seals have been used in years gone by to protect documents. Similarly, the authenticity of artefacts needs to be proved.</p>
+    <p>Other things we want in the real world includes non-repudiation (you should not be able to deny doing specific actions, for example if you bought a share you should not later deny it), which is often implemented using the idea of signatures and witnessing (but reputation is still important in this system). Similarly, recorded delivery aims to protect against denial of the receipt of goods.</p>
+    <p>We also want to have anonymity if need be, and also validation of properties (usually by some expert, e.g., certificates of authenticity).</p>
+    <p>Variants of all these properties, and more, exist in the digital world - there are plenty of opportunities for mischief. Tools ared needed to enable these sort of properties to be guaranteed in digital systems - cryptography lays at the heart of providing such tools and guarantees in digital systems.</p>
+    <p>Cryptography by itself is not security, but it can make a very significant contribution towards it.</p>
+    <p>Loosely speaking, we are interested in two things, making intelligible information unintelligible (i.e., scrambling it in some way), and also making unintelligible information intelligible. These processes are generally known as encryption and decryption.</p>
+    <p>Cryptographers are the people who supply us with mechanisms for encrypting and decrypting data, and they are in a perpetual war with the cryptanalysts - the code breakers. Often these people work on the same side and together in order to improve security.</p>
+    <p>Data in its normal intelligible form is called plaintext. This data is encrypted into messages unintelligible to the enemy, and these are called ciphertext. In modern computer-based cryptography, the plaintext and ciphertext alphabets are simply {0,1}, but traditionally were the alphabet.</p>
+    <p>A typical block diagram of the process looks similar to this:</p>
+    <p>Additionally, we also need a secure channel to ensure the appropriate keys are possessed by the sender and receiver.</p>
+    <p>Two major approaches to cryptography are the private, or symmetric, key cryptography approach and the public key approach. In the private key, the encrypting and decrypting keys K and K-1 are the same (are one is easily derivable from the other). With public key cryptography, the two keys are different, and it is very difficult (without special knowledge) to derive one key from the other.</p>
+    <p>Public key cryptography has arisen in the last 30 years, and has been invented more than once: first secretly by GCHQ&#x27;s Cox and Ellis, and then publicly by Diffie and Hellman. Private key cryptography has a much longer history.</p>
+    <p>With massive computational power become available, such as grid computing, or using cheap specialised hardware such as FPGAs, brute force attacks are possible.</p>
+    <p>Another general idea of cryptanalysis is to detect and exploit structure in the relationship</p>
   </div>
 </article>
 

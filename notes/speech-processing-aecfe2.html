@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,24 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Speech Processing</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Speech Processing. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Speech processing has been defined as the study of speech signals and the processing methods of these signals, and also as the intersection of digital signal processing and natural language processing.</p>
+    <p>Speech processing technologies is used for digital speech coding, spoken language dialog systems, text-to-speech synthesis, automatic speech recognition. Information (such as speaker, gender or language identification, or speech recognition) can also be extracted from speech.</p>
+    <p>Speech may be a more intuitive way of accessing information, controlling things and communicating, but there may be viable alternatives - speech is not necessarily the &quot;natural&quot; way to interact with your computer.</p>
+    <p>Speech is hands-free, eyes-free, fast and intuitive.</p>
+    <p>Applications can be interactive or non-interactive. Conversational human-machine interfaces would be considered interactive and fall into quadrant A. Monitoring speech communications less so, and would fall into quadrant B. Additionally, we can consider real-time vs. non real-time. Live speech transcription falls into quadarant B, but speech data mining into quadrant C.</p>
+    <p>Applications of speech technology can be grouped into Command &amp; Control, Communications, which would fall into quadrant A, Information, which would cross quadrants A, B and C, Intelligence in quadrants B and C and Processing in the remaining quadrant. Tasks get increasingly harder the further away from the centre of the chart it becomes.</p>
+    <p>Pure Data is a visual signal programming language designed to operate on audio signals.</p>
+    <p>It works by taking a dataflow made up of objects, connections and data. Objects have inlets and outlets, and the connections can either be thin, for message data, or thick, for audio signals.</p>
+    <p>When connecting objects together, the left connection is considered &quot;hot&quot; or live, that is, changes in inputs are immediately reflected in the output, whereas right connections are &quot;cold&quot; and need to be banged to update itself).</p>
+    <p>Audio objects always have a name ending with a tilde (~) and the signal travelling down an audio connection is made up of blocks of samples (single floating point values) - 64 samples are grouped together into a block. Objects that operate on signal blocks behave like ordinary message objects, but process one whole block at a time. Signals are processed synchronously with the soundcard sample rate.</p>
+    <p>The speech chain consists of various levels, and speech travels up the speakers chain, and then down the listeners chain. The speaker starts at the linguistic level in the brain, which transmits signals to the vocal muscles at the physiological level. This in turn causes sound waves at the acoustic level which goes to both the listeners ear, and the speakers ear to provide feedback. These sound waves are converted by the ear to nerve signals at the physiological level, and then pass via the sensory nerves into the brain for the linguistic level.</p>
+    <p>The human vocal apparatus has evolved for a number of uses, including breathing, eating, vocalising and speaking. The human vocal organs consist of a path starting at the lungs, which lead to the vocal folds and the pharynx. From the pharynx, this feeds the velum and the nasal cavity for nasal speech, and the oral cavity, with the tongue, lips and passive articulators for oral speech. These combined form what we call speech.</p>
   </div>
 </article>
 

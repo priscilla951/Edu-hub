@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,30 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Mapping A Conceptual Eer Model</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Mapping A Conceptual Eer Model. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Mapping a Conceptual EER Model to a Relational Model</p>
+    <p>After designing the ER diagram, we need to convert it to relational models that can be directly implemented by</p>
+    <p>any RDBMS. ER modeling helps create a conceptual model that relies on entities and their interrelationships.</p>
+    <p>The degree of a relationship establishes how many entities it interrelates. Therefore, relationships can be</p>
+    <p>unary, binary, ternary, and more generally n-ary.</p>
+    <p>Cardinality ratios are used to specify how many tuples are interrelated as part of a binary relationship (i.e., 1-1,</p>
+    <p>Multivalued attributes are allowed in ER models. They are used to represent an attribute that contains a list of</p>
+    <p>values. For example, a car entity may have a color attribute that is multivalued and include a list of all the car</p>
+    <p>In ER modeling, a weak entity is a type of entity that cannot be uniquely identified based on its attributes</p>
+    <p>alone and must rely on a strong entity to provide the context necessary for identification. For example, an</p>
+    <p>Access for free at openstax.org employee in a company may have dependents for health insurance purposes. In this case, a dependent entity</p>
+    <p>is a weak entity and the ID of the employee, who is the strong entity, needs to be used to fully identify a</p>
+    <p>The following steps must be followed to map an EER model to a relational model:</p>
+    <p>1. Mapping of Regular Entity Types. Create a table that includes all of its simple attributes and select one</p>
+    <p>of the key attributes as the primary key. If the key chosen is from a composite attribute in the EER</p>
+    <p>model, the corresponding set of simple attributes will together form the primary key.</p>
+    <p>2. Mapping of Weak Entity Types. For each weak entity, create a table that includes all of its simple</p>
+    <p>attributes, and include the attributes that make up the key of the associated strong entity. The</p>
   </div>
 </article>
 

@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,27 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Natural Language Processing</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Natural Language Processing. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>The ultimate goal of NLP is to build machines that can understand human language, using speech and language processing.</p>
+    <p>At present and in the near future, NLP can used for information extraction (robust, large-scale shallow NLP for automated shallow understanding, e.g., e-mail scanning, CV processing, database extraction, etc), language based interaction with everyday devices, domain specific information systems (such as call centres with question/answering systems), and to aid the aged and disabled (responding to emergency situations, being used for long-term health monitoring, or for companionship and entertainment).</p>
+    <p>NLP is hard due to ambiguity in natural languages, whether phonetic (I scream vs. ice cream) at the lowest level, syntactic, semantic, or pragmatic (different contexts give different semantic meanings) at the highest level.</p>
+    <p>Natural language understanding systems go through many stages. e.g., a virtual agent system starting with the user query and ending with an engaging response has:</p>
+    <p>A tagger (which disambiguates syntactic words and performs lexical scanning, e.g., tagging things as nouns, adjectives, verbs, etc);</p>
+    <p>A dialog engine (which feeds back into the matcher);</p>
+    <p>A gesture planner (for an on-screen character - the gesture comes from the class of word, e.g., if it&#x27;s a happy work, the previous mood, and the personality of the character, i.e., how often the mood changes);</p>
+    <p>A more general version of the NLP pipeline starts with speech processing, morphological analysis, syntactical analysis, semantic analysis, applying pragmatics, finally resulting in a meaning.</p>
+    <p>Spelling errors are common in written user queries, and the types of errors can be classified:</p>
+    <p>A simple technique to detect which word a misspelt word is supposed to be is edit distance (that is, number of errors of the types above a candidate word is from the misspelt word).</p>
+    <p>Another method is statistical spelling correction. If t is the typo and c is the correct word, then p(c | t) = p(t | c) × p(c). We then choose the correct c using c* = argmax p(c | t) = p(t | c) × p(c), c ∈ C. However, p(t | c) is too sparse, so we can approximate with p(t | previous character).</p>
+    <p>This method only corrects single errors, but can be extended to multi-error cases.</p>
+    <p>The probabilities are estimated from real data, so therefore incorporate domain data automatically. If there are two ways to get to a word, then their probabilities are combined.</p>
+    <p>In addition to spelling correction, two issues for robust natural language understanding include robust parsing (dealing with unknown or ambiguous words) and robust semantic tagging.</p>
+    <p>Robust parsing must consider the two stages of parsing: part-of-speech (PoS) tagging and syntactic parsing (both shallow and deep).</p>
   </div>
 </article>
 

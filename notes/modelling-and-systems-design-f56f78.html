@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,24 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Modelling And Systems Design</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Modelling And Systems Design. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10.</p>
+    <p>They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
+    <p>The contents of this page have dubious copyright status, as great portions of some of my revision notes are verbatim from the lecture slides, what the lecturer wrote on the board, or what they said. Additionally, lots of the images have been captured from the lecture slides.</p>
+    <p>How to bridge the gap between customer requirements and code. In some domains, this gap is huge, because requirements are stated in terms of waffly things like goals and needs - not functionality. The traditional answer is that &quot;a miracle occurs&quot;, or that it&#x27;s ad-hoc, and &quot;gurus&quot; are needed. As a result, the process is unpredictable and costly. Can we provide a systematic approach to bridge the gap?</p>
+    <p>Planning is essential. It happens in other engineering disciplines, and plans are required, because massive changes are costly. Although it is vital to plan, even the best plans can go wrong, so plans can be written to be changed, and anticipating change is a modern software engineering reality. Planning is especially critical in large systems, however large is not necessarily complex.</p>
+    <p>Adopting a development methodology is one approach to solving this problem. These methodologies provide a process which consists of steps and phases which, if followed, may make it easier to bridge the gap. There are lots of methodologies, but this course focuses on elements of object orrientation (specifically, UML and RUP).</p>
+    <p>Object orrientation is often what is applied in industry (the critical industry is more conservative, but even they are interested in things such as Safe-C++). OO can enable engineering of more</p>
+    <p>maintainable and extensible systems and helps in building reusable components and therefore large-scale systems.</p>
+    <p>However, it must be born in mind that it is not always the best approach to take - following any methodology blindly can cause problems), but it is helpful in the right setting.</p>
+    <p>OO development is the use of classes and systems in developing software and systems. Classes represent recurring, reusable, extensible concepts that provide services - similar to types. Objects are instances of classes and carry out computation in response to messages. OO development implies using classes and objects throughout the construction process, for all parts, including requirements analysis, design, coding and testing.</p>
+    <p>The waterfall, spiral and V-models all have the following phases, in some kind of order:</p>
+    <p>This method was first proposed by Royce in 1970. Each stage must be signed off and can be repeated or feedback to an earlier stage. It&#x27;s not an accurate model any longer - it was in the 1970s, however it was developed for small, simple programs. Modern methods have become refined and improved.</p>
   </div>
 </article>
 

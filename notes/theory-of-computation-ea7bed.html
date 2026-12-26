@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,30 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Theory Of Computation</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Theory Of Computation. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10.</p>
+    <p>They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
+    <p>The contents of this page have dubious copyright status, as great portions of some of my revision notes are verbatim from the lecture slides, what the lecturer wrote on the board, or what they said. Additionally, lots of the images have been captured from the lecture slides.</p>
+    <p>TOC is an extension of MCS , and as such extends on the topics originally covered in MCS, such as:</p>
+    <p>Inductive proofs and definitions (also covered in ICM)</p>
+    <p>Level Grammars/Languages Grammar Productions Machines</p>
+    <p>0 Unrestricted/recursively enumerable α → β [α ∈ (V ∪ Σ)+, β ∈ (V ∪ Σ)*] Turing Machine</p>
+    <p>1 Context-sensitive α → β [α, β ∈ (V ∪ Σ)+, |α| ≤ |β|] Linear-bounded automaton</p>
+    <p>2 Context-free A → β [A ∈ V, β ∈ (V ∪ Σ)*] Pushdown automaton</p>
+    <p>3 Regular A → a, A → aB, A → Λ [A, B ∈ V, a ∈ Σ] Finite automaton</p>
+    <p>We could also consider a level 2.5, which is a deterministic context free grammars.</p>
+    <p>A grammar is context sensitive if α → β satisfies |α| ≤ |β|, with the possible exception of S → Λ. If S → Λ is present, then S must not occur in any right-hand side. The length restrictions here mean that you can generate all strings in a language up to a certain length (derivation trees).</p>
+    <p>Context-sensitive grammars generate context-sensitive languages, and every context free language is context sensitive.</p>
+    <p>A linear bounded automata (LBA) is defined like a nondeterministic Turing machine (see next section), M, except that the initial config for input w has the form (q0, &lt;w&gt;) and the tape head can only move between &lt; and &gt;.</p>
+    <p>An equivalent definition allows inital configurations of the form (q0, &lt;wΔn&gt;), where n = cM|w|, for some constant cM ≥ 0. This allows to have multi-track machines, where cM represents the number of tracks.</p>
+    <p>Theorem: A language L is context sensitive if and only if L is accepted by some LBA.</p>
+    <p>Open research problem: Are deterministic linear bound automata as powerful as non- deterministic LBAs?</p>
+    <p>Turing machines were introduced by Alan Turing in &quot;On Computable Numbers with an Application to the Entscheidungsproblem&quot; (The Entscheidungsproblem is whether or not a procedure of algorithm exists for a general problem).</p>
   </div>
 </article>
 

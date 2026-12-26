@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,28 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Algorithmic Complexity</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Algorithmic Complexity. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Suppose you have a computer animation involving 100 different objects. As the animation</p>
+    <p>progresses the objects move, and for each frame in the animation the computer needs to</p>
+    <p>detect if any objects have collided. Assume further you have a check that computes if</p>
+    <p>two given objects are colliding at the present time.1</p>
+    <p>1. How many times will the computer need to perform this check for a frame in the</p>
+    <p>animation if you want to check each pair of objects?</p>
+    <p>2. Suppose that you want a more complicated animation, so you create additional</p>
+    <p>objects and have 200 objects in your animation. Now how many times does the</p>
+    <p>3. What is the ratio of the number of times in Question 1 to that in Question 2? For</p>
+    <p>4. In general, suppose you have n objects in the scene. (a) What is the number of</p>
+    <p>times you’ll need to run the collision detection check? (b) How does this increase</p>
+    <p>as n increases? For example, if n doubles, does the number of times double?</p>
+    <p>1Whether any two given objects are colliding is itself a very interesting and complicated problem.</p>
+    <p>For example, if the objects are modeled as collections of triangles, then a straightforward approach is to</p>
+    <p>intersect each triangle from the first object with each from the second. This can get complicated very</p>
+    <p>quickly, and so computer animations often use a variety of clever techniques to make collision detection</p>
   </div>
 </article>
 

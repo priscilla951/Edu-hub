@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,31 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Relational Data Bases And Query Languages</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Relational Data Bases And Query Languages. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Different types of system exist based on their main focus:</p>
+    <p>Processing systems - these were mainly covered in MSD last term (e.g., the mobile phone case study)</p>
+    <p>Information systems - data is a central artefact and is the most important aspect of the system (e.g., payroll systems)</p>
+    <p>Control systems - exist to monitor/control a piece of equipment, e.g., a lift. They have very different types of concerns to other types of systems and are covered in modules such as RTS.</p>
+    <p>RDQ is primarily concerned with information systems. We can consider two components of information systems: the database - supported by a DBMS, the database is always in a valid state and does more than just holding data (e.g., it performs validation and verification); and transactions, which are atomic operations (which is challenging, as you have to deal with crashing and errors, as well as handling concurrency), defined using basic operations and are based on data constraints and business rules.</p>
+    <p>Data needs to exist by itself, not just as part of a program.</p>
+    <p>Data Content and Structure Database Applications</p>
+    <p>Phase 1 Requirements collection and analysis Data Requirements Processing Requirements</p>
+    <p>Phase 2 Conceptual Database Design Conceptual Schema Design (DBMS-independent) Transaction and Application Design (DBMS-independent)</p>
+    <p>Phase 4 Data Model Mapping Logical Schema and View Design (DBMS-dependent)</p>
+    <p>Phase 5 Physical Design Internal Schema Design (DBMS-dependent)</p>
+    <p>Phase 6 System Implementation and Tuning DDL (Data definition language) and SDL statements Transaction and Application Implementation</p>
+    <p>Database were traditionally specified using an entity-relationship diagram, but modern specifications use conceptual class models with restrictions, although we refer to class models in a database context as an entity and associations become relationships. Transactions are specified using collaboration diagrams, which are rarely complex.</p>
+    <p>All entities must have the basic operations of create, remove, modify attribute and link, and inheritence can only be of attributes and associations, not methods. Inheritence is either total, where the parent class is only used for inheritence or partial, which is normal inheritence. Multiplicities are traditionally restricted to 0, 1 and * to give us one-to-one, one-to-many and many-to-many relationships. To allow other UML multiplicities, we use participation limits.</p>
+    <p>When considering attributes, we can consider composite attributes, ones that can be broken down further (e.g., an address) and also multi-valued attributes, where several pieces of data can exist for one attribute (e.g., telephone number, could have daytime, evening, mobile, etc...).</p>
+    <p>Data integrity exists to define what it means for data to be valid. Data integrity rules can be expressed in OCL, B, Z or using structured English. We can consider three types of integrity concerns: structural integrity, such as multiplicity and participation limits; business rules - constraints that arise from the way a business works; and inherent integrity, which is related to the database paradigm, and are only relevant during design.</p>
+    <p>Different types of constraints for business rules exist:</p>
+    <p>Domain - Although it is too early to give specific type constraints, we can give high level abstractions of the types allowed, e.g., say that age has a maximum value of 26, rather than age is an int.</p>
+    <p>Inter-attribute - A restriction on the values of an attribute in terms of the values of one or more attributes of the same class. The inclusion of derived attributes generally lead to this kind of constraint.</p>
   </div>
 </article>
 

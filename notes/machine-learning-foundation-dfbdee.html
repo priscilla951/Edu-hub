@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,27 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Machine Learning Foundation</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Machine Learning Foundation. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>A possible definition of machine leaning is the study of how to design computer programs whose performance at some task improves through experience.</p>
+    <p>Mitchell more precisely defines that a computer program is said to learn from experience E, with respect to some class of tasks T and performance measure P, if its performance at tasks in T as measured by P improves with experience E.</p>
+    <p>However, are we only interested in the performance of the learning program, or are we also interested in discovering human-comprehensible descriptions of patterns in data (knowledge discovery).</p>
+    <p>There are multiple motivations for studying machine learning: technological or engineering motivations (e.g., building computer systems that can improve their performance at tasks with experience), computer science motivations (e.g., to understand better properties of various algorithms for function approximation) and a cognitive science motivation (to understand better how humans learn by modelling the learning process).</p>
+    <p>Machine learning has historically been used for data mining (using historical data to improve decisions), developing software applications that can&#x27;t be programmed by hand (particularly classification), or personalisation/adaptive programs (such as web advertising).</p>
+    <p>We must also consider that is to be learnt - typically it&#x27;s a computational structure of some sort. Nilsson (1997) proposed that these could be functions, finite state machines, grammars or a problem solving system.</p>
+    <p>Much machine learning is set in the context of learning input-output functions. This includes applications such as character and speech recognition, where a graphical representation of a character sequence or a waveform is taken and a character of word sequence is returned, face recognition, load forecasting for the National Grid, credit assessment or games.</p>
+    <p>We can consider learning a function as curve fitting - finding a function which closely approximates the data we have. If we are trying to learn a function f (or the target function) which takes a vector-valued input (typically an n-tuple) and f itself may be vector valued, yielding a k-tuple as output. Often f produces a single output value.</p>
+    <p>The job of the learner is to output a hypothesis h which is a guess or approximation of the target function f. We assume that h is drawn a priori from a class of function H. f is not always known, and is not necessarily in the class H.</p>
+    <p>The learner selects h based on a set of training examples. Each training example consists of an n-tuple x drawn from the set of input vectors over which f is defined.</p>
+    <p>If for each training example x the value of f (i.e., f x) is also supplied, then the learning setting is called a supervised learning setting (most of the methods covered here will be supervised). If the training examples do not have associated output values, then the learning setting is called unsupervised learning.</p>
+    <p>Unsupervised learning is just used to explore the data, and is useful for partitioning datasets. Supervised learning is more useful - you give it inputs and the expected ouputs to find the best f.</p>
+    <p>Input vectors go by a variety of names in the literature: input vector, pattern vector, feature vector, sample, example, instance, etc, and the components xi are variously called features, attributes, input variables or components. The values of components are generally of two major sorts: numeric (or ordinal - themselves in two divisions: real-valued and discrete-valued numbers) and nominal (or categorical, enumerated, or confusingly discrete).</p>
+    <p>If a learner produces a hypothesis h that outputs a real number, it is called a function estimator and its output is called an output value or estimate.</p>
+    <p>If a learner produces a hypothesis h that outputs a categorical value, it is called a classifier, or a recogniser categoriser, and its output is called a label, class, category or decision.</p>
   </div>
 </article>
 

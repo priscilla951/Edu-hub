@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,30 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Pseudocode</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Pseudocode. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Learning the basics of pseudocode is not difficult. Instead the challenge is using the basics</p>
+    <p>to specify algorithms. This section presents pseudocode basics. In subsequent sections</p>
+    <p>Before beginning, we should note there are many different versions of pseudocode.</p>
+    <p>All versions allow you to specify any algorithm, so all versions have much in common.</p>
+    <p>However, they often differ in instruction names or other conventions. The version of</p>
+    <p>pseudocode in this class is a simple one. However, be aware that different textbooks</p>
+    <p>To describe an algorithm, you need three basic control mechanisms:</p>
+    <p>• Sequence. Unless otherwise specified, steps are followed in sequence, one after an-</p>
+    <p>other. So the algorithm above executes Line 1, then Line 2, then Line 3, etc.</p>
+    <p>• Selection. There are times when we want steps to be performed only if a certain</p>
+    <p>condition or conditions hold. Line 7 in Algorithm 1 is done only if the condition in</p>
+    <p>Line 6 is true. The if statement in Line 6 is an example of a selection statement.</p>
+    <p>• Repetition. Often there are parts of algorithms that are repeated many times. An</p>
+    <p>example of this is the “while loop” in Lines 5–8 in Algorithm 1; this loop allows the</p>
+    <p>Pseudocode must include these three control mechanisms. Sequence is easy — simply</p>
+    <p>list the steps in order. (Note line numbers are not absolutely necessary, so we will include</p>
+    <p>them only when useful.) Selection uses the if construct and its variants such as if-else.</p>
+    <p>Notice the indentation in Algorithm 1. This indicates the “scope” of the while and if</p>
   </div>
 </article>
 

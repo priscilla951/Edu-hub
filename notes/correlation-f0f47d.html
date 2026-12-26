@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,27 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Correlation</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Correlation. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>14: Correlation Introduction | Scatter Plot | The Correlational Coefficient | Hypothesis Test | Assumptions | An Additional Example</p>
+    <p>Introduction Correlation quantifies the extent to which two quantitative variables, X and Y, “go together.” W hen high values of X are associated with high values of Y, a positive correlation exists. W hen high values of X are associated with low values of Y, a negative correlation exists.</p>
+    <p>Illustrative data set. W e use the data set bicycle.sav to illustrate correlational methods. In this cross-sectional data set, each observation represents a neighborhood. The X variable is socioeconomic status measured as the percentage of children in a neighborhood receiving free or reduced-fee lunches at school. The Y variable is bicycle helmet use measured as the percentage of bicycle riders in the neighborhood wearing helmets. Twelve neighborhoods are considered:</p>
+    <p>X Y Neighborhood (% receiving reduced-fee lunch) (% wearing bicycle helmets) Fair Oaks 50 22.1 Strandwood 11 35.9 W alnut Acres 2 57.9 Discov. Bay 19 22.2 Belshaw 26 42.4 Kennedy 73 5.8 Cassell 81 3.6 Miner 51 21.4 Sedgewick 11 55.2 Sakamoto 2 33.3 Toyon 19 32.4 Lietz 25 38.4</p>
+    <p>Three are twelve observations (n = 12). Overall, = 30.83 and = 30.883. W e want to explore the relation between socioeconomic status and the use of bicycle helmets.</p>
+    <p>It should be noted that an outlier (84, 46.6) has been removed from this data set so that we may quantify the linear relation between X and Y.</p>
+    <p>Page 14.1 (C:\data\StatPrimer\correlation.wpd)</p>
+    <p>Scatter Plot The first step is create a scatter plot of the data. “There is no excuse for failing to plot and look.” 1</p>
+    <p>• positive correlation (high values of X associated with high values of Y) • negative correlation (high values of X associated with low values of Y) • no correlation (values of X are not at all predictive of values of Y).</p>
+    <p>These patterns are demonstrated in the figure to the right.</p>
+    <p>Illustrative example. A scatter plot of the illustrative data is shown to the right. The plot reveals that high values of X are associated with low values of Y. That is to say, as the number of children receiving reduced-fee meals at school increases, bicycle helmet use rates decrease’ a negative correlation exists.</p>
+    <p>In addition, there is an aberrant observation (“outlier”) in the upper-right quadrant. Outliers should not be ignored— it is important to say something about aberrant observations. 2 W hat should be said exactly depends on what can be learned and what is known. It is possible the lesson learned from the outlier is more important than the main object of the study. In the illustrative data, for instance, we have a low SES school with an envious safety record. W hat gives? Figure 2</p>
+    <p>1 Tukey, J. W . (1977). EDA. Reading, Mass.: Addison-W esley, p. 43.</p>
+    <p>2 Kruskal, W . H. (1959). Some Remarks on W ild Observations. http://www.tufts.edu/~gdallal/out.htm.</p>
+    <p>Page 14.2 (C:\data\StatPrimer\correlation.wpd)</p>
   </div>
 </article>
 

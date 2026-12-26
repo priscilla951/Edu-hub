@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,32 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Software Challenges And Risks</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Software Challenges And Risks. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>The inherent complexity of large software systems presents a number of challenges. Large</p>
+    <p>systems consist of many, many parts and many, many subparts. The largest systems</p>
+    <p>consist of millions of lines of code. It is impossible for any single person to understand</p>
+    <p>the entire system in depth, or even a substantial part of it.</p>
+    <p>Because of this, large systems are difficult to design, implement, and maintain. In</p>
+    <p>fact, large systems do not have a large success rate. Although software development has</p>
+    <p>improved and is continuing to improve, large systems are more often than not delivered</p>
+    <p>Moreover, even delivered software is not error-free. Rates of 1 or 2 errors per thousands</p>
+    <p>of delivered lines of code are common. And while this might not seem like a large error</p>
+    <p>rate, in a system of hundreds of thousands if not millions of lines of code it results in</p>
+    <p>a large number of errors. Many of these errors are minor, but occasionally a “small”</p>
+    <p>error can have serious or catastrophic results. Software errors have contributed to mission</p>
+    <p>failures such as in the Mars Climate Orbiter example, financial losses that yearly total in</p>
+    <p>the billions of dollars, or even human injury or loss of life, as in the Therac-25 incident</p>
+    <p>Because certain systems such as space exploration software, medical software, military</p>
+    <p>software, or financial software have special requirements, they need extra care, know-how,</p>
+    <p>and oversight in their development. Careful software processes can significantly decrease</p>
+    <p>the number of errors in software systems; however, this requires additional costs and</p>
+    <p>Problem 1: Suppose a software system is 200,000 lines long and is estimated to contain</p>
+    <p>2.8 errors per thousand lines of code. How many errors does this mean the code is likely</p>
   </div>
 </article>
 

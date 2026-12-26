@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,28 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Pricing Strategy And Revenue Optimization Under Varying</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Pricing Strategy And Revenue Optimization Under Varying. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Pricing Strategy and Revenue Optimization Under Varying Demand Elasticities</p>
+    <p>Batch 1 — Sub-Angle 2: Price Elasticity of Demand (PED) &amp; Total Revenue</p>
+    <p>Pricing decisions represent the single most powerful operational lever governing firm profitability and strategic positioning. This paper synthesizes microeconomic theory and managerial economics to evaluate how firms leverage Price Elasticity of Demand (PED) to optimize total revenue and maximize economic profits across diverse market structures. By analyzing the structural mechanics of point and arc elasticity, the linear demand total revenue trajectory, and the mathematical relationship connecting marginal revenue to elasticity, we formulate the explicit parameters governing optimal pricing. The study explores the optimization rules codified by the Lerner Index and inverse elasticity rule, illustrating why profit- maximizing firms systematically avoid operating within inelastic demand zones when facing positive marginal costs. Furthermore, it details applied segmentation mechanisms—including third-degree price discrimination, versioning, bundling, and dynamic yield management—that allow firms to capture heterogeneous consumer surplus. Finally, practical empirical challenges, such as endogeneity bias and brand equity degradation, are systematically evaluated to outline a discipli</p>
+    <p>Keywords: Price Elasticity of Demand, Revenue Optimization, Lerner Index, Marginal Revenue, Price Discrimination, Yield Management, Pricing Strategy.</p>
+    <p>Among the operational and strategic variables available to management, pricing exerts the most immediate and profound impact on corporate performance. While cost reductions and volume expansion require substantial capital expenditure and organizational restructuring, pricing adjustments yield direct adjustments to gross margin and top-line expansion (Nagle, Müller and Gruyaert, 2023). Despite its leverage, corporate pricing governance frequently relies on simplistic heuristics, most notably cost-plus pricing. Cost-plus frameworks calculate unit cost structures and append an arbitrary percentage markup. This orientation fundamentally misallocates resources because it operates independently of buyer willingness-to-pay, competitive intensity, and consumer price sensitivity (Baye and Prince, 2022).</p>
+    <p>Ignoring buyer price sensitivity exposes firms to double marginalization and sub-optimal capacity utilization. When market conditions shift, arbitrary cost-driven markups can inadvertently drive prices upward during periods of declining demand, compounding volume loss and accelerating revenue deterioration. Conversely, failing to adjust prices upward in low- sensitivity segments leaves substantial consumer surplus uncaptured (Pindyck and Rubinfeld, 2018).</p>
+    <p>To transcend these structural deficiencies, modern revenue management anchors pricing</p>
+    <p>strategy within the framework of Price Elasticity of Demand (PED). PED quantifies how buyer purchasing behavior responds to price variations across distinct consumer segments, distribution channels, and temporal horizons. This paper examines how PED governs total revenue trajectories and determines optimal markup rules. By systematically integrating elasticity measurement into executive decision-making, enterprise managers transition from ad- hoc financial markups to quantitative, segment-aware yield optimization.</p>
+    <p>2. Conceptual Foundations of Price Elasticity of Demand</p>
+    <p>2.1 Formal Definition and Mathematical Formulation</p>
+    <p>Price Elasticity of Demand (PED) measures the responsiveness of the quantity demanded of a good or service to a change in its unit price (Mankiw, 2021). Formally, it is expressed as the percentage change in quantity demanded (\% \Delta Q) divided by the percentage change in price (\% \Delta P):</p>
+    <p>Because the law of demand dictates an inverse relationship between price and quantity, the calculated PED coefficient is natively negative. By convention in economic analysis, the sign is frequently suppressed, and the absolute value \vert{}\text{PED}\vert{} is utilized to evaluate magnitude (Varian, 2014).</p>
+    <p>When evaluating elasticity across a continuous demand function, economists distinguish between marginal variations at a single point and discrete adjustments over an empirical price interval.</p>
+    <p>* Point Price Elasticity: Measures elasticity at a specific point on a demand curve using the derivative of the demand function with respect to price:</p>
+    <p>This formulation is applicable when the market demand function Q = f(P) is explicitly known and continuous, allowing management to evaluate micro-adjustments in real-time pricing environments (Besanko et al., 2017).</p>
+    <p>* Arc (Midpoint) Elasticity: When firms observe discrete historical price shifts between two distinct coordinates (P_1, Q_1) and (P_2, Q_2), calculating standard percentage changes introduces asymmetry (the elasticity value varies depending on whether P_1 or P_2 serves as the denominator base). To eliminate this directional bias, the midpoint formula calculates elasticity across the midpoint of the price and quantity intervals:</p>
   </div>
 </article>
 

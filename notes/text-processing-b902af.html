@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,29 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Text Processing</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Text Processing. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10.</p>
+    <p>They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
+    <p>The contents of this page have dubious copyright status, as great portions of some of my revision notes are verbatim from the lecture slides, what the lecturer wrote on the board, or what they said. Additionally, lots of the images have been captured from the lecture slides.</p>
+    <p>A proposed definition of text processing is the creation, storage and access of text in digital form by computer.</p>
+    <p>Reasons for studying text processing includes the web, which gives access to a large corpus of text (in particular dealing with information overload, and the perceived premium on technology that can facilitate information access), as well as the automatic creation and update of web content.</p>
+    <p>Other reasons include the shift from databases to metadata (accessing semantic tags, and the automatic creation and update of metadata), and a convergence with NLP (technology that seeks to understand texts). Text processing is usually seen to have a more modest, engineering aim, but the two fields are converging and increasingly borrowing ideas and techniques from each other - particularly in statistical language processing. The distinction between the two areas is commonly seen in terms of whether a task requires some understanding of language or special linguistic knowledge.</p>
+    <p>Some applications of text processing include information retrieval (IR), which is concerned with the development of algorithms and models for retrieving relevant documents from text collections (ranging from a few hundred electronically stored documents, such as journal papers, to the billions of pages on the web). IR starts with a query, commonly just 2 or 3 words in the case of Internet search engines (but there is debate whether this is enough), and is also</p>
+    <p>concerned with the algorithms that choose the relevant documents, and also how to rank these relevant documents. Currently, much work is still left to the user - selecting which of the returned documents are relevant, and then actually extracting the relevant information from these documents.</p>
+    <p>IR contrasts with information extraction (IE). IE recognises specific information in documents and makes it available to subsequent automated processes. The type of information to be extracted must be decided in advance.</p>
+    <p>The information recognised can be divided into classes of important entities (e.g., names, locations, dates, etc), and important relations amongst the entities. The information recognised can be extracted and stored in a structured record (e.g., a database), or tagged with metadata in the document itself.</p>
+    <p>Another application is text categorisation, such as in e-mail for spam filtering. This is usually achieved by having a set of documents that are representative of each category (using statistical or probabilitic methods to decide which set of a documents a new document is most like).</p>
+    <p>Linguists have assumed that language can be described at a number of levels, which can be studied independently. These levels of linguistic description include:</p>
+    <p>Phonetics - studying how to describe and classify speech sounds;</p>
+    <p>Phonology - studying the principles that govern how speech sounds are used in human language, identifying the minimal units (phonemes) that distinguish words and explains how these phonemes may be combined in words for each language;</p>
+    <p>Graphetics - studying the physical symbols making up writing systems;</p>
+    <p>Graphology - analogous to phonology, this studies the systems of symbols used in languages, their patterns and variations, and identifies the smallest units whose change affects meaning (graphemes);</p>
+    <p>Morphology - studying the structure of words, and identifying the smallest meaningful elements</p>
   </div>
 </article>
 

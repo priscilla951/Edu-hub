@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,30 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Software Reuse</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Software Reuse. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>When constructing software, developers commonly use libraries and frameworks, which consist of code that</p>
+    <p>was written by other developers. Libraries typically provide some functions, which you can call in your code,</p>
+    <p>and frameworks typically provide application skeletons, which can call your code. For example, you can have a</p>
+    <p>library that provides encryption functionality and a framework that facilitates the development of web</p>
+    <p>applications. Both libraries and frameworks are common in software development, and it is common to</p>
+    <p>combine them. Libraries can be static, which are linked to your code at compile time, or dynamic, which are</p>
+    <p>linked to your code when it executes. Because static libraries are linked at compile time, you must recompile</p>
+    <p>the program when the library is modified. On the other hand, a dynamic library is in a separate file, and thus it</p>
+    <p>Some programming languages, such as Java, provide ready-to-use code as part of a language</p>
+    <p>code may be invoked via an application programming interface (API) and it involves implementation of</p>
+    <p>common data structures and operations on them. Software applications may also leverage external APIs that</p>
+    <p>allow developers to access functionality or data. For example, the United States Postal Service (USPS) provides</p>
+    <p>an API that can be used to get shipping rates, track packages, schedule package pickups, and more. There is</p>
+    <p>no need for a developer to write new code to do this, but rather they can tap into the USPS API instead.</p>
+    <p>It might seem that we do not need to write code anymore because we can assemble applications from existing</p>
+    <p>components, but, unfortunately, it does not work this way. One of the reasons is that we usually want to</p>
+    <p>customize functionality, and another reason is that even if an existing component is a good fit for a project, we</p>
+    <p>are often not allowed to use it due to legal reasons. Each component is published under legal terms called</p>
   </div>
 </article>
 

@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,31 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Computing By Graph Transformation</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Computing By Graph Transformation. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Graphs are flexible structures for representing objects and the relations between objects. They are ubiquitous in computer science, and lend themselves nicely to a natural visualisation.</p>
+    <p>A large body of mathematical knowledge has developed around graphs known as graph theory.</p>
+    <p>Graphs consist of nodes, or vertices, typically represented using dots or circles, and edges, which are represented using lines. Directed edges typically have an arrow indiciating direction. Vertices and edges in graphs can be labelled.</p>
+    <p>Different varieties of graphs exist, such as restrictons on parallel edges, or loops, or even graphs with hyperedges (edges that connect more than 2 nodes).</p>
+    <p>We can formally define a graph as so. If we let LV be a set of node labels, and LE a set of edge labels and L = ‹LV, LE›, then a graph over L is a system G = ‹ VG, EG, sG, tG, lG, mG ›, where VG and EG are finite sets of vertices and edges, sG, tG : EG → VG are functions assigning a source and a target to each edge, and lG : VG → LV and mG : EG → LE are functions assigning a label to each node and edge.</p>
+    <p>If VG = ∅, then G is called the empty graph, and can be denoted by ∅.</p>
+    <p>Concrete graphs are represented in tabular form and include identifiers (note, different from labels!) for the nodes and edges. Abstract graphs are represented diagramatically and do not include the identifiers, just the structure (including labels).</p>
+    <p>Isomorphic graphs are graphs with the same structure (abstract graph), but not necessarily the same concrete graph (i.e., the identifiers can be different).</p>
+    <p>Given graphs G and H over L, a graph morphism g : G → H is a pair of mappings g = &amp;lasquo; gV : VG → VH, gE : EG → EH &amp;rasquo;, such that for all e ∈ EG and v ∈ VG:</p>
+    <p>gV(sG(e)) = sH(gE(e)) - that is, all sources are preserved;</p>
+    <p>gV(tG(e)) = tH(gE(e)) - that is, all targets are preserved;</p>
+    <p>lG(v) = lH(gV(v)) - that is, node labels are preserved;</p>
+    <p>mG(e) = mH(gE(e)) - that is, edge labels are preserved.</p>
+    <p>We say a graph morphism g : G → H is injective, surjective or bijective if gV and gE are injective, subjective or bijective.</p>
+    <p>A bijective graph morphism g : G → H is an isomorphism. In this case, G and H are isomorphic, which is denoted by G =~ H (note, the ~ should be on top of the =, but I can&#x27;t typeset that in HTML).</p>
+    <p>An abstract graph [G] is the isomorphism class of a graph G: [G] = { G′ | G =~ G′ }.</p>
+    <p>Given graph morphisms f : F → G, and g : G → H, the composition of g o f: G → H is defined by g o f = &amp;lasquo; gV o fV, gE o fE &amp;rasquo;.</p>
+    <p>For all graph morphisms f : F → G and g : G → H, g o f is a graph morphism from F to H.</p>
+    <p>Graph G is a subgraph of graph H, denoted by G ⊆ H, if VG ⊆ VH, EG ⊆ EH, and &amp;forall e ∈ EG, v ∈ VG:</p>
   </div>
 </article>
 

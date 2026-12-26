@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,28 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Functions In Computer Science</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Functions In Computer Science. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Functions are sometimes referred to as, or replaced by, subroutines, subprograms, procedures, or methods.</p>
+    <p>Some computer scientists consider them to be flow of control constructs because calling upon a function to do</p>
+    <p>a job pulls the execution out of the regular sequence. In general, function call is code which invokes the</p>
+    <p>function as well as passes to it values that may be needed for it to do its job while being designed to return</p>
+    <p>values back to the place at which the function was called. However, in some programming languages such as</p>
+    <p>C, functions can only return a value of a given type or no value. In that case, function parameters may be</p>
+    <p>passed as references (i.e., by passing a pointer as a parameter) and the values associated with these</p>
+    <p>A JavaScript alert is an API function that is designed to send a message to a web page and wait for the user to</p>
+    <p>acknowledge it via an OK button, for example. The following illustrates code that invokes such</p>
+    <p>This refers to the need for a program to be broken into various tasks. An employee program would probably</p>
+    <p>be carrying out many tasks, one of which might be to compute the weekly salary. Modular design allows us to</p>
+    <p>specify these tasks, name them, and call upon them without the finished code. We can define the tasks as</p>
+    <p>functions and build the stub of them without all the details. Then we can call them from our main flow of</p>
+    <p>If we had to change the way we pay our employees, perhaps due to a change in deductions, we have to</p>
+    <p>change that code in a multitude of places. By using a function to carry out the job for all employees, changes</p>
+    <p>can be limited to just one place in the code.</p>
   </div>
 </article>
 

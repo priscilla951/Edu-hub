@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,24 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Measures Of Central Tendency</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Measures Of Central Tendency. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>also known as outliers, can significantly impact measures of central tendency, namely the mean, median, and mode, in different ways. Here’s a breakdown of how each of these measures is affected:</p>
+    <p>- **Definition**: The mean is the arithmetic average of a data set, calculated by adding all the values together and dividing by the number of values.</p>
+    <p>- **Effect of Extreme Values**: The mean is sensitive to extreme values. When an outlier is present, especially if it is significantly higher or lower than the rest of the data, it can skew the mean. For example, in the data set {1, 2, 3, 4, 100}, the mean is (1 + 2 + 3 + 4 + 100) / 5 = 22, which does not accurately represent the central tendency of the majority of the data points. As a result, the mean might give a misleading indication of where most data points lie.</p>
+    <p>- **Definition**: The median is the middle value in a data set when values are arranged in ascending or descending order. If there is an even number of observations, the median is the average of the two middle values.</p>
+    <p>- **Effect of Extreme Values**: The median is robust to extreme values. It only depends on the order of the values and not their absolute magnitudes. Using the same example as before, when the data set is {1, 2, 3, 4, 100}, the median is 3. This gives a better representation of the central tendency of the core data points, providing a more accurate reflection of where the bulk of the data lies, regardless of the presence of the outlier.</p>
+    <p>- **Definition**: The mode is the value that appears most frequently in a data set. A data set may have one mode (unimodal), more than one mode (bimodal or multimodal), or no mode at all.</p>
+    <p>- **Effect of Extreme Values**: The mode is generally not influenced by extreme values in the same way as the mean is, but it can be affected if an extreme value occurs frequently. For</p>
+    <p>instance, in the data set {1, 1, 1, 2, 3, 100}, the mode is 1. Here, the presence of the outlier (100) does not change the mode, as it occurs less frequently. However, if an outlier were to appear multiple times (e.g., {1, 100, 100, 100, 100}), it could become the mode, overshadowing the more common value of 1.</p>
+    <p>- **Mean**: Highly sensitive to extreme values, leading to potential distortion of the center of a data set.</p>
+    <p>- **Median**: Resistant to extreme values, offering a more reliable measure of central tendency in skewed distributions.</p>
+    <p>- **Mode**: Generally unaffected by extreme values unless the outlier occurs frequently.</p>
+    <p>When analyzing data, understanding the implications of extreme values on these measures is crucial for drawing valid conclusions and accurately interpreting the data. In situations where outliers are present, it may be more appropriate to report the median and mode rather than the mean to provide a clearer picture of the data&#x27;s tendency.</p>
   </div>
 </article>
 

@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,25 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Algorithms For Graphical Method</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Algorithms For Graphical Method. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Originally, AI researchers didn&#x27;t like use probability for dealing with uncertainty. This has changed recently, and probability theory is now the most common approach taken with uncertainty in AI, with Bayesian networks being the most popular implementation. The main problem with probability in AI is that most of the problems are NP-hard.</p>
+    <p>Probability is defined in one of two ways. It is either the degree of belief in a statistic, or the frequency of occurance in an infinite population.</p>
+    <p>The Yule-Simpson paradox basically states how breaking down a set of figures can show a very different picture than it first seems from looking at a high level overview.</p>
+    <p>If we consider a table of fictitious data, then we have columns of variables (in this case which has two values), a field header, and for each possible combination, a count. A less compact possibility is to list each combination for each time it occurs.</p>
+    <p>Such a table is called a discrete contingency table. This table is really a flattened version of an n -dimensional object: one dimension for each variable For continuous data, contingency tables are not suitable and new methods are needed. Unfortunately, there is not enough time in AGM to cover these techniques.</p>
+    <p>A contingency table tells us what has been observed in the past; it contains data. We need to move from this data to probability. A simple way to create this probability distribution from the</p>
+    <p>data is to find the sum of all counts, and divide by the count for each cell in the total. This probability distribution results in what is effectively a prediction of what&#x27;s likely in the future, and this specific method produces a joint probability distribution.</p>
+    <p>It is a distribution because a probability mass of 1 has been distributed over the 8 cells. What makes it a probability distribution is because each individual number is a probability, and the joint probability distribution comes from each probability corresponding to a joint instantiation of the 3 variables.</p>
+    <p>This is also an example of maximum likelihood estimation. It is important to note that it is only an estimation since the distribution it produces is an estimate of some unknown true distribution.</p>
+    <p>Putting aside the joint structure of our distribution, our maximum likelihood estimation distribution defines a probability distribution with 8 possible outcomes, like throwing a biased 8- sided die. Given a fixed data size, it defines a multinomial distribution over all the possible datasets of that size. Adopting a multinomial distribution is tantamount to assuming that each datapoint is independently &#x27;drawn&#x27; from our probability distribution.</p>
+    <p>That is, our multinomial distribution is the probability of that particular observed data set happening. The data set that has the highest multinomial distribution is the most likely set to occur within that probabilistic model. It should be the same as or very close to the observed data. To figure out the highest possible data set, we could use calculus, but plugging in the numbers from the observed dataset generally works just as well.</p>
+    <p>A probabilistic model imposes structural constraints on what the true probability distribution, and a graphical model is just one type of probabilistic model. Formally, a model is just a set of probability distributions.</p>
+    <p>We can think of probabilistic models as qualitative structural constraints, where in a graphical model, fewer edges mean more constraints, where all nodes connected mean there are no restrictions, and no nodes are independent.</p>
   </div>
 </article>
 

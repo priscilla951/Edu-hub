@@ -12,7 +12,6 @@
     --bg: #f6f7fb;
     --surface: #ffffff;
     --ink: #172033;
-    --muted: #52607a;
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
@@ -25,7 +24,7 @@
     line-height: 1.78;
   }
   .note-shell {
-    max-width: 76ch;
+    max-width: 78ch;
     margin: 2.25rem auto 4rem;
     padding: 0 1.25rem;
   }
@@ -36,22 +35,9 @@
     padding: clamp(1.5rem, 4vw, 3rem);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
   }
-  .note-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 1rem;
-  }
   .note-card h1, .note-card h2 {
     line-height: 1.3;
     margin: 2rem 0 0.85rem;
-    color: var(--ink);
   }
   .note-card h1 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin-top: 0; }
   .note-card h2 {
@@ -63,34 +49,32 @@
     margin: 0 0 1.15rem;
     font-size: 1.03rem;
   }
-  .note-bullets {
-    margin: 1rem 0 1.75rem;
-    padding-left: 1.35rem;
-  }
-  .note-bullets li {
-    margin-bottom: 0.65rem;
-  }
-  .note-callout {
-    margin-top: 2rem;
-    padding: 1.15rem 1.35rem;
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 0 12px 12px 0;
-    color: var(--ink);
-  }
 </style>
 </head><body>
 <article class="note-shell">
   <div class="note-card">
-    <span class="note-kicker">Study Notes</span>
     <h1>Models Of Computation</h1>
-    <h2>Extracted Study Excerpt</h2>
-      <p>Study reference for Models Of Computation. Open the attached PDF to inspect scanned sheets, formulas, or figures.</p>
-    <h2>Key Takeaways &amp; Review</h2>
-    <ul class="note-bullets">
-        <li>Review the original PDF directly for full-page layout.</li>
-    </ul>
-
+    <h2>Opening Study Excerpt</h2>
+    <p>Computers include basic algorithms for solving problems like adding, subtracting, or comparing two numbers.</p>
+    <p>Computers, owing to their roots in calculators, are optimized to solve these problems; these basic algorithms</p>
+    <p>are constant-time operations. What programming offers is the ability to define our own algorithms that can be</p>
+    <p>used to solve more complex problems, such as searching, sorting, and hashing. Unfortunately, these</p>
+    <p>programmed algorithms are not as fast as basic operations. We have even seen certain problems deal with a</p>
+    <p>combinatorial explosion in the number of potential solutions. For many of these problems, the best-known</p>
+    <p>algorithms do not do much better than brute-force, which takes exponential time.</p>
+    <p>In the bigger picture, computer science engages the central question of how humans can encode intelligence.</p>
+    <p>Our discussion of algorithm design grounded the activity in problem modeling, the process of encoding a</p>
+    <p>complex real-world phenomenon or problem in a more abstract or simple form. How is problem</p>
+    <p>constrained by the model of computation, or the rules of the underlying computer that executes an algorithm?</p>
+    <p>Why are certain problems challenging for computers to execute?</p>
+    <p>Combinatorial explosion poses a problem for computer algorithms because our model of computation</p>
+    <p>assumes computers only have a single thread of execution and only execute one basic operation on each step.</p>
+    <p>If we overturn some part of this assumption, either by creating computers with multiple processors or by</p>
+    <p>creating more sophisticated operations, then it might be possible to deal with combinatorial explosion. Almost</p>
+    <p>all of today’s computer hardware, ranging from massive supercomputers to handheld smartphones, rely at</p>
+    <p>least to some degree on expanding the model of computation to compute solutions to problems more</p>
+    <p>efficiently. Even so, much of today’s computer hardware still relies on the same fundamental programming</p>
+    <p>assumptions: that there are variables to represent data and arithmetic or logical operations.</p>
   </div>
 </article>
 
