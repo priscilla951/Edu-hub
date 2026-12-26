@@ -33,3 +33,23 @@ with open(os.path.join("notes", "index.html"), "w", encoding="utf-8") as out:
 
 print(f"Built {len(links)} note pages + notes/index.html")
 
+
+import glob
+import xml.etree.ElementTree as ET
+
+ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
+ET.register_namespace("", ns)
+tree = ET.parse("sitemap.xml")
+root = tree.getroot()
+kept = [u for u in list(root) if "/notes/" not in (u.findtext(f"{{{ns}}}loc") or "")]
+root[:] = kept
+urls = ["https://eduhubnotes.com/notes/"] + [
+    "https://eduhubnotes.com/" + p.replace("\\", "/")
+    for p in sorted(glob.glob("notes/*.html"))
+    if not p.endswith("/index.html")
+]
+for loc in urls:
+    u = ET.SubElement(root, f"{{{ns}}}url")
+    ET.SubElement(u, f"{{{ns}}}loc").text = loc
+tree.write("sitemap.xml", encoding="utf-8", xml_declaration=True)
+print(f"Synced {len(urls)} /notes/ URLs in sitemap.xml")
