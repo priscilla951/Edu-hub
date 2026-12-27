@@ -65,10 +65,19 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "More About Exponential Growth", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/more-about-exponential-growth-c75e8b.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "More About Exponential Growth", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/more-about-exponential-growth-c75e8b.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script><link href="../assets/article-style.css" rel="stylesheet"/></head><body>
 <div class="wrap">
 <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-<article class="card article-body">
+<article class="card article-body edu-article">
+<nav aria-label="Article language" class="edu-lang-bar">
+<button aria-pressed="true" class="edu-lang-btn" data-lang="en" type="button">English</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="fr" type="button">Français</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="es" type="button">Español</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="pt" type="button">Português</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="it" type="button">Italiano</button>
+</nav>
+<div id="google_translate_element" style="display:none;"></div>
+
 <span class="tag">Study Notes</span>
 <h1>More About Exponential Growth</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>More About Exponential Growth</li><li>. Which</li><li>Problem 4: 4 × 5</li></ul></aside>
 <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
@@ -125,4 +134,33 @@
 <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
 </article>
 </div>
-</body></html>
+<script id="edu-lang-switcher">
+(function () {
+  const buttons = document.querySelectorAll(".edu-lang-btn");
+  function setCookie(lang) {
+    const val = lang === "en" ? "/en/en" : "/en/" + lang;
+    document.cookie = "googtrans=" + val + ";path=/";
+    document.cookie = "googtrans=" + val + ";domain=" + location.hostname + ";path=/";
+  }
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const lang = btn.dataset.lang;
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      setCookie(lang);
+      const combo = document.querySelector(".goog-te-combo");
+      if (combo) {
+        combo.value = lang;
+        combo.dispatchEvent(new Event("change"));
+      } else {
+        location.reload();
+      }
+    });
+  });
+})();
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    { pageLanguage: "en", includedLanguages: "en,fr,es,pt,it", autoDisplay: false },
+    "google_translate_element"
+  );
+}
+</script><script async_="True" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>

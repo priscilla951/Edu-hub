@@ -65,10 +65,19 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Different Forms Of Aggression In Psychology", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/different-forms-of-aggression-in-psychology-101462.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Different Forms Of Aggression In Psychology", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/different-forms-of-aggression-in-psychology-101462.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script><link href="../assets/article-style.css" rel="stylesheet"/></head><body>
 <div class="wrap">
 <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-<article class="card article-body">
+<article class="card article-body edu-article">
+<nav aria-label="Article language" class="edu-lang-bar">
+<button aria-pressed="true" class="edu-lang-btn" data-lang="en" type="button">English</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="fr" type="button">Français</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="es" type="button">Español</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="pt" type="button">Português</button>
+<button aria-pressed="false" class="edu-lang-btn" data-lang="it" type="button">Italiano</button>
+</nav>
+<div id="google_translate_element" style="display:none;"></div>
+
 <span class="tag">Study Notes</span>
 <h1>Different Forms Of Aggression In Psychology</h1>
 <aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Full-text article conversion with scannable headings, short paragraphs, and personal identifiers</li><li>EXAMINE ANY FIVE STRATEGIES YOU WOULD USE TO CONTROL DIFFERENT FORMS OF AGGRESSION IN YOUR</li><li>inflicting damage or destruction upon another</li><li>another individual who does not wish to be harmed, this is according to Baron and</li><li>like aggression from one point of view may not look that way from another and the same harmful behavior may or may not be considered harmful depending o its…</li></ul></aside><p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
@@ -130,4 +139,33 @@
 <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
 </article>
 </div>
-</body></html>
+<script id="edu-lang-switcher">
+(function () {
+  const buttons = document.querySelectorAll(".edu-lang-btn");
+  function setCookie(lang) {
+    const val = lang === "en" ? "/en/en" : "/en/" + lang;
+    document.cookie = "googtrans=" + val + ";path=/";
+    document.cookie = "googtrans=" + val + ";domain=" + location.hostname + ";path=/";
+  }
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const lang = btn.dataset.lang;
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      setCookie(lang);
+      const combo = document.querySelector(".goog-te-combo");
+      if (combo) {
+        combo.value = lang;
+        combo.dispatchEvent(new Event("change"));
+      } else {
+        location.reload();
+      }
+    });
+  });
+})();
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    { pageLanguage: "en", includedLanguages: "en,fr,es,pt,it", autoDisplay: false },
+    "google_translate_element"
+  );
+}
+</script><script async_="True" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
