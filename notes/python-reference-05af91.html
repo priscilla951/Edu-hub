@@ -72,7 +72,7 @@
 <h1>Python Reference</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Python Reference</li><li>Operation Symbol Example Value</li><li>Add + 3 + 5 8</li><li>Subtract - 72 - 21 51</li></ul></aside>
 <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
 <section><span class="page-tag">Page 1</span><h3>Python Reference</h3>
-<p>“All programmers are playwrights and all computers are lousy actors.”1</p>
+<p>"All programmers are playwrights and all computers are lousy actors."1</p>
 <ul><li>1 Introduction</li></ul>
 <p>This chapter is a quick introduction to Python. It will have a different structure than other chapters, presenting some Python along with examples.</p>
 <p>This chapter is not comprehensive: Python, like most computer languages, is extensive, and the Python programming language has been the topic of many entire books. So the material in this chapter is only an introduction that will focus on the basics of Python you need for the class.</p>
@@ -85,16 +85,16 @@
 <p>189 190 CHAPTER 12. PYTHON REFERENCE</p>
 <ul><li>2 Getting Started with The Python Interpreter</li></ul>
 <p>To use Python on the CSE lab machines, you can type python after opening a terminal window. This should put you in the interpreter, and you should see a &gt;&gt;&gt; prompt.</p>
-<p>(If this doesn’t work, see a TA.) At the Python prompt you can type in Python statements. Here is an example, including what happens if you make a syntax error: &gt;&gt;&gt; snowDepth = 5 &gt;&gt;&gt; print snowDepth 5 &gt;&gt;&gt; set beehiveCount = 2 File "&lt;stdin&gt;", line 1 set beehiveCount = 2 ^ SyntaxError: invalid syntax &gt;&gt;&gt; beehiveCount = 2 &gt;&gt;&gt; print beehiveCount 2 To exit the interpreter, type CNTL-d, that is, press the control and (lower case) d at the same time. Section 12.16 below will explain some additional use of the interpreter.</p></section><section><span class="page-tag">Page 4</span>
+<p>(If this doesn't work, see a TA.) At the Python prompt you can type in Python statements. Here is an example, including what happens if you make a syntax error: &gt;&gt;&gt; snowDepth = 5 &gt;&gt;&gt; print snowDepth 5 &gt;&gt;&gt; set beehiveCount = 2 File "&lt;stdin&gt;", line 1 set beehiveCount = 2 ^ SyntaxError: invalid syntax &gt;&gt;&gt; beehiveCount = 2 &gt;&gt;&gt; print beehiveCount 2 To exit the interpreter, type CNTL-d, that is, press the control and (lower case) d at the same time. Section 12.16 below will explain some additional use of the interpreter.</p></section><section><span class="page-tag">Page 4</span>
 <ul><li>3 Basics: Data Types and Operations</li></ul>
 <p>An earlier chapter discussed data and data representation. How does Python deal with data?</p>
-<p>As you might expect from the earlier discussion, Python has many data types. In this section we’ll cover a few of them that you’ll use in this class.</p></section><section><span class="page-tag">Page 5</span>
+<p>As you might expect from the earlier discussion, Python has many data types. In this section we'll cover a few of them that you'll use in this class.</p></section><section><span class="page-tag">Page 5</span>
 <ul><li>3.1 Numbers</li></ul>
 <p>Recall from the chapter on data representation that computers distinguish between integers and floating point numbers. This is reflected in many languages, including Python: when working with numbers we often need to specify if they are integers or floating point numbers.</p>
-<p>Decimal integers are represented by strings of digits with negative numbers preceded by a minus sign: 42, 0, and -65536 are all integers. However, a few cautions: First, don’t include commas in Python numbers.</p>
+<p>Decimal integers are represented by strings of digits with negative numbers preceded by a minus sign: 42, 0, and -65536 are all integers. However, a few cautions: First, don't include commas in Python numbers.</p>
 <p>For example, the last number above was not written as -65,536. Here is the result from the Python interpreter if you do mistakenly use a comma: &gt;&gt;&gt; 2 * -65,536 (-130, 536) 12.3.</p>
-<p>BASICS: DATA TYPES AND OPERATIONS 191</p></section><section><span class="page-tag">Page 6</span><p>Whatever is happening here, it is very likely not what we want. The second caution is don’t include leading zeros in decimal numbers.</p>
-<p>For example, even though 042 base 10 is, strictly speaking, equivalent to 42 base 10, we likely wouldn’t write the former. Python doesn’t like the 042 either.4 Third, don’t include a trailing decimal point, such as writing 42 as 42.</p>
+<p>BASICS: DATA TYPES AND OPERATIONS 191</p></section><section><span class="page-tag">Page 6</span><p>Whatever is happening here, it is very likely not what we want. The second caution is don't include leading zeros in decimal numbers.</p>
+<p>For example, even though 042 base 10 is, strictly speaking, equivalent to 42 base 10, we likely wouldn't write the former. Python doesn't like the 042 either.4 Third, don't include a trailing decimal point, such as writing 42 as 42.</p>
 <p>When Python sees a number with a decimal point, it interprets it as a floating point number: &gt;&gt;&gt; 2 * 4.</p>
 <ul><li>0</li></ul>
 <p>If you wish, you can represent integers in binary or hexadecimal. To represent a number in binary, prefix it with an 0b.</p>
@@ -106,13 +106,13 @@
 <ul><li>02e23, (in conventional scientific notation 6.02 × 1023), very negative numbers, such as</li><li>2.0542e45, (−2.0542×1045), and very small numbers, such as 6.626e-34 (6.626×10−34)</li></ul>
 <p>are also possible.</p>
 <ul><li>3.2 Text</li></ul></section><section><span class="page-tag">Page 8</span><p>Working with text in Python is simpler than working with numbers. To indicate a string of text, simply enclose it in either single or double quotes.</p>
-<p>For example, ‘King Canute’ and "King Canute" are both the same string. Notice you can include spaces within the string.</p>
+<p>For example, 'King Canute' and "King Canute" are both the same string. Notice you can include spaces within the string.</p>
 <p>One complication with text is that we sometimes want to include special characters in a text string. For example, what if we want to have quotation marks within a string?</p>
 <p>A string attempt such as "He said, "You did well."" does not work: it causes a syntax error in Python. With quotation marks, you can include a single quote within a double-quote delimited string, or vice versa.</p>
-<p>For example, ‘He said, "You did well."’ does work. But what if you want both single and double quotes in the string?</p>
-<p>Or what if we want other special characters such as a tab or line break? A way to indicate special characters in Python is by prefixing them with a specially designated character, the backslash character \, as shown: 4Actually it doesn’t object to it, but it interprets it as an octal or base 8 number. 192 CHAPTER</p></section><section><span class="page-tag">Page 9</span>
+<p>For example, 'He said, "You did well."' does work. But what if you want both single and double quotes in the string?</p>
+<p>Or what if we want other special characters such as a tab or line break? A way to indicate special characters in Python is by prefixing them with a specially designated character, the backslash character \, as shown: 4Actually it doesn't object to it, but it interprets it as an octal or base 8 number. 192 CHAPTER</p></section><section><span class="page-tag">Page 9</span>
 <ul><li>PYTHON REFERENCE</li></ul>
-<p>&gt;&gt;&gt; print "A line with a \t tab and a \n line break" A line with a tab and a line break &gt;&gt;&gt; print "A line with a single quote \’, double quote \", and backslash \\." A line with a single quote ’, double quote ", and backslash \.</p>
+<p>&gt;&gt;&gt; print "A line with a \t tab and a \n line break" A line with a tab and a line break &gt;&gt;&gt; print "A line with a single quote \', double quote \", and backslash \\." A line with a single quote ', double quote ", and backslash \.</p>
 <ul><li>3.3 Booleans</li></ul>
 <p>Boolean variables are variables whose value can be True or False. They are often used to indicate the status of a condition, for example leftValveOpen = True.</p>
 <p>Remember to capitalize the first letter in True and False.</p>
@@ -120,7 +120,7 @@
 <ul><li>4.1 Variable Names</li></ul>
 <p>There are rules for what constitutes a valid variable name in Python. Variable names must start with an uppercase alphabetic character, a lowercase alphabetic character, or an underscore.</p>
 <p>This first character can then be followed by zero or more uppercase alphabetic characters, lowercase characters, underscores, or digits. So, for example, dog, Cat, zebra87, _mandrillCount, and platypus_count are all valid variable names, while 5dog, Cat!, and octop@us are not.</p>
-<p>As mentioned in an earlier chapter, it is better to have descriptive variable names, for example baboonCount rather than just b. This makes programs easier to read and understand. Python allows multiword variable names; it is good practice to separate the words by underscores (e.g., baboon_count) or use “camelCase,” that is, capitalizing the first letter of each word (other than perhaps the first).</p></section><section><span class="page-tag">Page 11</span>
+<p>As mentioned in an earlier chapter, it is better to have descriptive variable names, for example baboonCount rather than just b. This makes programs easier to read and understand. Python allows multiword variable names; it is good practice to separate the words by underscores (e.g., baboon_count) or use "camelCase," that is, capitalizing the first letter of each word (other than perhaps the first).</p></section><section><span class="page-tag">Page 11</span>
 <p>However, including blank spaces within variable names is not allowed.</p>
 <ul><li>4.2 Assignment and Use</li></ul>
 <p>A Python statement such as threadCount = 500 assigns 500 to the variable threadCount. The left side of the assignment statement is a variable name, which is followed by the assignment operator =.</p>
@@ -162,7 +162,7 @@
 <ul><li>3.0</li></ul>
 <p>In the first test here we are doing integer division, and the result is an integer. The result is rounded down to the next lowest integer.</p>
 <p>The rounding is always down, regardless of whether any fractional part is greater than 1/2 or not. For example, 8/3 is 2, not 3.</p>
-<p>Also “rounded down” means what you expect when the result is positive: just drop any fractional part. However, as the second test shows, when the result is negative, “rounded down” means going more negative; so in the case of -7/3 the result is -3, not -2.</p>
+<p>Also "rounded down" means what you expect when the result is positive: just drop any fractional part. However, as the second test shows, when the result is negative, "rounded down" means going more negative; so in the case of -7/3 the result is -3, not -2.</p>
 <p>The third and fourth tests show what happens when one or both numbers is a floating point number: the result is a floating point number. The rule with usual division, i.e., with the / operator, is that the result is an integer only if both numbers are integers, otherwise the result is a floating point number. This is true even if the result of dividing two floating point numbers comes out evenly.</p></section><section><span class="page-tag">Page 17</span>
 <p>For example,</p>
 <ul><li>0/3.0 yields 2.0; note this is represented as a floating point number rather than</li></ul>

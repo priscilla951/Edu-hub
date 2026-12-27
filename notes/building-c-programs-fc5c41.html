@@ -76,17 +76,17 @@
 <p>By the end of this section, you will be able to:</p>
 <ul><li>Write C code using fundamental elements of the language</li><li>Summarize the steps to develop a C program</li><li>Understand the process to compile and run a C program</li><li>Describe how linking is used in a C program</li><li>Understand how to apply version control management</li></ul>
 <p>As discussed, a programming language is a kind of computational model that is used to write programs. C is a popular middle-level language that is widely used to create systems software.</p>
-<p>This section is a crash course in the essentials of C. Introduction to C</p></section><section><span class="page-tag">Page 2</span><p>The C programming language was invented in 1972 by Dennis Ritchie of Bell Labs (Figure 4.15) and popularized by the book The C Programming Language by Brian Kernighan and Dennis Ritchie. C’s peculiar name—a single letter—was a pragmatic choice, since C replaced an earlier language named B.</p>
+<p>This section is a crash course in the essentials of C. Introduction to C</p></section><section><span class="page-tag">Page 2</span><p>The C programming language was invented in 1972 by Dennis Ritchie of Bell Labs (Figure 4.15) and popularized by the book The C Programming Language by Brian Kernighan and Dennis Ritchie. C's peculiar name—a single letter—was a pragmatic choice, since C replaced an earlier language named B.</p>
 <p>C is a procedural, middle-level language that gives programs low-level access to memory. It is a relatively simple language, which makes learning C, and creating a C compiler, easier than for more complex languages.</p>
 <p>This combination of features made C an instant hit, and it has maintained great popularity and import to this day. C has influenced other programming languages, too.</p>
 <p>C++ is a newer language that adds the object</p>
 <ul><li>oriented</li></ul>
 <p>paradigm to C. 156 4 • Linguistic Realization of Algorithms: Low-Level Programming Languages Access for free at openstax.org Figure 4.15 Dennis Ritchie of Bell Labs invented the C programming language.</p>
-<p>(credit: “Dennis Ritchie 2011” by Denise Panyik-Dale/ Wikimedia Commons, CC BY 2.0)</p></section><section><span class="page-tag">Page 3</span><p>Why is C so popular? Mainly because its designers managed to strike a balance between lowlevel and middlelevel features that allows C code to execute at practically the same speed as assembly language, while allowing programmers to be productive enough to create large, dependable, programs.</p>
+<p>(credit: "Dennis Ritchie 2011" by Denise Panyik-Dale/ Wikimedia Commons, CC BY 2.0)</p></section><section><span class="page-tag">Page 3</span><p>Why is C so popular? Mainly because its designers managed to strike a balance between lowlevel and middlelevel features that allows C code to execute at practically the same speed as assembly language, while allowing programmers to be productive enough to create large, dependable, programs.</p>
 <p>C is the programming language behind much of the lower-level software that we depend on, including operating systems, language compilers, assemblers, text editors, print servers, network drivers, language interpreters, and command-line utilities. Here are some specific software products that are written in C:</p>
 <ul><li>The Java virtual machine (ANSI C)</li><li>Linux, an open-source operating system (C, and some assembly)</li><li>Python (C)</li><li>macOS X kernel (C)</li><li>Windows (C, C++)</li></ul></section><section><span class="page-tag">Page 4</span><ul><li>The Oracle database (C, C++)</li><li>Cisco routers (C)</li></ul>
 <p>INDUSTRY SPOTLIGHT Applications of C C is used in a variety of industries. One example is astrophysics, where scientists write programs that simulate the motion of stellar bodies, and control instruments such as telescopes.</p>
-<p>Owing to the large size of the universe, these simulations involve performing calculations on very large arrays of numbers. C’s ability to execute fast, and control the layout of large arrays in memory, is advantageous for this application.</p>
+<p>Owing to the large size of the universe, these simulations involve performing calculations on very large arrays of numbers. C's ability to execute fast, and control the layout of large arrays in memory, is advantageous for this application.</p>
 <p>As a relatively simple language, C is approachable to physicists who are not necessarily expert in computer science. Scientific experiments need to be reproducible, which means that code involved in science needs to work even decades in the future.</p>
 <p>The fact that C has been a stable, popular language for</p></section><section><span class="page-tag">Page 5</span><ul><li>2 • Building C Programs 157 so long means that it is very likely to endure, which cannot be</li></ul>
 <p>said of newer niche languages. One notable feature of C is the way it handle memory.</p>
@@ -111,13 +111,13 @@
 <ul><li>Data types and operators: Every variable in a C program has a data type. Data types dictate</li></ul>
 <p>how much memory is used to store the variable, and which kinds of operators can be used with the variable.</p>
 <ul><li>Recursion support: Recursion is the phenomenon of a system being defined in terms of itself.</li></ul></section><section><span class="page-tag">Page 8</span><p>In code, this means a function may call itself again and again. C supports recursion.</p>
-<p>However, it does not provide a feature called “tail-calling” that makes recursion efficient, so recursion is not used in C as much as in languages that provide tail-calling. A tail call is a function call performed as the final action of a function.</p>
-<p>If the target function of a tail is the same function, the function is said to be tail recursive, which is a special case of recursion. Tail recursion (also called “tail-end recursion”) is useful and helps with code optimizations.</p>
+<p>However, it does not provide a feature called "tail-calling" that makes recursion efficient, so recursion is not used in C as much as in languages that provide tail-calling. A tail call is a function call performed as the final action of a function.</p>
+<p>If the target function of a tail is the same function, the function is said to be tail recursive, which is a special case of recursion. Tail recursion (also called "tail-end recursion") is useful and helps with code optimizations.</p>
 <ul><li>Pointers: A pointer is a variable that holds the memory address of another variable and points</li></ul>
 <p>to that variable (Figure 4.16). Pointers play a crucial role in the C language.</p>
 <p>They are used to store and manage addresses of dynamically allocated blocks in memory in the underlying computer system.</p>
 <h3>Managing</h3>
-<p>hardware devices involves manipulating certain memory locations, and C’s support for pointers is one of the reasons that it is used to implement kernels and device drivers.</p></section><section><span class="page-tag">Page 9</span></section>
+<p>hardware devices involves manipulating certain memory locations, and C's support for pointers is one of the reasons that it is used to implement kernels and device drivers.</p></section><section><span class="page-tag">Page 9</span></section>
 <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Building%20C%20Programs.pdf" rel="noopener" target="_blank">Download Original PDF</a>
 <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
 </article>

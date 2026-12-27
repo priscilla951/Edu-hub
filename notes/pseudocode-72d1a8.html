@@ -73,7 +73,7 @@
 <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
 <section><span class="page-tag">Page 1</span><h3>Pseudocode</h3>
 <p>Learning the basics of pseudocode is not difficult. Instead the challenge is using the basics to specify algorithms.</p>
-<p>This section presents pseudocode basics. In subsequent sections we’ll look at using the basics.</p>
+<p>This section presents pseudocode basics. In subsequent sections we'll look at using the basics.</p>
 <p>Before beginning, we should note there are many different versions of pseudocode. All versions allow you to specify any algorithm, so all versions have much in common.</p>
 <p>However, they often differ in instruction names or other conventions. The version of pseudocode in this class is a simple one.</p>
 <p>However, be aware that different textbooks might use other versions.</p>
@@ -84,23 +84,23 @@
 <p>condition or conditions hold. Line 7 in Algorithm 1 is done only if the condition in Line 6 is true.</p>
 <p>The if statement in Line 6 is an example of a selection statement.</p>
 <ul><li>Repetition. Often there are parts of algorithms that are repeated many times. An</li></ul>
-<p>example of this is the “while loop” in Lines 5–8 in Algorithm 1; this loop allows the algorithm to check each number in the list. Pseudocode must include these three control mechanisms.</p>
+<p>example of this is the "while loop" in Lines 5–8 in Algorithm 1; this loop allows the algorithm to check each number in the list. Pseudocode must include these three control mechanisms.</p>
 <p>Sequence is easy — simply list the steps in order. (Note line numbers are not absolutely necessary, so we will include them only when useful.) Selection uses the if construct and its variants such as if-else.</p>
 <p>Repetition uses while loops or for loops.</p>
 <ul><li>3.2 Indentation</li></ul>
-<p>Notice the indentation in Algorithm 1. This indicates the “scope” of the while and if instructions there. Specifically, the indentation of Lines 6 through 8 indicates the “body” of the while loop that starts in Line 5.</p></section><section><span class="page-tag">Page 3</span>
+<p>Notice the indentation in Algorithm 1. This indicates the "scope" of the while and if instructions there. Specifically, the indentation of Lines 6 through 8 indicates the "body" of the while loop that starts in Line 5.</p></section><section><span class="page-tag">Page 3</span>
 <p>The indentation lets a reader know that the instructions in Lines 6 through 8 should be performed as long as the condition in Line 20 CHAPTER 2. ALGORITHMS 5 is true.</p>
 <p>Once Line 5 is executed when that condition is no longer true, the algorithm skips to Line 9.4 Notice also the further indentation in Line 7. This is the body of the if statement.</p>
 <p>The indentation indicates that this statement should be executed only if the condition in Line 6 is true. If the condition is false, then the algorithm skips Line 7 and resumes with Line 8.</p>
 <p>Line 7 is a single-statement body of the if instruction. Multiple-statement bodies, such as the one for the while loop, are also possible for if statements.</p>
-<p>For example, suppose each time a 0 was found you wanted the algorithm not only to update the count, but also to print a short message. Then you could include another line right after Line 7, with the same level of indentation: 6 If A[i] equals 0, then 7 Set countZeros to countZeros + 1 7b Print ‘No injuries on day ’, i 8 Set i to i + 1 Lines 7 and 7b would be executed if the condition in Line 6 is true. Otherwise, neither would be executed, and the algorithm would skip to Line 8.</p></section><section><span class="page-tag">Page 4</span>
-<p>As Algorithm 1 indicates, you can ‘nest’ control structures. In particular, it has an if statement within a while loop.</p>
-<p>Pseudocode has only a few basic building blocks, but can describe very complicated algorithms because of the ways you can combine these building blocks. You can place loops within loops (this is useful, for example, if you are looping through a table: one loop will step through the columns, the other through the rows), if’s within if’s (useful when you have complicated selection conditions), loops within if’s or if’s within loops, etc.</p></section><section><span class="page-tag">Page 5</span>
+<p>For example, suppose each time a 0 was found you wanted the algorithm not only to update the count, but also to print a short message. Then you could include another line right after Line 7, with the same level of indentation: 6 If A[i] equals 0, then 7 Set countZeros to countZeros + 1 7b Print 'No injuries on day ', i 8 Set i to i + 1 Lines 7 and 7b would be executed if the condition in Line 6 is true. Otherwise, neither would be executed, and the algorithm would skip to Line 8.</p></section><section><span class="page-tag">Page 4</span>
+<p>As Algorithm 1 indicates, you can 'nest' control structures. In particular, it has an if statement within a while loop.</p>
+<p>Pseudocode has only a few basic building blocks, but can describe very complicated algorithms because of the ways you can combine these building blocks. You can place loops within loops (this is useful, for example, if you are looping through a table: one loop will step through the columns, the other through the rows), if's within if's (useful when you have complicated selection conditions), loops within if's or if's within loops, etc.</p></section><section><span class="page-tag">Page 5</span>
 <ul><li>3.3 Other Basic Pseudocode Commands</li></ul>
 <p>In addition to if statements and their variants such as if-else, and while and for statements,5 pseudocode has a few other basic building blocks. Each of these appears in Algorithm 1 above.</p>
 <ul><li>get allows the algorithm to obtain input.</li><li>set allows the algorithm to assign a value to a variable.</li><li>print allows the algorithm to output a message or the value of one or more variables.</li></ul>
-<p>4Note that the loop condition in Line 5 must become false at some point for the algorithm to continue past the loop and eventually stop. A loop that never stops is called an “infinite loop.” 5The if-else and for statements haven’t been discussed yet.</p>
-<p>Problem 3 below contains an example of if-else use. However, for loops won’t appear until later in the class.</p></section><section><span class="page-tag">Page 6</span>
+<p>4Note that the loop condition in Line 5 must become false at some point for the algorithm to continue past the loop and eventually stop. A loop that never stops is called an "infinite loop." 5The if-else and for statements haven't been discussed yet.</p>
+<p>Problem 3 below contains an example of if-else use. However, for loops won't appear until later in the class.</p></section><section><span class="page-tag">Page 6</span>
 <p>2.4. ADDITIONAL COMMENTS ON PSEUDOCODE 21</p>
 <ul><li>stop indicates the termination of the algorithm. Usually it is the last line of the</li></ul>
 <p>algorithm, but complicated algorithms may have more than one stop. For example, it is possible to have a stop statement at the end of an if-body.6 In addition to these basic building blocks, pseudocode can use basic arithmetic and other operations.</p>
@@ -108,39 +108,39 @@
 <ul><li>4 Additional Comments on Pseudocode</li></ul>
 <p>This section contains additional comments on a few potentially confusing aspects of pseudocode.</p></section><section><span class="page-tag">Page 7</span><ul><li>4.1 Different Ways of Expressing an Operation</li></ul>
 <p>There are a number of different ways to express the same concept using pseudocode. For example, suppose we want to set the value of the variable s to 42.</p>
-<p>Ways to write this include s = 42 Set s = 42 Set s to 42 Set the value of s to 42 s &lt;- 42 Whatever way you write operations like this should be precise, and should be used consistently; but otherwise use whichever alternative you feel most comfortable with. Moreover, when you are given an algorithm, recognize that it might use slightly different terms and notation than you’ve seen in class.</p></section><section><span class="page-tag">Page 8</span>
+<p>Ways to write this include s = 42 Set s = 42 Set s to 42 Set the value of s to 42 s &lt;- 42 Whatever way you write operations like this should be precise, and should be used consistently; but otherwise use whichever alternative you feel most comfortable with. Moreover, when you are given an algorithm, recognize that it might use slightly different terms and notation than you've seen in class.</p></section><section><span class="page-tag">Page 8</span>
 <ul><li>4.2 What is a Variable?</li></ul>
-<p>The language surrounding “variables” can be a little complicated. Here are two issues.</p>
+<p>The language surrounding "variables" can be a little complicated. Here are two issues.</p>
 <p>The next subsection discusses an additional one. First, variables can hold any values that can be represented within a computer.</p>
 <p>Often this is a number, e.g., Set x to 42. However, it could also be a list or a character string, for example Set A to the list 1,2,3,4,5 or Set A to the string "TTCCAGC", or 6Some versions of pseudocode omit the stop command with the understanding that an algorithm stops when it runs out of lines to execute.</p>
 <h2>CHAPTER 2. ALGORITHMS Set A to the string "string".</h2>
 <p>Notice in all these cases there is a difference between the variable name, and the variable value. For example, in Set x to 42 the variable name is x, while the value is 42.</p>
-<p>Second, we indicate strings by enclosing them in single or double quotes. So, e.g., the statement Set a to ‘b’ means set the value of the variable a to the single character ‘b’. However, the statement Set a to b means set the value of the variable a to the value of the variable b.</p></section><section><span class="page-tag">Page 9</span>
-<p>Note the reason for the possible confusion here — any character or string can be a variable name, or it can be a character value assigned to a variable. It’s important to keep these two different uses straight.</p>
-<p>Problem 3: To explore the difference between variables names and values further, trace through the following code and figure out what it prints: 1 Set a to ‘x’ 2 Set b to ‘y’ 3 If a equals b then 4 Set a to ‘b’</p>
+<p>Second, we indicate strings by enclosing them in single or double quotes. So, e.g., the statement Set a to 'b' means set the value of the variable a to the single character 'b'. However, the statement Set a to b means set the value of the variable a to the value of the variable b.</p></section><section><span class="page-tag">Page 9</span>
+<p>Note the reason for the possible confusion here — any character or string can be a variable name, or it can be a character value assigned to a variable. It's important to keep these two different uses straight.</p>
+<p>Problem 3: To explore the difference between variables names and values further, trace through the following code and figure out what it prints: 1 Set a to 'x' 2 Set b to 'y' 3 If a equals b then 4 Set a to 'b'</p>
 <h3>5 Else</h3></section><section><span class="page-tag">Page 10</span><h2>Set a to b 7 Print a</h2>
 <h3>8 Stop</h3>
 <p>The answer is at the end of this chapter.</p>
 <ul><li>4.3 Lists, etc.</li></ul>
 <p>Lists, strings, and tables have a variable name (e.g., A in Algorithm 1 above), but contain a number of values. So when working with them we also need to keep track of a string location, list position, etc.</p>
-<p>Consider Set myString to "CGATG". Then the second item in the string is the character ‘G’.</p>
-<p>Notice that if we want to refer to that item we can’t just say “the character ‘G’ in the string” since there can be more than one ‘G’. So in this case there is the string name, A, the location in the string, 2, and the value at that location, ‘G’.</p>
-<p>One additional caution: there are different terms for ‘location’. Some algorithms will reference the second location in the string myString by saying ‘index 2’, ‘slot 2’, ‘subscript 2’, ‘location 2’, ‘entry 2’, ‘item 2’, ‘position 2’, ‘myString[2]’, myString2 and so on. The lack of a standard term and notation for this can be confusing.</p></section><section><span class="page-tag">Page 11</span>
-<p>However if you keep the key point here in mind — that in a list or string there is a name, a location (or index, etc.), and the value in the list or string at that location — you’ll find it easier to work with lists and strings. 2.4.</p>
+<p>Consider Set myString to "CGATG". Then the second item in the string is the character 'G'.</p>
+<p>Notice that if we want to refer to that item we can't just say "the character 'G' in the string" since there can be more than one 'G'. So in this case there is the string name, A, the location in the string, 2, and the value at that location, 'G'.</p>
+<p>One additional caution: there are different terms for 'location'. Some algorithms will reference the second location in the string myString by saying 'index 2', 'slot 2', 'subscript 2', 'location 2', 'entry 2', 'item 2', 'position 2', 'myString[2]', myString2 and so on. The lack of a standard term and notation for this can be confusing.</p></section><section><span class="page-tag">Page 11</span>
+<p>However if you keep the key point here in mind — that in a list or string there is a name, a location (or index, etc.), and the value in the list or string at that location — you'll find it easier to work with lists and strings. 2.4.</p>
 
 <ul><li>4.4 Variable Names</li></ul>
 <p>In pseudocode (as in most programming languages) you can name variables anything reasonable. Here are some general guidelines.</p>
 <ul><li>Descriptive names: Use descriptive variable names. For example, if you are counting</li></ul>
-<p>the number of times something occurs in a list or table, then the variable name is usually something like count. Longer or more descriptive names are possible, including multiword names such as countZeros or count zeros (note these use capitalization and the underscore, respectively — you should not have a space in a variable name). You don’t want to get carried away with too long of a name, but using a descriptive name can help keep variables straight, and make an algorithm easier to read.</p></section><section><span class="page-tag">Page 12</span>
+<p>the number of times something occurs in a list or table, then the variable name is usually something like count. Longer or more descriptive names are possible, including multiword names such as countZeros or count zeros (note these use capitalization and the underscore, respectively — you should not have a space in a variable name). You don't want to get carried away with too long of a name, but using a descriptive name can help keep variables straight, and make an algorithm easier to read.</p></section><section><span class="page-tag">Page 12</span>
 <p>As an example, suppose you are working with a table and need to keep track of the current row and column. So you could call the related variables row and column, or r and c.</p>
 <p>Both these choices are more descriptive to someone reading the algorithm than, say, a and b, or x and y. 7</p>
 <ul><li>Loop control variables: i and j are commonly used as loop control variables, e.g.,</li></ul>
 <p>While i &lt; 10.</p>
-<ul><li>n: The variable n is often used to hold an input value, as in the following:</li></ul></section><section><span class="page-tag">Page 13</span><p>Get n Print ‘n squared is ’, n * n A second common use is to indicate the length of a list (or some other upper limit). Suppose you have a list of the number of hours per day you worked over an n-day period.</p>
+<ul><li>n: The variable n is often used to hold an input value, as in the following:</li></ul></section><section><span class="page-tag">Page 13</span><p>Get n Print 'n squared is ', n * n A second common use is to indicate the length of a list (or some other upper limit). Suppose you have a list of the number of hours per day you worked over an n-day period.</p>
 <p>The following algorithm computes the total number of hours you worked: Algorithm 3: Sum the numbers in a list Input: A total number of days n, and a list of numbers A. Output: A message stating the sum of all the numbers in the list A.</p>
-<p>Get n Get A[1],..., A[n] Set i to 1 Set sum to 0</p></section><section><span class="page-tag">Page 14</span><p>While i &lt;= n 7As another example, rewrite the pseudocode in Section 2.4.2 by replacing the variable names a and b by f irstChar and secondChar, respectively. But leave the value ‘b’ in Line 4 as it is.</p>
+<p>Get n Get A[1],..., A[n] Set i to 1 Set sum to 0</p></section><section><span class="page-tag">Page 14</span><p>While i &lt;= n 7As another example, rewrite the pseudocode in Section 2.4.2 by replacing the variable names a and b by f irstChar and secondChar, respectively. But leave the value 'b' in Line 4 as it is.</p>
 <p>The pseudocode should be easier to understand. 24 CHAPTER 2.</p>
-<p>ALGORITHMS Set sum to sum + A[i] Set i to i+1 Print ‘The list sum is ’, sum</p>
+<p>ALGORITHMS Set sum to sum + A[i] Set i to i+1 Print 'The list sum is ', sum</p>
 <h3>Stop</h3>
 <ul><li>4.5 Pseudocode Summary</li></ul>
 <p>In pseudocode you do not have a large number of basic building blocks. You have a way of getting input, a get statement.</p>

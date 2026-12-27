@@ -72,12 +72,12 @@
 <h1>Parallel Programming</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Parallel Programming</li><li>Multi-Threading Parallel Programming</li><li>Designing Parallel Programs</li></ul></aside>
 <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
 <section><span class="page-tag">Page 1</span><h3>Parallel Programming</h3>
-<p>Parallel programming involves writing code that divides a program’s task into parts, works in parallel on different processors, has the processors report back when they are done, and stops in an orderly fashion. C was not designed with parallel programming in mind, so we need to use third-party libraries for parallel programming in C.</p>
+<p>Parallel programming involves writing code that divides a program's task into parts, works in parallel on different processors, has the processors report back when they are done, and stops in an orderly fashion. C was not designed with parallel programming in mind, so we need to use third-party libraries for parallel programming in C.</p>
 <p>Some newer languages were designed with parallel programming facilities from the start. Parallel Programming Models and Languages A parallel programming model is a high-level conception of how the programmer can control processors and the data that moves between them.</p>
 <ul><li>Shared Memory: In the shared memory programming model, processes/tasks share a</li></ul>
 <p>common address space, which they read and write to asynchronously. Various mechanisms such as locks/semaphores are used to control access to the shared memory, resolve contentions and to prevent race conditions and deadlocks. One example is SHMEM.</p></section><section><span class="page-tag">Page 2</span>
 <ul><li>Threads: This programming model is a type of shared memory programming. A thread is a</li></ul>
-<p>single “heavyweight” process can have multiple "lightweight", concurrent execution paths. A simple example of a thread includes a chat feature, video, or audio in an application like Microsoft Teams.</p>
+<p>single "heavyweight" process can have multiple "lightweight", concurrent execution paths. A simple example of a thread includes a chat feature, video, or audio in an application like Microsoft Teams.</p>
 <p>Examples include Pthreads, OpenMP, Microsoft Threads, Java and Python threads, and CUDA threads for GPUs.</p>
 <ul><li>Message Passing: A parallel programming approach where separate processes communicate</li></ul>
 <p>only by sending messages, not sharing memory. Each set of tasks use their own local memory during computation.</p>
