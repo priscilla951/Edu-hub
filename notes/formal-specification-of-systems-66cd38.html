@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Formal Specification Of Systems | EduHub Notes</title>
 <link href="https://eduhubnotes.com/notes/formal-specification-of-systems-66cd38.html" rel="canonical"/>
@@ -71,18 +72,18 @@
 <span class="tag">Study Notes</span>
 <h1>Formal Specification Of Systems</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Alloy</li><li>Predicate Calculus</li><li>Relations</li><li>Constants</li></ul></aside>
 <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-<section><span class="page-tag">Page 1</span><p>Formal Specification of Systems</p>
+<section><span aria-hidden="true" class="page-tag">Page 1</span><p>Formal Specification of Systems</p>
 <h3>Alloy</h3>
 <p>FSS expands on the modelling techniques discussed in MSD, but using more formal methods of modelling - specifically the Alloy language. UML is not a very formal language.</p>
 <p>Formal languages allow for precise reasoning, and straight forward translations from Mathematical formulae. Alloy is a lightweight language, using purely relational and predicate calculus.</p>
 <p>It is first-order, that is, relations can only relate atoms, not relationships, and atoms can only be represented using relations. Alloy consists of property-oriented, not algorithm-oriented statements, that is, it focuses on the whats (the properties), rather than the hows (the algorithms), and Alloy specifications are non-deterministic, that is, they don't care about determinism.</p>
 <p>It is often necessary to use the small model hypothesis (sometimes called the small instance hypothesis), as it is often impossible to prove a model completely (to do so would involve solving the halting problem). Most interesting errors are found by looking at small instances, however this leads us to a world where predicates are not necessarily true, but are true often enough to be useful.</p>
 <h3>Predicate Calculus</h3>
-<p>And can be represented in the following ways: p and q p &amp;&amp; q { p q } Or can be represented in the following ways: p or q p || q if-then statements can be represented using the implies keyword or =&gt;, and if-then-else using implies... else.</p></section><section><span class="page-tag">Page 2</span>
+<p>And can be represented in the following ways: p and q p &amp;&amp; q { p q } Or can be represented in the following ways: p or q p || q if-then statements can be represented using the implies keyword or =&gt;, and if-then-else using implies... else.</p></section><section><span aria-hidden="true" class="page-tag">Page 2</span>
 <p>if-and-only-if can be represented using the iff keyword, of the &lt;=&gt; symbol. not p is used to mean not.</p>
 <p>all x: t | p - for all x of type t, p is true, or ∀x∈t.p. some x: t | p - for at least one x of typet, p is true, or ∃x∈t.p.</p>
 <p>In a similar vein, no x: t | p, one x: t | p and lone x: t | p mean there exists no x, exactly one x, or at most one x respectively of type t, for which p is true. Other useful expressions (although not predicate calculus) in Alloy include: sum x: t | E, which is equivalent to Σx∈t E.</p>
-<p>Also useful is local assignment, which can be done using the syntax let x = e |....</p></section><section><span class="page-tag">Page 3</span><h3>Relations</h3>
+<p>Also useful is local assignment, which can be done using the syntax let x = e |....</p></section><section><span aria-hidden="true" class="page-tag">Page 3</span><h3>Relations</h3>
 <p>Relationships are defined using the expression abstract sig Object { eats: set Object }. This defines a binary relationship "eats" between an object and an object.</p>
 <p>Atoms are invisible - that is, they are never defined. Tuples are lists of atoms (e.g., (Fox,Chicken) or Fox -&gt; Chicken).</p>
 <p>The arity of a tuple is its length. A relation is defined as a collection of tuples all of the same arity.</p>
@@ -91,7 +92,7 @@
 <p>{z→e, c→d, z→d} = {x→y→e, x→y→d}, that is, all matching pairs are found and the front and end connected. An alternate syntax is b[a], which is equivalent to a.b.</p>
 <p>If a and b are numbers, then we can also use standard arithmetic notation such as a &lt; b and a!&lt; b.</p>
 <h3>Constants</h3>
-<p>univ is a constant representing the universe - an Alloy set consisting of all the atoms. It also none is the empty set. iden the reflexive closure of the universe.</p></section><section><span class="page-tag">Page 4</span>
+<p>univ is a constant representing the universe - an Alloy set consisting of all the atoms. It also none is the empty set. iden the reflexive closure of the universe.</p></section><section><span aria-hidden="true" class="page-tag">Page 4</span>
 <h3>Operators</h3>
 <p>+ union of two relations of the same arity, e.g., a→b, c→d} + {c→e} = {a→b, c→d, c→e}.</p>
 <ul><li>is subtraction - the tuples on the right hand side are removed from the relation on the left hand</li></ul>
@@ -100,21 +101,21 @@
 <p>Fox is a set and eats is any relation, then the result is all the tuples that start with Fox. &lt;: is domain restriction, and:&gt; is range restriction.</p>
 <p>e.g., eats:&gt; Grain keeps all the the tuples that end in Grain. The operators can also be combined, so Fox &lt;: eats:&gt; Grains returns all the tuples that start in Fox and end in Grain.</p>
 <p>] If Object is a set, then Fox &gt;: Object = Fox &amp; Object (note, this expression would return a truth value). ++ is relational override (note, completely different to Haskell).</p>
-<p>It creates a relation which is similar to the first relation, but with one thing overriden. e.g., eats ++ {Fox -&gt; Grain} results in</p></section><section><span class="page-tag">Page 5</span><p>{Fox -&gt; Grain, Chicken -&gt; Grain}. That is, everything in eats starting with Fox is replaced with Fox</p>
+<p>It creates a relation which is similar to the first relation, but with one thing overriden. e.g., eats ++ {Fox -&gt; Grain} results in</p></section><section><span aria-hidden="true" class="page-tag">Page 5</span><p>{Fox -&gt; Grain, Chicken -&gt; Grain}. That is, everything in eats starting with Fox is replaced with Fox</p>
 <ul><li>&gt; Grain. The second operand has a higher priority than the first.</li></ul>
 <p>~ is inverse. e.g., ~(Fox -&gt; Chicken) = Chicken -&gt; Fox ^ is the transitive closure, i.e., r + r.r + r.r.r + r.r.r.r +...</p>
 <ul><li>is the reflexive-transitive closure, i.e., iden + ^r.</li></ul>
 <p>We class all the above as the relational operators, but in addition we also have predicate operators: some r returns true if r has tuples in it. no r returns true if r has no tuples in it.</p>
 <p>one r returns true if there is exactly one tuple in r. lone r returns true if there is at most one tuple in r.</p>
 <h3>Signatures</h3>
-<p>Signatures are used to define atoms</p></section><section><span class="page-tag">Page 6</span><p>Also, we can use the syntax one sig SpecificObject extends Object {... }.</p>
+<p>Signatures are used to define atoms</p></section><section><span aria-hidden="true" class="page-tag">Page 6</span><p>Also, we can use the syntax one sig Specific Object extends Object {... }.</p>
 <p>Here, the one keyword enforces this to be a singleton, but the some or lone keywords could also be used. By specifying Relations are specified using the syntax sig S { r: T }, which defines exactly one T, and r in S -&gt; T.</p>
 <p>Alternate syntax includes sig S { r: set T } for any number of Ts, or sig S { r: lone T } for 1 or no Ts. We can also get increasingly complex, e.g., sig S { f: A m 0&gt; n B } which is equivalent to f in S -&gt; A -&gt; B.</p>
 <p>The m and n annotations are multiplicities, e.g., A -&gt; one B, or A one -&gt; B, or A one -&gt; lone B, etc. fact N {...</p>
 <p>} is used to state that the arguments are true in any universe. It is possible to attack Additionally, we have pred to define predicates, fun to define functions, run to find universes in which all atoms satisfy the facts and predicates (an upper limit must be given to avoid running in infinite time), and check which looks for counter examples in the same way as run.</p>
 <p>When defining things in Alloy, you have to be explicit about things that don't change, otherwise behaviour is left undefined and things may change. It is important to note in Alloy that any property of the form some x: T | P will not work, as Alloy does not generate the infinite world, only an approximation of it, so you may miss out some states - including the one which satisfies the condition P.</p>
 <p>To ensure all states are generated, you may need to force T to be everything, which is very hard to do for any real T. Mathematics of Program Specification Programming is defining how to move from state to state.</p>
-<p>Modelling is defining what those states are. It is this defining the what that makes formal specifications different - we can then leave the how up the implementator.</p></section><section><span class="page-tag">Page 7</span><p>e.g., if the before states are x = 1 and x = 2, and the after states are x = 2 and x = 3 repsectively, we can abstractly represesent these are predicates: x = Y before, and x = Y + 1 afterwards. This pair of predicates gives us a relationship.</p>
+<p>Modelling is defining what those states are. It is this defining the what that makes formal specifications different - we can then leave the how up the implementator.</p></section><section><span aria-hidden="true" class="page-tag">Page 7</span><p>e.g., if the before states are x = 1 and x = 2, and the after states are x = 2 and x = 3 repsectively, we can abstractly represesent these are predicates: x = Y before, and x = Y + 1 afterwards. This pair of predicates gives us a relationship.</p>
 <p>We can represent these relations so: { x = Y } x:= x + 1 {x = Y + 1 }. It is best to think of this backwards - to get to the final state, you run the code in the middle, and you must have started in the first state.</p>
 <p>Alternatively, we can refer to the first state as a precondition and the final state as a postcondition. Formal specifiers give the two outer predicates, leaving the code in the middle up to the programmer.</p>
 <p>The code the programmer writes must satisfy the pre and post conditions. We can also 0-subscript precondition variables in the postcondition, but we do not do this in Alloy, e.g., {x = x0 + 1}.</p>
@@ -122,13 +123,13 @@
 <p>When using this notation, the precondition simply beomes true. This notation is used in Z, and was the most popular convention when Alloy was developed, so it is the method Alloy uses.</p>
 <p>Preconditions can never refer to postcondition variables, and a common convention is to write the pre and postconditions as just one, so in this case is the specification is just the postcondition when the precondition is just true. This is the convention Z uses.</p>
 <p>If a precondition is true, then you are guaranteed to get a result that satisfies the post-condition. If the precondition is not true, however, it does not matter than happens with the predicate.</p>
-<p>We can use a special predicate to set up our initial state, which only needs an output state. No input state could possibly be given as it is the first ever state, e.g., pred init[s': Stack] { no s'.content }.</p></section><section><span class="page-tag">Page 8</span><p>A data invariant is one which is always true no matter which state you're in - this isn't possible in normal languages, although asserts come close. The best precondition is the weakest precondition, i.e., that which allows most.</p>
+<p>We can use a special predicate to set up our initial state, which only needs an output state. No input state could possibly be given as it is the first ever state, e.g., pred init[s': Stack] { no s'.content }.</p></section><section><span aria-hidden="true" class="page-tag">Page 8</span><p>A data invariant is one which is always true no matter which state you're in - this isn't possible in normal languages, although asserts come close. The best precondition is the weakest precondition, i.e., that which allows most.</p>
 <p>The strongest precondition is just "False". Domain and Range When specifying programs using mathematics, it is important to take care when creating those specifications from natural languages.</p>
 <p>Natural languages contain ambiguity, and this ambiguity is sometimes missed and the specification is interpreted incorrectly. Trace-based Specifications Up until now, we have considered a basic form of modeling called state-based specification.</p>
 <p>In this form, we consider properties, not algorithms (that is, the what), in an abstract nondeterministic way. Pre and post conditions and combined, and we have looked at formula for preconditions, as well as how to catch extra (syntactic and semantic) errors.</p>
 <p>An important lesson in the ambiguity of natural language has also been learnt. In this section, we will look at trace based specifications, which are increasingly abstract, as well as refinement.</p>
 <p>Traces are equivalent to logs, and both good traces (that satisfy the model) and bad traces exist. When specifying, one of the most important questions asked is "under what circumstances may this event occur".</p>
-<p>Events are synonomous to operation, and act at the interface between components, applying to both components instantly. Trace-based specifications work by specifying only the preconditions, no postconditions.</p></section><section><span class="page-tag">Page 9</span><p>Traces don't show which agent initiated an action and only shows successes, not failures. This is problematic for concurrent systems, which need to know about failures.</p></section>
+<p>Events are synonomous to operation, and act at the interface between components, applying to both components instantly. Trace-based specifications work by specifying only the preconditions, no postconditions.</p></section><section><span aria-hidden="true" class="page-tag">Page 9</span><p>Traces don't show which agent initiated an action and only shows successes, not failures. This is problematic for concurrent systems, which need to know about failures.</p></section>
 <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Formal%20Specification%20of%20systems.pdf" rel="noopener" target="_blank">Download Original PDF</a>
 <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
 </article>
