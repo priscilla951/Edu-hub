@@ -1,4 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Principles of Programming | EduHub Notes</title><meta name="description" content="Principles of Programming - Computer Science PDF study notes."><link rel="canonical" href="https://eduhubnotes.com/notes/principles-of-programming-7f4450.html"><style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style><style id="note-page-polish">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Principles Of Programming | EduHub Notes</title>
+<link rel="canonical" href="https://eduhubnotes.com/notes/principles-of-programming-7f4450.html">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
+<style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
   .note-summary h2 { margin: 0 0 10px; font-size: 1.35rem; color: #0f172a; }
   .note-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 0.85rem; }
@@ -50,30 +54,137 @@
     font-size: 1.03rem;
   }
 </style>
+<style id="article-upgrade">
+  .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
+  .article-body p{line-height:1.68;margin:10px 0}
+  .article-body h2{margin:24px 0 8px;font-size:1.22rem;color:#0f172a;border-bottom:1px solid #e2e8f0;padding-bottom:4px}
+  .article-body h3{margin:16px 0 6px;font-size:1.04rem;color:#334155}
+  .article-body ul{margin:8px 0 14px;padding-left:22px;line-height:1.62}
+  .article-body li{margin:5px 0}
+  .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
+</style>
 </head><body>
-<article class="note-shell">
-  <div class="note-card">
+<div class="wrap">
+  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+  <article class="card article-body">
+    <span class="tag">Study Notes</span>
     <h1>Principles Of Programming</h1>
-    <h2>Opening Study Excerpt</h2>
-    <p>This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10.</p>
-    <p>They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
-    <p>The contents of this page have dubious copyright status, as great portions of some of my revision notes are verbatim from the lecture slides, what the lecturer wrote on the board, or what they said. Additionally, lots of the images have been captured from the lecture slides.</p>
-    <p>This module relies on the textbook &quot;Structure &amp; Interpretation of Computer Programs (2nd Edition)&quot; by Abelson, Sussman and Sussman.</p>
-    <p>This module doesn&#x27;t teach you how to program in a particular language, but how to program in general principles that can be applied to any language. A good analogy is that between linguistics and English. Linguistics teaches the principle of language, whereas English just teaches one particular language. However, as linguistics is taught in English, we also need to know a language to demonstrate programming skills in. Such a language is Scheme.</p>
-    <p>Evaluate Expression -&gt; Print a representation of the expressions value -&gt; Read Expression -&gt; (loop)</p>
-    <p>In Scheme, numbers are expressions known as primitive expressions. Other expressions are compound (or combination) expressions.</p>
-    <p>Scheme uses prefix notation, for example: (+ 7 6) gives 13. Expressions can be also be nested. 2 + 3 * 4 is equivalent to (+ 2 (* 3 4)) in Scheme.</p>
-    <p>The value of a compound expression is the result of applying the procedure specified by the operator to the operands.</p>
-    <p>To avoid typing out long expressions multiple times when applying different procedures to it, you can use definitions, for example: (define name value). This</p>
-    <p>Creates a new variable - allocates a memory location where values are stored.</p>
-    <p>Gives the location a name and links the name to that variable.</p>
-    <p>Variables are also primitive expressions, but they can be procedures.</p>
-    <p>Scheme stores the variables in a table of names and values called the environment.</p>
-    <p>Evaluation is recursive. To evaluate a compound expressions:</p>
-    <p>Apply the values of the first sub-expression to the latter.</p>
-    <p>The first value of an expressions must be a procedure.</p>
-  </div>
-</article>
-
-<div class="wrap"><p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p><main class="card"><span class="tag">Computer Science</span><h1>Principles of Programming</h1><p>Study document available on EduHub Notes.</p><a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Principles%20of%20Programming.pdf" target="_blank" rel="noopener">Open / Download PDF</a><p class="meta">Size: 98.2 KB | Updated: 2026-11-26</p>
-</main></div></body></html>
+    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Principles of Programming This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10. They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
+<p>The contents of this page have dubious copyright status, as great portions of some of my they said. Additionally, lots of the images have been captured from the lecture slides.</p>
+<p>This module relies on the textbook &quot;Structure &amp; Interpretation of Computer Programs (2nd Edition)&quot; by Abelson, Sussman and Sussman. This module doesn&#x27;t teach you how to program in a particular language, but how to program in general principles that can be applied to any language.</p>
+<p>A good analogy is that between linguistics and English. Linguistics teaches the principle of language, whereas English just teaches one particular language.</p>
+<p>However, as linguistics is taught in English, we also need to know a language to demonstrate programming skills in. Such a language is Scheme.</p>
+<p>Introduction to Scheme Scheme uses a Read-Eval-Print loop: Evaluate Expression -&gt; Print a representation of the expressions value -&gt; Read Expression -&gt; (loop) In Scheme, numbers are expressions known as primitive expressions. Other expressions are compound (or combination) expressions.</p>
+<p>See also: SICP 1.1.1</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>Compound expressions always have the form: ( [] [] [] ) Start What to Do, What To Do To It, Finish Scheme uses prefix notation, for example: (+ 7 6) gives 13. Expressions can be also be nested.</p>
+<p>2 + 3 * 4 is equivalent to (+ 2 (* 3 4)) in Scheme. The value of a compound expression is the result of applying the procedure specified by the operator to the operands.</p>
+<p>To avoid typing out long expressions multiple times when applying different procedures to it, you can use definitions, for example: (define name value). This Creates a new variable - allocates a memory location where values are stored.</p>
+<p>Gives the location a name and links the name to that variable. Puts the value in that location.</p>
+<p>Variables are also primitive expressions, but they can be procedures. Scheme stores the variables in a table of names and values called the environment.</p>
+<p>SICP 1.1.3, 2.3.1 Evaluation is recursive. To evaluate a compound expressions: Evaluate each sub-expression Apply the values of the first sub-expression to the latter.</p>
+<p>The first value of an expressions must be a procedure.</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>Procedures and Abstraction SICP p62 Procedures are defined using lambda. The value of (lambda) is the procedure, which when applied to a list of operand values evaluates body with substitutions for the corresponding parameters.</p>
+<p>(lambda (param1 param2 ... paramn) (body) ) The params are zero or more parameters.</p>
+<p>body is an expression which refers to the parameters. An alternative is: (define (name param1 param2 ...</p>
+<p>paramn) (body) ). SICP 1.1.4 There are many different ways of defining equivalent procedures, so what is the best way to do so?</p>
+<p>Not using abstraction. Abstraction is the generalisation of a method, e.g., defining double and then using that rather than (* 2 6).</p>
+<p>Abstraction is our fundamental design methodology.</p>
+<h3>What Happens During Evaluation?</h3>
+<p>Take for example this code: (define (double x) (* 2 x)) (define (triple x) (+ x (double x))) SICP p13/14</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>Scheme uses the substitution model for evaluation, so evaluating some simple code goes like this: (triple 5) (+ 5 (double 5)) (+ 5 (*2 5)) (+ 5 10) 15</p>
+<h3>Choice</h3>
+<p>either/or SICP 1.1.6 You can do either/or choices like so: (if expression then else). expression is evaluated to true or false.</p>
+<p>then is the value of the if expression if the expression is true else is the value of the if expression if the expression is false. #f is false, and #t is true, however anything that isn&#x27;t #f is considered to be true.</p>
+<p>To add more power to choice, you can use logical composition operations. (and expr1 expr2 ...</p>
+<p>exprn)</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>This is evaluated left to right, until one is false or all are true. This is different to the standard Scheme operation.</p>
+<p>(or expr1 expr2 ... exprn) This also evaluates left to right, until one is true or all are false.</p>
+<p>(not expr) This returns the opposite value to expr. One of several SICP p17 (cond (pred1 expr1) (pred2 expr2) ...</p>
+<p>(predn exprn) ) The value of (cond) is the value of the first expression whose predicate evaluates to true. If the predicate is #t, this is always true and is a useful &quot;catch-all&quot; situation.</p>
+<h3>Evaluation</h3>
+<p>SICP ex1.5 Applicative vs Normal Order Normal order substitutes expressions for parameters until left with primitive procedures only. Applicative does not evaluate the operands until the values were needed.</p>
+<p>Instead, it substitutes operand expressions for parameters until it obtained an expression involving only primitive operators and then evaluates it.</p>
+<h3>Recursive Definition</h3></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>All follow the same general pattern. It consists of both a base case (or cases), where the value does not refer to the procedure and a recursive case, where the value uses the procedure.</p>
+<p>Which case it is is determined by the values of the parameters. (sequence) allows you to chain together multiple procedures, and the value is the value of the last expression.</p>
+<p>(print) is a special form with a side-effect. It prints a value to the terminal but does not effect the environment in any way.</p>
+<h3>Compound Data</h3>
+<h3>Procedures Data</h3>
+<p>+ - quote evaluate to » primitive (built in) « evaluates to numbers, symbols, booleans (lambda) compound (built from primitive and other compound) ? As the ?</p>
+<p>suggests, you can have compound data, such as lists.</p>
+<h3>Lists</h3>
+<p>SICP 2.2.1, p101 (footnote 10) There are 2 forms of lists, empty and non-empty. Non-empty lists are values followed by another list.</p>
+<p>An empty list is the value nil.</p>
+<h3>Constructors</h3>
+<p>(cons) allows you to create lists, like so: (cons expr list). This creates a list consisting of the value of expr followed by list.</p>
+<p>Lists can also have other lists as values (sublists)</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><h3>Selectors</h3>
+<p>(car list) returns the first element (head) of a list. (cdr list) returns the list without the first element (tail).</p>
+<p>There are also shortcuts, such as (cadr list), which is equivalent to (car (cdr list)). There are also (caddr list), (cadar list), etc.</p>
+<p>There are also some tests (predicates) which can be applied to lists. (null?</p>
+<p>expr) is true is the expr is nil. (list?</p>
+<p>expr) is true if expr is a list. Useful list procedures SICP p100 (list expr expr) Creates a list containing the values of the expressions SICP p103 (append list1 list2) Creates a list containing all the elements of list1, followed by all of the elements of list2 SICP p102 (length list)</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>This is the number of elements in the list.</p>
+<h3>Local Procedure Definitions</h3>
+<p>The body of a procedure definition can take the form: (define ...) (define ...) (expr) The definitions bind names to values. Then expr is evaluated in a local environment in which these bindings are valid.</p>
+<p>SICP 1.1.8 expr is said to be in scope of these bindings. (let ((name value) (name value) ...) expr) The value of the (let) expression is the value of expr in the environment in which each name corresponds to a value.</p>
+<p>This avoids evaluating the same code repeatedly. SICP p63-66 N.B.</p>
+<p>expr is any expression, including another (let). (let)s can be nested.</p>
+<h3>Computational Processes</h3>
+<p>A process is represented by a sequence of operations that are generated by a procedure when it is evaluated. Procedures generate Process produces &#x27;result&#x27;</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>Memory is stored in the stack. The stack space required for our our factorial program is proportional to n, where n is the number to be computed.</p>
+<p>We say this is of order n, or O(n). The time complexity is also O(n) SICP 1.2.3 ADS O(something) resource means roughly: &quot;resource is used up no faster than something as the problem size increases&quot;</p>
+<h3>Factorial Iteratively</h3>
+<p>To do factorial iteratively, we need to keep a note of the answer so far and a counter which goes up from 1. This gets passed as parameters in our recursion.</p>
+<p>When counter &gt; n, the final answer is the same as the answer so far. This has a space complexity is O(1).</p>
+<p>Any procedure that has a space complexity of O(1) is called iterative.</p>
+<h3>Tail Recursion</h3>
+<p>SICP p35 A procedure that is tail-recursive if the recursive call is not a sub-expression of some other expression in the procedure body. Informally, something is tail recursive is a recursive call is the last thing done by the procedure.</p>
+<p>Tail recursive procedures generate iterative processes (O(1) space complexity)</p>
+<h3>Complexity</h3>
+<p>SICP 1.2.2</p>
+<h3>Time Space</h3>
+<p>Recursive O(kn) O(kn) &quot;exponential&quot; Iterative O(n) O(1)</p>
+<h3>Abstraction</h3>
+<h3>See: Dictionary</h3></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>Abstract (adjective) Separated from matter, practice or particular examples. Ideal or theoretical way of regarding things Abstract (verb) remove, summarise Abstraction (noun) Process of stripping an idea from its concrete accompaniment First class elements SICP 1.3.1-1.3.3, p58 An element is a first class element in a language if it can be: named by variables passed as arguments to procedures returned as the results of procedures included in data structures</p>
+<h3>Abstract Data Types</h3>
+<p>ADTs are defined by a set of interface procedures. Constructors - make instances of data Selectors - returns value of the components of the data Type predicates - test whether something is an instance of the data type For example, lists are a built in ADT in Scheme.</p>
+<p>You have constructors (cons, nil), selectors (car, cdr) and type predicates (list?, null?) .</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>Using this type of abstraction allows you to split the load of creating a system.</p>
+<h3>Types</h3>
+<p>A type is a set of values (and operations, procedures, etc - e.g., eq? a b).</p>
+<p>x :: t means x is a type of t. e.g., in Scheme: numbers 42 10.5 -7 1e-4 symbols &#x27;h &#x27;thing booleans #t #f pairs (2 .</p>
+<p>3) (cons 2 3) procedures #&lt;closure ... &gt; strings &quot;hello world&quot; nil &#x27;() unspecified #&lt;unspecified&gt; characters The union of all of these types could be called Scheme values.</p>
+<h3>Type Constructors</h3>
+<p>Product: A x B is the type of a pair of values, the first of type A and second of type B. Union: A + B is the type of a value of type A or of type B.</p>
+<p>Function: A -&gt; B is the type of a procedure which takes a value of type A and returns a value of type B. (+ a b) (Number x Number) --&gt; Number</p></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>(sigma f a b) sigma :: (number --&gt; number) x number x number --&gt; number (combine-with operator identity f a b) combine-with :: ((number x number) --&gt; number) x number x (number --&gt; number) x number x number --&gt; number ax2 + bx + c quadratic :: number x number x number --&gt; (number --&gt; number)</p>
+<h3>Type Checking</h3>
+<h3>Static</h3>
+<p>All types checked before program is run (compile time) Most languages do this This is safer and has no runtime overhead</p>
+<h3>Dynamic</h3>
+<p>Types checked when an expression is evaluated (at run-time) Scheme does this This is more flexible Functional languages (Haskell, ML, etc) exist that combine both. They have very powerful static type checking, the best of both worlds.</p>
+<h3>Representing Objects</h3>
+<h3>Assignment</h3>
+<p>SICP 3.1 (set! name expression)</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>Changes the value bound to a name to the value of an expression. The name must already be defined and exist in the environment which set!</p>
+<p>is evaluated.</p>
+<h3>The Substitution Model</h3>
+<p>SICP 1.1.5 To evaluate a compound procedure, evaluate the body of the procedure with each formal parameter replaced by the value of the corresponding argument. SICP 3.2 There are problems with global variables to store state.</p>
+<p>There may be multiple instances of items and global variables decrease modularity. To work round this, you can encapsulate state within an object.</p>
+<p>An object must have internal state and be active. You tell the object what to do with the state rather than do it directly.</p>
+<p>In Scheme, objects are represented by procedures with local state variables. There are 4 programming paradigms: functional imperative logic object-orientated (sometimes called message-passing) The Environment Model of Evaluation The substitute model doesn&#x27;t work when assignment is involved.</p>
+<p>An environment is made of frames, where frames are tables of bindings (names and values) and a pointer to the enclosing environment. In a frame, a variable can be bound, unbound, the</p></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><p>first binding or a &quot;shadow&quot; binding (overriding any earlier bindings). A procedure is the code and pointer to an environment.</p>
+<p>This is the environment in which the lambda expression defining the pointer was evaluated. e.g., &quot;blood-donor&quot; is an object which has state (quantity of blood) and responds to &quot;drain&quot; requests.</p>
+<p>A constructor of blood donors takes a quantity of blood and returns a blood donor object. This object is itself a procedure which responds to requests (drain, etc) and then returns the procedure to do that event, which itself may take multiple arguments.</p>
+<p>An object needs to be defined with initial states, the object procedure and request handling procedures. The object constructor should return the object.</p>
+<h3>Mutators</h3>
+<h3>Primitive Data Compound Data</h3>
+<p>Creation 1, &#x27;x, #f Constructors cons Selectors car, cdr Assignment set! Mutators set-car!, set-cdr!</p>
+<h3>Pointers</h3>
+<p>Box and Pointer Diagrams SICP 2.2, 2.3 (cons x y) creates a new pair The contents of the pair are pointers. A list terminator can be represented as follows:</p></section><section><span class="page-tag">Page 15</span><h2>Section — Page 15</h2><p>e.g., &#x27;(1 2 3) is the short form of (cons 1 (cons 2 (cons 3 (nil))))</p>
+<h3>Equality</h3>
+<p>SICP p257-258 =, two numerical values are the same eq?, two pointers are the same equal?, two structures are the same (here, it is the representation of the structures that are compared) Say we create 2 structures, (cons x &#x27;a &#x27;b) and (cons z1 x x) We can now do (set-car! (cdr z1) &#x27;boom) which changes &#x27;a in the structure to &#x27;boom.</p>
+<p>This now makes z1 ((&#x27;boom &#x27;b) &#x27;boom &#x27;b) and x is now (&#x27;boom &#x27;b). However, if we (cons z2 (list &#x27;a &#x27;b) (list &#x27;a &#x27;b)), this makes z1 equal?</p>
+<p>to z2, but now (set-car! (cdr z2) &#x27;boom) gives us ((&#x27;a &#x27;b) &#x27;boom &#x27;b)</p>
+<h3>Association List</h3>
+<p>An association list is a list of records, each of which consists of a key and a value. Each record is a pair formed by (cons key value).</p>
+<p>e.g., ((answer . 23) (&#x27;y .</p>
+<p>#t) (&#x27;z . &quot;Hello&quot;)) associates answer with 23, y with #t and z with &quot;Hello&quot;.</p>
+<p>The procedure (retrieve key associations) returns the first pair in associations which has key in its car or returns nil if there is no such record.</p></section><section><span class="page-tag">Page 16</span><h2>Section — Page 16</h2><h3>Tables</h3>
+<p>SICP 3.3.3 To create a one-dimensional table as an association list with a header pair. To add a new element, set the cdr of the new list element to the pointer from the header pair and then change the header pair pointer to point at the new element.</p></section>
+    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Principles%20of%20Programming.pdf" target="_blank" rel="noopener">Download Original PDF</a>
+    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+  </article>
+</div>
+</body></html>

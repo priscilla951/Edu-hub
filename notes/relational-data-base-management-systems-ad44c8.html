@@ -1,4 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relational Data-base management systems | EduHub Notes</title><meta name="description" content="Relational Data-base management systems - Computer Science PDF study notes."><link rel="canonical" href="https://eduhubnotes.com/notes/relational-data-base-management-systems-ad44c8.html"><style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style><style id="note-page-polish">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relational Data Base Management Systems | EduHub Notes</title>
+<link rel="canonical" href="https://eduhubnotes.com/notes/relational-data-base-management-systems-ad44c8.html">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
+<style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
   .note-summary h2 { margin: 0 0 10px; font-size: 1.35rem; color: #0f172a; }
   .note-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 0.85rem; }
@@ -50,31 +54,115 @@
     font-size: 1.03rem;
   }
 </style>
+<style id="article-upgrade">
+  .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
+  .article-body p{line-height:1.68;margin:10px 0}
+  .article-body h2{margin:24px 0 8px;font-size:1.22rem;color:#0f172a;border-bottom:1px solid #e2e8f0;padding-bottom:4px}
+  .article-body h3{margin:16px 0 6px;font-size:1.04rem;color:#334155}
+  .article-body ul{margin:8px 0 14px;padding-left:22px;line-height:1.62}
+  .article-body li{margin:5px 0}
+  .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
+</style>
 </head><body>
-<article class="note-shell">
-  <div class="note-card">
+<div class="wrap">
+  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+  <article class="card article-body">
+    <span class="tag">Study Notes</span>
     <h1>Relational Data Base Management Systems</h1>
-    <h2>Opening Study Excerpt</h2>
-    <p>By the end of this section, you will be able to:</p>
-    <p>• Describe the theoretical and practical aspects of the Structured Query Language (SQL)</p>
-    <p>• Explain how to create a logical relational database design</p>
-    <p>• Demonstrate how to create a physical relational database design</p>
-    <p>• Discuss application programming interfaces and techniques used to program relational database</p>
-    <p>• Identify the various components of a relational database management system</p>
-    <p>A relational database management system (RDBMS) is one type of DBMS that stores related data elements in a</p>
-    <p>row-based table structure. An RDBMS transaction is a single logical unit of work that accesses and possibly</p>
-    <p>modifies the contents of a database using read-and-write operations. Multiple SQL commands may be</p>
-    <p>performed as part of a single RDBMS transaction as a single logical unit of work. For example, a student may</p>
-    <p>register for multiple courses using a university’s registration system. To maintain consistency in a RDBMS,</p>
-    <p>transactions satisfy properties known as atomicity, consistency, isolation, and durability (ACID). These</p>
-    <p>properties are necessary for maintaining data consistency, integrity, and reliability while performing</p>
-    <p>transactions via a RDMBS. Atomicity ensures that multiple SQL commands that are part of the same</p>
-    <p>transaction are executed atomically (i.e., as a unit). In the example mentioned earlier, once the registration</p>
-    <p>transaction is complete, the student will be registered for all three courses. If that is not possible because one</p>
-    <p>of the courses is full, the transaction will not complete successfully. Consistency ensures that only valid data</p>
-    <p>are written in the database. In the student registration example, it simply means that the registration</p>
-  </div>
-</article>
-
-<div class="wrap"><p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p><main class="card"><span class="tag">Computer Science</span><h1>Relational Data-base management systems</h1><p>Study document available on EduHub Notes.</p><a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Relational%20Data-base%20management%20systems.pdf" target="_blank" rel="noopener">Open / Download PDF</a><p class="meta">Size: 123.7 KB | Updated: 2026-11-26</p>
-</main></div></body></html>
+    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><h3>Relational Database Management Systems</h3>
+<h3>Learning Objectives</h3>
+<p>By the end of this section, you will be able to:</p>
+<ul><li>Discuss the relational model</li><li>Describe the theoretical and practical aspects of the Structured Query Language (SQL)</li><li>Explain how to create a logical relational database design</li><li>Demonstrate how to create a physical relational database design</li><li>Discuss application programming interfaces and techniques used to program relational</li></ul>
+<p>database applications</p>
+<ul><li>Identify the various components of a relational database management system</li></ul>
+<p>A relational database management system (RDBMS) is one type of DBMS that stores related data elements in a row-based table structure. An RDBMS transaction is a single logical unit of work that accesses and possibly</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>modifies the contents of a database using read-and-write operations. Multiple SQL commands may be performed as part of a single RDBMS transaction as a single logical unit of work.</p>
+<p>For example, a student may register for multiple courses using a university’s registration system. To maintain consistency in a RDBMS, transactions satisfy properties known as atomicity, consistency, isolation, and durability (ACID).</p>
+<h3>These</h3>
+<p>properties are necessary for maintaining data consistency, integrity, and reliability while performing transactions via a RDMBS. Atomicity ensures that multiple SQL commands that are part of the same transaction are executed atomically (i.e., as a unit).</p>
+<p>In the example mentioned earlier, once the registration transaction is complete, the student will be registered for all three courses. If that is not possible because one of the courses is full, the transaction will not complete successfully.</p>
+<p>Consistency ensures that only valid data are written in the database. In the student registration example, it simply means that the registration</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>information stored in the database will be consistent with the registration transaction that was completed. Isolation guarantees that multiple users that access the RDBMS concurrently will not be affected by the transactions performed by others.</p>
+<p>In the course registration example, multiple students can register concurrently without any of them noticing any side effects that result from the RDBMS being accessed by multiple students concurrently. Finally, durability guarantees that once information has been stored in the database, it will be stay there permanently.</p>
+<p>In the course registration example, if one student registers successfully, the registration information will not change unless they decide to go back and perform another drop/add transaction. While ACID transaction properties ensure that stored data are reliable and accurate, they also come at a cost.</p>
+<p>For example, guaranteeing full isolation in a RDBMS requires significant additional processing time.</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><h3>372 8 • Data Management</h3>
+<p>Access for free at openstax.org Due to the use of database logical schemas that constrain the row-based table structure and require each field to abide to specific type constraints, RDBMS are not good at storing unstructured or semistructured data. The rigid schema also makes RDBMS more expensive to set up, maintain, and grow.</p>
+<p>RDBMS requires users to have specific use cases in advance, and any changes to the schema are usually difficult and timeconsuming. In addition, traditional RDBMS were designed to run on a single computer node, which means their speed is significantly slower when processing large volumes of data.</p>
+<p>Sharding RDBMS is a partitioning method that splits the database into smaller components, which makes the management process faster, but using it while maintaining ACID compliance is challenging.</p>
+<h3>Relational Model</h3></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>The relational model of data is based on the concept of a relation. A relation is a mathematical concept based</p>
+<ul><li>A relation</li></ul>
+<p>typically contains a set of rows. The data elements in each row represent certain facts that correspond to a real-world entity or relationship.</p>
+<p>In the formal model, rows are called tuples, each column has a column header that indicates the meaning of the data items in that column, and the column header is referred to as an attribute name or just as an attribute. Multiple attributes may be selected to form superkeys that uniquely identify individual tuples.</p>
+<p>Minimal superkeys are referred to as candidate keys. Candidate keys are considered minimal because they should only include a minimum number of attributes to uniquely identify individual tuples.</p>
+<p>For example, a car database may use the vehicle identification number (VIN) and the make of the vehicle attributes as a candidate key. Another possible candidate key could be obtained by using the license</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>plate and state of the vehicle. Either one of the candidate keys can be selected as a primary key, which then provides a unique identifier for each table record (Table 8.2).</p>
+<p>A constraint on the primary key is called a key constraint and provides a unique value, assigns a default value to a column if none is specified, and checks for predefined conditions before inserting the data. License_number Engine_serial_number Make Model Year Texas ABC-739 A69352 Ford Mustang 02 Florida TVP-347 B43696 Oldsmobile Cutlass 05 New York MPO-22 X83554 Oldsmobile Delta 01 California 432-TFY C43742 Mercedes 190-D 99 California RSK-629 Y82935 Toyota Camry 04 Texas RPN-624 U028365 Jaguar XJS 04 Table 8.2 Primary Key Example in a Car Table for a RDBMS The primary key in a table is typically</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>underlined.</p>
+<h3>Structured Query Language</h3>
+<p>The declarative language used in managing and querying structured data in a RDBMS is called</p>
+<h3>Structured</h3>
+<p>Query Language (SQL). SQL implements the four sublanguages mentioned earlier: DDL, DML, DQL, and DCL.</p>
+<p>SQL is based on relational algebra with many extensions. SQL supports primary keys, foreign keys, inserting data, deleting data, updating data, indexing, recovery, concurrency, and security.</p>
+<p>SQL focuses on efficiency in addition to specifying the data needed. The main commands in SQL are CREATE TABLE, which is used to create a new table in a database such as:</p>
+<ul><li>3 • Relational Database Management Systems 373 CREATE TABLE Student (</li></ul>
+<p>ID int, LastName varchar(255),</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>ZipCode int ); which will create a table name Student with three columns: ID, LastName, and ZipCode. DROP TABLE is used to drop an existing table in a database, and ALTER TABLE, which is used to add, delete, or modify columns in an existing table.</p>
+<p>SQL schemas contain tables (i.e., relations), and the RDBMS catalog stores these schemas. SQL constraints are used to specify rules for the data in a table to ensure the accuracy and reliability of that data.</p>
+<p>There are additional features of SQL such as triggers, views, nested/recursive queries, privileges, and metadata.</p>
+<h3>Relational Algebra</h3>
+<p>The theoretical framework for querying relational databases that uses unary and binary operators on relations to manipulate and retrieve tuples is called relational algebra. The following set of relational</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>algebra operations is a complete set: Select, Project, Union, Rename, Difference, and Cartesian product. It is a complete set because any relational algebra operation can be expressed as a sequence of operations from this set.</p>
+<p>Relational algebra operators include set operators and relational operators. The set operators include Union, Intersection, Difference, and Product, which are all binary operators because they use two relations as operands and produce a new relation as a result.</p>
+<p>In some cases, the operand relations need to be union compatible, which implies that they have the same number of attribute types defined on the same domains. In what follows, we represent a relation as R and its cardinality or number of tuples as |R|.</p>
+<h3>Union Operator</h3>
+<p>The Union operator applied to two union-compatible relations P and Q results into a new relation</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>so: with The resulting relation R consists of the tuples that either belong to P or Q, or both. Duplicate tuples are eliminated.</p>
+<h3>Intersection Operator</h3>
+<p>The Intersection operator applied to two union-compatible relations P and Q results in a new relation ∩ such that: with The resulting relation R consists of the tuples that belong to both P and Q.</p>
+<h3>Difference Operator</h3>
+<p>The Difference operator applied to two union-compatible relations P and Q results in a new relation such that:</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>with The resulting relation R consists of the tuples that belong to P but not to Q. Note that when using the Difference operator, the order of the operands, is important because it concerns a noncommutative operation.</p>
+<h3>374 8 • Data Management</h3>
+<p>Access for free at openstax.org Product Operator The Product operator (also known as the Cartesian product, Cross Product, or Cross Join operator) returns the Cartesian Product of two relations. Consider the following two relations: a supplier relation P and a product relation Q.</p>
+<p>The Cartesian Product of both relations consists of all possible combinations of tuples from P and Q. The resulting relation consists of a set of tuples such that: with The relational operators are Select, Project, Rename, Join, and Division.</p>
+<p>The Select, Project, and</p>
+<h3>Rename</h3></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>operators are unary operators because they only use one operand. The Join and Division operators are binary operators because they use two operands.</p>
+<h3>Select Operator</h3>
+<p>The Select operator is used to return a subset of tuples of a relation based on a selection condition. The latter can consist of predicates combined using Boolean operators (and, or, not).</p>
+<p>Every predicate consists of a comparison between the values of two domain-compatible attribute types, or between an attribute type and a constant value from the domain of the attribute type. The result of applying a Select operator with a selection condition S on a relation P can be represented as: with Select operator</p>
+<h3>Project Operator</h3>
+<p>The Project operator is used to project a relation on a list of attribute types. The result of applying a Project</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>operator with a list L on a relation P can be represented as: with Project operator Note that applying a Project operator to a relation results in a vertical subset of the relation with because duplicate tuples will be eliminated.</p>
+<h3>Rename Operator</h3>
+<p>The Rename operator is used to rename an attribute type of a relation (in case, for example, naming conflicts can occur). The result of applying a Rename operator on a relation P to rename attribute type B to A can be represented as: with Rename operator ρ</p>
+<h3>Join Operator</h3>
+<p>The Join operator allows combining tuples of two relations based on specific conditions, also called join conditions. The result of a join is the combined effect of a Cartesian product (×) and selection.</p>
+<p>The result of</p></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><p>applying a Join operator to two relations P and Q with join condition j can be represented as follows: with Join operator ⋈ and join condition j. The resulting relation R consists of a set of combinations of pq tuples such that a combined tuple r ∈ R is characterized by: with</p>
+<h3>Division Operator</h3>
+<p>The Division operator is a binary operator that divides a relation P by a relation Q with . The result of a Division operator can be represented as: with Division operator ÷</p>
+<ul><li>3 • Relational Database Management Systems 375 The resulting relation R includes all tuples</li></ul>
+<p>that belong to P combined with every tuple in Q. Note that the Division operator is not directly implemented in SQL.</p></section><section><span class="page-tag">Page 15</span><h2>Section — Page 15</h2><p>The Select (σ), Project (π), Difference (–), Product (×), and Union (∪) operators are often referred to as the five primitive operators because all other relational algebra operators can be derived from them (derived operators). SQL also allows aggregate functions and grouping operations.</p>
+<p>For join operations, there are many options, such as the following:</p>
+<ul><li>A theta join allows merging two tables based on a theta condition; theta (θ) refers to the</li></ul>
+<p>comparison operator in the join condition. Depending upon theta, these joins can be distinguished: greaterthan-join, less-than-join, greater-than-or-equal-join, less-than-or-equal-join, and an equi-join (if an equals occurs).</p>
+<p>An equi-join combines tables based on matching values in specified columns; it is equivalent to a theta join, with theta being the equal comparison operator in the join condition.</p>
+<ul><li>A natural join creates an implicit join based on the common columns in two tables; it is a</li></ul>
+<p>variant of the</p></section><section><span class="page-tag">Page 16</span><h2>Section — Page 16</h2><p>equi-join in which one of the shared join-attribute types is removed from the result.</p>
+<ul><li>An inner join represents the intersection of two tables; all joins discussed thus far are inner</li></ul>
+<p>joins because they do not include tuples lacking corresponding join values in the result.</p>
+<ul><li>An outer join represents the union of two tables; the outer join operator will also include tuples</li></ul>
+<p>lacking corresponding join values in the result. A distinction can be made between a left outer join, right outer join, and full outer join.</p>
+<p>A left outer join includes all tuples from the left relation (P) in the result, either matched with a corresponding tuple from the right relation (Q) based on the join condition or augmented with null values in case no match with a tuple from Q can be made. A left outer join can be represented as .</p>
+<p>A right outer join includes all tuples from the right relation (Q) in the result, either matched with a corresponding tuple from the left relation (P) based</p></section><section><span class="page-tag">Page 17</span><h2>Section — Page 17</h2><p>on the join condition or augmented with null values in case no match with a tuple from P can be made. A right outer join can be represented as .</p>
+<p>A full outer join includes all tuples from P and Q in the result either matched with the counterparts according to the join condition or augmented with null values in case no match can be found. A full outer join can be represented as .</p>
+<p>An example of data structure representation for the relational algebra expression is a query tree. Tuple Relational Calculus and Domain Relational Calculus In a relational database, a tuple is one row with a collection of values separated by a comma and enclosed in parenthesis.</p>
+<p>An example of a tuple in Python represents the employee Smith, his phone number, age, and zip code. tuple = {&#x27;Smith&#x27;, 8882355151, 50, 48505} Data inside a tuple can be of any type such as integer, string, float value, or a tuple type.</p>
+<p>Tuple relational calculus uses tuple variables as key building blocks. A tuple variable refers to a</p></section><section><span class="page-tag">Page 18</span><h2>Section — Page 18</h2><p>tuple of a corresponding relation (also called range relation). A tuple relational calculus expression specifies a range relation for each tuple variable, a condition to select (combinations of) tuples, and a list of attribute types from which the values should be retrieved.</p>
+<p>As a result, a tuple relational calculus expression looks as follows: {t(A_i) | Cond(t)} whereby t represents the tuple variable, Ai the attribute type of which the value needs to be retrieved, and Cond(t) the range relation and extra conditions to select relevant tuples. Consider the following example: {t.StudentID, t.StudentName | Student(t) AND t.StudentProgram = 3}</p>
+<h3>376 8 • Data Management</h3>
+<p>Access for free at openstax.org A condition is specified using a well-formed (calculus) formula (wff), which can consist of various predicate</p></section><section><span class="page-tag">Page 19</span><h2>Section — Page 19</h2><p>calculus atoms combined using Boolean operators (and, or, not). The result of applying a formula to a tuple of a range relation can either be true, false, or unknown.</p>
+<p>If the result is true, the tuple will be selected in the result. Relational calculus also includes quantifiers such as the existential quantifier (∃ or EXISTS) and universal quantifier (∀ or FOR ALL).</p>
+<p>A formula with an existential quantifier (∃) evaluates to true if at least one tuple satisfies it. A formula with a universal quantifier (∀) evaluates to true if every tuple from the range relation satisfies the conditions stated.</p>
+<p>Instead of tuple variables, domain relational calculus defines domain variables that range over single values of domains of attribute types. A domain calculus expression for a relation of degree n looks as follows: 1, v2, …vn, | COND(v1, v2, …vn) }{v1, v2, …vn, | COND(v1, v2, …vn) } where v1, v2, …vn represent the domain variables that range over domains of attribute types, and COND represents the extra conditions.</p></section><section><span class="page-tag">Page 20</span><h2>Section — Page 20</h2><p>The earlier tuple relational calculus query selecting the student ID and student name of all students who study in program number 3 would now look as follows: {ab| ∃(e) (Student(abcde) AND e = 3)} In this case, we defined five domain variables as a for the domain of StudentID, b for the domain of StudentName, c for the domain of StudentAddress, d for the domain of StudentCity, and e for the domain of StudentProgram. The condition e = 3 is a selection condition.</p>
+<p>The existential quantifier (∃ or EXISTS) and universal quantifier (∀ or FOR ALL) are also supported in domain relational calculus. Query-by-Example (QBE) Language The relational database language based on domain relational calculus is called query-byexample (QBE).</p>
+<p>QBE queries are expressed via a graphical query language, using visual tables where the user enters commands,</p></section><section><span class="page-tag">Page 21</span><h2>Section — Page 21</h2><p>example elements, and conditions. A parser converts the QBE graphical queries into statements expressed in a database manipulation language, such as SQL.</p>
+<h3>Logical Design</h3>
+<p>The process of logical design involves designing a database based on a specific data model but independent of physical details. The logical design for a relational DBMS includes specifications for tables, relationships, and constraints.</p>
+<p>The logical design is performed in four steps: map conceptual model to logical model components, validate the logical model using normalization, validate logical model constraints, and validate the logical model against user requirements. To determine the quality of relation schema design, we follow the informal design guidelines for relational schemas and use simple measures of quality such as making sure attribute semantics are clear, reducing</p></section><section><span class="page-tag">Page 22</span><h2>Section — Page 22</h2><p>redundant information, and reducing null values.</p></section>
+    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Relational%20Data-base%20management%20systems.pdf" target="_blank" rel="noopener">Download Original PDF</a>
+    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+  </article>
+</div>
+</body></html>

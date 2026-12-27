@@ -1,4 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algorithms | EduHub Notes</title><meta name="description" content="Algorithms - Computer Science PDF study notes."><link rel="canonical" href="https://eduhubnotes.com/notes/algorithms-bc8ebf.html"><style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style><style id="note-page-polish">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algorithms | EduHub Notes</title>
+<link rel="canonical" href="https://eduhubnotes.com/notes/algorithms-bc8ebf.html">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
+<style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
   .note-summary h2 { margin: 0 0 10px; font-size: 1.35rem; color: #0f172a; }
   .note-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 0.85rem; }
@@ -50,26 +54,114 @@
     font-size: 1.03rem;
   }
 </style>
+<style id="article-upgrade">
+  .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
+  .article-body p{line-height:1.68;margin:10px 0}
+  .article-body h2{margin:24px 0 8px;font-size:1.22rem;color:#0f172a;border-bottom:1px solid #e2e8f0;padding-bottom:4px}
+  .article-body h3{margin:16px 0 6px;font-size:1.04rem;color:#334155}
+  .article-body ul{margin:8px 0 14px;padding-left:22px;line-height:1.62}
+  .article-body li{margin:5px 0}
+  .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
+</style>
 </head><body>
-<article class="note-shell">
-  <div class="note-card">
+<div class="wrap">
+  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+  <article class="card article-body">
+    <span class="tag">Study Notes</span>
     <h1>Algorithms</h1>
-    <h2>Opening Study Excerpt</h2>
-    <p>Mobile robots must navigate through their environment without bumping into obsta-</p>
-    <p>cles. Consider the following obstacle avoidance problem. Suppose you have a very simple</p>
-    <p>rectangular maze. There’s a designated start square, a designated finish square, a single</p>
-    <p>path from start to finish, and no dead ends. Suppose you also have a robot that can do</p>
-    <p>• turnRight: turn ninety degrees to its right.</p>
-    <p>• startInMaze: this places the robot at the start square, and orients it so its first</p>
-    <p>• checkForWall: check if there is a wall immediately ahead, and return true if there</p>
-    <p>• checkForMazeEnd: this checks if the robot is at the end square, and returns true if</p>
-    <p>1These notes will often start a chapter with a problem from a previous offering of CSci 1001. These</p>
-    <p>problems will give you an introduction to the chapter topic, as well as an example of some types of</p>
-    <p>problems that might appear in the homework or exams. A solution to the introductory problem will</p>
-    <p>usually, but not always, appear at the end of the chapter.</p>
-    <p>Using a correct combinations of these, along with other basic operations such as get</p>
-  </div>
-</article>
-
-<div class="wrap"><p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p><main class="card"><span class="tag">Computer Science</span><h1>Algorithms</h1><p>Study document available on EduHub Notes.</p><a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Algorithms.pdf" target="_blank" rel="noopener">Open / Download PDF</a><p class="meta">Size: 89.4 KB | Updated: 2026-11-26</p>
-</main></div></body></html>
+    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><h3>Algorithms</h3>
+<p>Precisely, step by step.</p>
+<ul><li>1 Introduction</li><li>1.1 Introductory Problem</li></ul>
+<p>Consider the following problem:1 Mobile robots must navigate through their environment without bumping into obstacles. Consider the following obstacle avoidance problem.</p>
+<p>Suppose you have a very simple rectangular maze. There’s a designated start square, a designated finish square, a single path from start to finish, and no dead ends.</p>
+<p>Suppose you also have a robot that can do the following:</p>
+<ul><li>moveForward: move forward one square.</li><li>turnLeft: turn ninety degrees to its left.</li><li>turnRight: turn ninety degrees to its right.</li></ul></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><ul><li>startInMaze: this places the robot at the start square, and orients it so its first</li></ul>
+<p>valid move is straight ahead.</p>
+<ul><li>checkForWall: check if there is a wall immediately ahead, and return true if there</li></ul>
+<p>is and false if there isn’t.</p>
+<ul><li>checkForMazeEnd: this checks if the robot is at the end square, and returns true if</li></ul>
+<p>it is and false if it isn’t. 1These notes will often start a chapter with a problem from a previous offering of CSci 1001.</p>
+<h3>These</h3>
+<p>problems will give you an introduction to the chapter topic, as well as an example of some types of problems that might appear in the homework or exams. A solution to the introductory problem will usually, but not always, appear at the end of the chapter.</p>
+<p>13 14 CHAPTER 2. ALGORITHMS Using a correct combinations of these, along with other basic operations such as get</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>(for input), set (to assign a name to a value used in the program), or print (for output), devise an algorithm that gets a maze as input, places the robot on the start square, and navigates the robot through the maze. Once the robot reaches the end, the algorithm should print out a message stating it is at the end, and another stating how many moves it made navigating the maze.</p>
+<ul><li>1.2 Introductory Comments</li></ul>
+<p>Some universities have a class on “Great Ideas in Computer Science.” As mentioned in Chapter 1, our class differs from these great ideas classes in significant ways. However, it also has similarities.</p>
+<p>In particular, the topics in this class focus on key ideas that make computer technology and practice possible. The first key idea we’ll explore is that of an algorithm.</p>
+<p>Roughly speaking, an algorithm is a set of precise instructions for solving a problem. (We’ll look at a more specific</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>definition in class.) This concept is essential because accomplishing any task with a computer requires clearly and unambiguously specifying the steps a computer should perform to complete the task. Because this is so central to what computers do, we will use algorithms again and again in this class.</p>
+<p>Why, more specifically, are algorithms important? How do they appear in this class?</p>
+<p>How do they relate to the course’s liberal education requirements? What should you be able to do with algorithms?</p>
+<p>How do people represent algorithms? What is the connection between algorithms and computer programs?</p>
+<p>This chapter addresses these and related questions.</p>
+<ul><li>1.3 Motivation</li></ul>
+<p>Algorithms might seem like an odd starting topic for this class. Are algorithms really that important?</p>
+<p>They are. In fact, some computer scientists see algorithms as the central concept in</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>computer science. As mentioned above, before solving a problem with a computer there must be a precise specification of the steps the computer must perform.</p>
+<p>This precise specification is an algorithm. Computer programs are implementations of algorithms, so algorithms underlie programming.</p>
+<p>To understand how efficient a computer solution to a problem is, computer scientists analyze algorithms. To create a more efficient solution computer scientists try to improve existing algorithms or discover alternative algorithms.</p>
+<p>(Or they might prove that a more efficient algorithm cannot exist.) There are some algorithms that are important generally, such as algorithms for searching for an item in a list, or sorting all items in a list.2 And there are important algorithms for subareas of 2 In fact, there are a number of different searching and sorting algorithms; for example, think about how many different ways you can put a shuffled deck of cards in order. 2.1.</p>
+<p>INTRODUCTION 15</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>computer science, for instance algorithms for coloring and rendering shapes in computer graphics, and algorithms for merging two different database tables. Algorithms will occur throughout much of this class; for example, we will see algorithms again in the chapters on algorithmic complexity and computer programming.</p>
+<ul><li>1.4 Skills</li></ul>
+<p>Once we complete this topic, you should be able to do the following:</p>
+<ul><li>Be able to explain what an algorithm is and isn’t, why algorithms are important to</li></ul>
+<p>computer science, and how algorithms are usually represented.</p>
+<ul><li>Given a purported algorithm, be able to determine whether it is indeed a valid</li></ul>
+<p>algorithm; if it is not, be able to say why it is deficient.</p>
+<ul><li>Given an incorrect algorithm or partially complete algorithm, be able to identify</li></ul>
+<p>any errors, and correct or complete the algorithm.</p>
+<ul><li>Given an algorithm, be able to trace through it and explain what it is doing.</li></ul></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><ul><li>Given an algorithm to solve one problem, and given a second, related problem, be</li></ul>
+<p>able to modify the algorithm to solve the related problem.</p>
+<ul><li>Given a problem whose solution can be expressed as an algorithm, write a correct</li></ul>
+<p>and valid algorithm to solve that problem.</p>
+<ul><li>1.5 Algorithms and the Liberal Education Requirements</li></ul>
+<p>How do algorithms embody the liberal education requirements? While algorithms are not the usual type of mathematics like algebra or calculus, they nonetheless exhibit many mathematical characteristics and require a variety of mathematical skills.</p>
+<p>For example:</p>
+<ul><li>Algorithms require the specificity, clarity, and attention to detail that is a charac-</li></ul>
+<p>teristic of mathematics.</p>
+<ul><li>Algorithms use special keywords, notation, or conventions (such as indentation to</li></ul>
+<p>indicate algorithm structure). This is similar to the use of special notation, etc.</p>
+<p>in</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>mathematics.</p>
+<ul><li>Algorithms describe computational processes. Specifically, an algorithm describes</li></ul>
+<p>a procedure for doing a sequence of computations. Often individual computations are simple (for example, simple additions or comparisons rather than sophisticated mathematical functions), but the entire sequence constitutes a complicated computational process.</p>
+<p>16 CHAPTER 2. ALGORITHMS Algorithms are also related to the society and technology theme.</p>
+<p>The readings, discussions, and the occasional homework and/or lab questions ask you to think about such questions as</p>
+<ul><li>What types of tasks can computers do and what can’t they do? Or, put another</li></ul>
+<p>way, what types of tasks can be solved by algorithms, and what types cannot?</p>
+<ul><li>Is increasing automation a benefit or a concern?</li><li>What are some current societal problems that computer practitioners are trying to</li></ul></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>solve by finding new algorithms or improving existing ones?</p>
+<ul><li>2 Specifying Algorithms</li><li>2.1 An Example</li></ul>
+<p>Suppose you write software for a construction firm. For a given construction project, the software maintains a list of on the job injuries: how many injuries occurred the first day, how many the second day, etc.</p>
+<p>You need to write a function that goes through all the days and counts the number of days that no injuries occurred. (Note different projects might have different total numbers of days.</p>
+<p>Since we need to be flexible, let n stand for the total number of days for any given project.) Here is a description of an algorithm for that task:</p>
+<h3>Algorithm 1</h3>
+<p>Input: A total number of days n, and a list A, with A[i] giving the number of on-the-job</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>injuries on day i. Output: A message stating the number of days with 0 on-the-job injuries.</p>
+<p>1 Get n 2 Get A[1], ..., A[n] 3 Set i to 1 4 Set countZeros to 0 5 While i &lt;= n 6 If A[i] equals 0, then 7 Set countZeros to countZeros + 1 8 Set i to i + 1 9 Print ‘The number of zeros in the list is ’, countZeros</p>
+<h3>10 Stop</h3>
+<p>This is a description of an algorithm for solving the problem. The algorithm is given in</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>pseudocode. Pseudocode, as the name suggests, is somewhat like programming code, but not quite.</p>
+<p>Computer scientists often use pseudocode rather than a natural language (such 2.2. SPECIFYING ALGORITHMS 17 as English) description because natural language is usually imprecise.</p>
+<p>And they usually use pseudocode rather than an actual programming language for a number of reasons, including that pseudocode avoids many language rules programmers need to remember when writing program code. For example, some programming languages require a line of code to end with specific punctuation such as a semicolon.</p>
+<p>Remembering this (and remembering the exceptions where a semicolon is forbidden) is an extra burden we would like to avoid when focusing only on the steps the computer must do to solve the problem. Problem 1: Think about some other reasons why pseudocode is often preferable to natural language and to programming code for algorithm specification.</p>
+<ul><li>2.2 Algorithm Characteristics</li></ul></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>Before exploring pseudocode further, let’s return to the question “what is an algorithm?” Recall that, generally speaking, an algorithm is a specific set of instructions for solving a given problem. More specifically, though, algorithms have certain characteristics:</p>
+<ul><li>Input specified. The algorithm must specify any input. Note in the example above</li></ul>
+<p>the input is the number of days as well as the list containing the number of injuries for each day. Two additional notes: First, since there are many different possible types of input, it is often important to specify not only what the input is, but also its type (examples: “a string S containing alphabetic characters and digits,” and “a list A of nonnegative integers”).</p>
+<p>Second, occasionally we will omit the input specification for an algorithm for the sake of brevity. However, in your course work please include the input specification unless otherwise instructed.</p>
+<ul><li>Output specified. The algorithm must specify any output. Usually the output is a</li></ul>
+<p>number, string, message, list, or some combination of these. As with input, occa-</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>sionally we will omit the output specification; however, you should always include it unless instructed otherwise.</p>
+<ul><li>Correctness. This characteristic is straightforward: an algorithm must solve the</li></ul>
+<p>problem correctly for all possible valid input.</p>
+<ul><li>Finite. The algorithm finishes in a finite amount of time. Put another way, the</li></ul>
+<p>algorithm will always solve the problem and stop.</p>
+<ul><li>Precise. Each step in the algorithm is precise, to the point it should need no further</li></ul>
+<p>explanation or expansion. Moreover, each step in the algorithm is doable by a computer.</p>
+<p>Note that the algorithm above avoids instructions such as “Get the input”, “Find all the 0’s in the list,”, “Output the message”, or other instructions that are ambiguous or insufficiently precise. Put another way, if the pseudocode for an algorithm is given to a programmer, he</p></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><p>or she should have no questions about how the algorithm works. For that reason, 18 CHAPTER</p>
+<ul><li>ALGORITHMS</li></ul>
+<p>turning pseudocode into program code is often straightforward (as computer tasks go).</p>
+<ul><li>Generality. The algorithm isn’t so specific that it solves the problem only under</li></ul>
+<p>certain unnecessary restrictions. For example, the algorithm above solves the problem for a general number of days n.</p>
+<p>The number is not restricted to a single value — an algorithm that solved the problem only for projects that lasted, say, exactly 14 days would not be very useful.3 Problem 2: Consider the following set of instructions. It is a valid algorithm or not?</p>
+<p>If it is not, state which characteristic or characteristics it does not possess.</p>
+<h3>(Purported) Algorithm 2</h3>
+<p>Input: A total number of days n, and a list A, with A[i] giving the maximum temperature in degrees Fahrenheit on day i.</p></section><section><span class="page-tag">Page 15</span><h2>Section — Page 15</h2><p>1 Get n 2 Get A[1], ..., A[n] 3 Set maxTemp to A[1] 4 Set i to 2 5 While i &lt;= n 6 If A[i] &gt; maxTemp 7 Set maxTemp to A[i]</p></section>
+    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Algorithms.pdf" target="_blank" rel="noopener">Download Original PDF</a>
+    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+  </article>
+</div>
+</body></html>

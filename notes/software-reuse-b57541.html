@@ -1,4 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Software Reuse | EduHub Notes</title><meta name="description" content="Software Reuse - Computer Science PDF study notes."><link rel="canonical" href="https://eduhubnotes.com/notes/software-reuse-b57541.html"><style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style><style id="note-page-polish">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Software Reuse | EduHub Notes</title>
+<link rel="canonical" href="https://eduhubnotes.com/notes/software-reuse-b57541.html">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
+<style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
   .note-summary h2 { margin: 0 0 10px; font-size: 1.35rem; color: #0f172a; }
   .note-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 0.85rem; }
@@ -50,31 +54,70 @@
     font-size: 1.03rem;
   }
 </style>
+<style id="article-upgrade">
+  .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
+  .article-body p{line-height:1.68;margin:10px 0}
+  .article-body h2{margin:24px 0 8px;font-size:1.22rem;color:#0f172a;border-bottom:1px solid #e2e8f0;padding-bottom:4px}
+  .article-body h3{margin:16px 0 6px;font-size:1.04rem;color:#334155}
+  .article-body ul{margin:8px 0 14px;padding-left:22px;line-height:1.62}
+  .article-body li{margin:5px 0}
+  .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
+</style>
 </head><body>
-<article class="note-shell">
-  <div class="note-card">
+<div class="wrap">
+  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+  <article class="card article-body">
+    <span class="tag">Study Notes</span>
     <h1>Software Reuse</h1>
-    <h2>Opening Study Excerpt</h2>
-    <p>When constructing software, developers commonly use libraries and frameworks, which consist of code that</p>
-    <p>was written by other developers. Libraries typically provide some functions, which you can call in your code,</p>
-    <p>and frameworks typically provide application skeletons, which can call your code. For example, you can have a</p>
-    <p>library that provides encryption functionality and a framework that facilitates the development of web</p>
-    <p>applications. Both libraries and frameworks are common in software development, and it is common to</p>
-    <p>combine them. Libraries can be static, which are linked to your code at compile time, or dynamic, which are</p>
-    <p>linked to your code when it executes. Because static libraries are linked at compile time, you must recompile</p>
-    <p>the program when the library is modified. On the other hand, a dynamic library is in a separate file, and thus it</p>
-    <p>Some programming languages, such as Java, provide ready-to-use code as part of a language</p>
-    <p>code may be invoked via an application programming interface (API) and it involves implementation of</p>
-    <p>common data structures and operations on them. Software applications may also leverage external APIs that</p>
-    <p>allow developers to access functionality or data. For example, the United States Postal Service (USPS) provides</p>
-    <p>an API that can be used to get shipping rates, track packages, schedule package pickups, and more. There is</p>
-    <p>no need for a developer to write new code to do this, but rather they can tap into the USPS API instead.</p>
-    <p>It might seem that we do not need to write code anymore because we can assemble applications from existing</p>
-    <p>components, but, unfortunately, it does not work this way. One of the reasons is that we usually want to</p>
-    <p>customize functionality, and another reason is that even if an existing component is a good fit for a project, we</p>
-    <p>are often not allowed to use it due to legal reasons. Each component is published under legal terms called</p>
-  </div>
-</article>
-
-<div class="wrap"><p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p><main class="card"><span class="tag">Computer Science</span><h1>Software Reuse</h1><p>Study document available on EduHub Notes.</p><a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Software%20Reuse.pdf" target="_blank" rel="noopener">Open / Download PDF</a><p class="meta">Size: 73.5 KB | Updated: 2026-11-26</p>
-</main></div></body></html>
+    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><h3>Software Reuse</h3>
+<p>When constructing software, developers commonly use libraries and frameworks, which consist of code that was written by other developers. Libraries typically provide some functions, which you can call in your code, and frameworks typically provide application skeletons, which can call your code.</p>
+<p>For example, you can have a library that provides encryption functionality and a framework that facilitates the development of web applications. Both libraries and frameworks are common in software development, and it is common to combine them.</p>
+<p>Libraries can be static, which are linked to your code at compile time, or dynamic, which are linked to your code when it executes. Because static libraries are linked at compile time, you must recompile the program when the library is modified.</p>
+<p>On the other hand, a dynamic library is in a separate file, and thus it can evolve independently of your code. Some programming languages, such as Java, provide ready-to-use code as part of a language</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>library. That code may be invoked via an application programming interface (API) and it involves implementation of common data structures and operations on them.</p>
+<p>Software applications may also leverage external APIs that allow developers to access functionality or data. For example, the United States Postal Service (USPS) provides an API that can be used to get shipping rates, track packages, schedule package pickups, and more.</p>
+<p>There is no need for a developer to write new code to do this, but rather they can tap into the USPS API instead. It might seem that we do not need to write code anymore because we can assemble applications from existing components, but, unfortunately, it does not work this way.</p>
+<p>One of the reasons is that we usually want to customize functionality, and another reason is that even if an existing component is a good fit for a project, we are often not allowed to use it due to legal reasons. Each component is published under legal terms called</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>licenses, and if we want to use it, we must follow these terms. For example, components published under the GNU General Public License require software that uses them to be published under the same license, which is usually not acceptable in commercial environments.</p>
+<p>TECHNOLOGY IN EVERYDAY LIFE Libraries on Your Computer Code reuse and the use of libraries is extremely common. In fact, if you look at the files on a</p>
+<h3>Microsoft</h3>
+<p>Windows computer, you will find that a plethora of libraries are used by the Windows operating system itself. The files that have an extension of .DLL are library files where DLL stands for dynamic-link library.</p>
+<p>On a computer running Microsoft Windows, do a search in Windows File Explorer using “*.dll” to view a list of dynamic-link libraries. Notice how many there are and the dates they were updated.</p>
+<p>Many of the Windows operating system files are DLL files that get updated at a different frequency as compared to the</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>operating system. The names of some of the files will give you an idea of what the code within them likely does.</p>
+<p>You can, of course, attempt a similar search for a computer running on Apple’s operating system.</p>
+<h3>Patterns</h3>
+<p>A pattern is a high-level concept that supports the idea of reuse and provides reusable solutions to problems often encountered when building software. Patterns are not backed up by any theory; they relate to solutions that were observed in practice at various levels of abstraction and proved successful.</p>
+<p>In general, patterns are discussed in terms of their meaning, their intent, and the benefits of using them across many software</p>
+<ul><li>3 • Special Topics 481 engineering areas. Patterns are typically organized hierarchically in</li></ul>
+<p>pattern catalogs using descriptive pattern templates. Pattern languages may be used to describe the compatibility between various patterns and help weave them together whenever applicable.</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>Software engineers are likely to encounter two broad categories of patterns depending on whether they are designing a software architecture model or mapping it to a corresponding implementation architecture tailored to the platform or environment the solution is meant to be deployed onto. Patterns used to model software architectures include architectural style, architectural patterns, and design patterns, an architectural model, or an implementation of such.</p>
+<p>As you learned earlier in the chapter, an architectural style is a transformation that is imposed on the design of an entire system. The intent is to establish a structure for all components of a system under development.</p>
+<p>Examples of architectural styles for distributed systems include the object management architecture (OMA), service-oriented architecture (SOA), multitier architecture, and peer-to-peer decentralized architecture. Note that multiple architectural styles may be combined to create a hybrid architecture style.</p>
+<p>An architectural</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>pattern is part of a category of patterns that focus on the architecture of software. They tend to be more abstract and focused on improving issues such as deployment, availability, maintainability, performance, scalability, security, and testing.</p>
+<p>A design pattern is a reusable solution to a design problem that software engineers repeatedly encounter while architecting and designing software systems. For example, the design pattern Singleton suggests how to restrict the number of class instances to one.</p>
+<p>This problem commonly occurs in software systems whenever a class represents a thing or concept that has a single instance. A more complex design pattern is Builder, which allows a software engineer to create an object in steps and is typically used when creation is a complex process.</p>
+<p>Furthermore, a design pattern imposes a transformation on the design of an architecture of a given architectural pattern. Therefore, architectural and design patterns may be used in conjunction with an</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>architectural style to shape the overall structure of a system. For example, Model-ViewController (MVC) is a typical architectural pattern that is used to design the software architecture of a multitier system.</p>
+<p>If the multitier system provides a scoreboard, that feature will leverage a Singleton design pattern to avoid confusion and ensure the existence of a single scoreboard. There are many design patterns described in software development literature.</p>
+<p>The first book collecting design patterns, Design Patterns by Gamma, Helm, Johnson, and Vlissides, was written in 1995 and continues to be available today. More patterns have been identified and shared since that time.</p>
+<p>You can find many listings of commonly used design patterns online such as the one available on the tutorialspoint (https://openstax.org/r/ 76tutorialspt) website. Each design pattern provides a solution to a problem in a particular context.</p>
+<p>Thus, design patterns are not universal solutions as they almost always come with disadvantages, and it depends on the</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>context whether the advantages outweigh the disadvantages, which is why it is important to not only be familiar with design patterns, but also to understand their advantages and disadvantages so that you can assess their benefits and drawbacks in a specific context. Design patterns can be applied when you design a software system, or they can be introduced later on in the process of refactoring.</p>
+<p>They are rarely applied in their pure form as they are described in literature. The more common practice is to tailor them according to the context in which they will be used.</p>
+<p>It is also common that the code base of a software system may implement several design patterns, which contributes to the superior quality of the system.</p>
+<h3>Refactoring</h3>
+<p>As has been stated earlier, refactoring is the process of restructuring source code without changing its functionality. It is not specific to reuse, though refactoring can involve reuse.</p>
+<p>Typically, refactoring consists of</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>making a series of elementary changes called micro-refactorings, such as:</p>
+<ul><li>Rename an attribute, which changes the name of an attribute to a new one that better</li></ul>
+<p>corresponds to its</p>
+<h3>482 9 • Software Engineering</h3>
+<p>Access for free at openstax.org purpose.</p>
+<ul><li>Rename a method, which changes the name of a method to a new one that better corresponds</li></ul>
+<p>to its purpose.</p>
+<ul><li>Extract a class, which moves a part of an existing class into a new class.</li><li>Extract a method, which moves a fragment of code into a new method.</li><li>Inline a method, which replaces a method call by its body. This is typically used only for very</li></ul>
+<p>short methods.</p>
+<ul><li>Move a method, which moves a method to a more appropriate class.</li><li>Move a field, which moves a field to a more appropriate class.</li></ul></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><ul><li>Remove dead code, which removes code that never executes.</li><li>Replace a literal with a symbolic constant, which replaces a magic value with a named</li></ul>
+<p>constant.</p>
+<ul><li>Change method parameters, which adds or removes method parameters.</li><li>Substitute an algorithm, which replaces one algorithm with another. This is typically done to</li></ul>
+<p>improve performance of the software system. You can apply these micro-refactorings manually.</p></section>
+    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Software%20Reuse.pdf" target="_blank" rel="noopener">Download Original PDF</a>
+    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+  </article>
+</div>
+</body></html>

@@ -1,4 +1,8 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Decimal to Binary conversion | EduHub Notes</title><meta name="description" content="Decimal to Binary conversion - Computer Science PDF study notes."><link rel="canonical" href="https://eduhubnotes.com/notes/decimal-to-binary-conversion-89f9cf.html"><style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style><style id="note-page-polish">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decimal To Binary Conversion | EduHub Notes</title>
+<link rel="canonical" href="https://eduhubnotes.com/notes/decimal-to-binary-conversion-89f9cf.html">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
+<style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
   .note-summary h2 { margin: 0 0 10px; font-size: 1.35rem; color: #0f172a; }
   .note-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; font-size: 0.85rem; }
@@ -50,26 +54,103 @@
     font-size: 1.03rem;
   }
 </style>
+<style id="article-upgrade">
+  .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
+  .article-body p{line-height:1.68;margin:10px 0}
+  .article-body h2{margin:24px 0 8px;font-size:1.22rem;color:#0f172a;border-bottom:1px solid #e2e8f0;padding-bottom:4px}
+  .article-body h3{margin:16px 0 6px;font-size:1.04rem;color:#334155}
+  .article-body ul{margin:8px 0 14px;padding-left:22px;line-height:1.62}
+  .article-body li{margin:5px 0}
+  .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
+</style>
 </head><body>
-<article class="note-shell">
-  <div class="note-card">
+<div class="wrap">
+  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+  <article class="card article-body">
+    <span class="tag">Study Notes</span>
     <h1>Decimal To Binary Conversion</h1>
-    <h2>Opening Study Excerpt</h2>
-    <p>One task you will need to do in this class, and which computer scientists often need to do,</p>
-    <p>is to convert a decimal number to or from a binary number. The last subsection showed</p>
-    <p>how to convert binary to decimal: take each power of 2 whose corresponding bit is a 1,</p>
-    <p>Suppose we want to do a decimal to binary conversion. As an example, let’s convert</p>
-    <p>the decimal value 75 to binary. Here’s one technique that relies on successive division by</p>
-    <p>We then take the remainders bottom-to-top to get 1001011. Since we usually work with</p>
-    <p>group of 8 bits, if it doesn’t fill all eight bits, we add zeroes at the front until it does. So</p>
-    <p>Problem 1: Write an algorithm that specifies the process given in the example above to</p>
-    <p>convert a decimal integer to binary. Here is the input and output specification:</p>
-    <p>Output: a list of digits bk, bk−1, . . . , b1, b0 where b0 is the 1’s digit, b1 the 2’s digit, and bk</p>
-    <p>the largest (i.e., leftmost digit) in the binary representation of n (note we aren’t adding</p>
-    <p>any 0’s to the front to get a predetermined length.) 3.3. REPRESENTATION BASICS 41</p>
-    <p>The algorithm before Problem 1 is one common method for decimal to binary conver-</p>
-  </div>
-</article>
-
-<div class="wrap"><p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p><main class="card"><span class="tag">Computer Science</span><h1>Decimal to Binary conversion</h1><p>Study document available on EduHub Notes.</p><a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Decimal%20to%20Binary%20conversion.pdf" target="_blank" rel="noopener">Open / Download PDF</a><p class="meta">Size: 85.3 KB | Updated: 2026-11-26</p>
-</main></div></body></html>
+    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Decimal to Binary Conversion One task you will need to do in this class, and which computer scientists often need to do, is to convert a decimal number to or from a binary number. The last subsection showed how to convert binary to decimal: take each power of 2 whose corresponding bit is a 1, and add those powers together.</p>
+<p>Suppose we want to do a decimal to binary conversion. As an example, let’s convert the decimal value 75 to binary.</p>
+<p>Here’s one technique that relies on successive division by 2: 75/2 quotient=37 remainder=1 37/2 quotient=18 remainder=1 18/2 quotient=9 remainder=0 9/2 quotient=4 remainder=1 4/2 quotient=2 remainder=0</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>2/2 quotient=1 remainder=0 1/2 quotient=0 remainder=1 We then take the remainders bottom-to-top to get 1001011. Since we usually work with group of 8 bits, if it doesn’t fill all eight bits, we add zeroes at the front until it does.</p>
+<p>So we end up with 01001011. Problem 1: Write an algorithm that specifies the process given in the example above to convert a decimal integer to binary.</p>
+<p>Here is the input and output specification: Input: a nonnegative positive integer n. Output: a list of digits bk, bk−1, .</p>
+<p>. .</p>
+<p>, b1, b0 where b0 is the 1’s digit, b1 the 2’s digit, and bk the largest (i.e., leftmost digit) in the binary representation of n (note we aren’t adding any 0’s to the front to get a predetermined length.) 3.3. REPRESENTATION BASICS 41 The algorithm before Problem 1 is one common method for decimal to binary conver-</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>sion. Here is another.</p>
+<p>Let’s convert the decimal value 87 to binary. We start by finding the largest power of two that is not greater than 87.</p>
+<p>It is 64. We then put a ‘1’ in the 64 (i.e., the 26 ) place in the binary representation of 87, and next subtract 64 from 87 to get 23.</p>
+<p>Now the next power of 2 down from 64 is 32. Since 23 is less than 32 we put a ‘0’ in the 32 place.</p>
+<p>The next power down is 16. Since 23 is greater than 16, we put a ‘1’ in the 16 place, subtract 16 from 23 to get 7, and continue with the process.</p>
+<p>Here is a short write-up of the remaining steps. The next power of 2 downward is 8.</p>
+<p>Is 7 greater than or equal to 8? No, so put a 0 in the 8 place.</p>
+<p>The next power of 2 downward is 4. Is 7 greater than or equal to 4?</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>Yes, so put a 1 in the 4 place, and subtract 4 from 7 to get 3. The next power of 2 downward is 2.</p>
+<p>Is 3 greater than or equal to 2? Yes, so put a 1 in the 2 place, and subtract 2 from 3 to get 1.</p>
+<p>The next power of 2 downward is 1. Is 1 greater than or equal to 1?</p>
+<p>Yes, so put a 1 in the 1 place, and subtract 1 from 1 to get 0. Since the we have considered all powers of 2 down to 2 to the 0th power, namely 1, we stop.</p>
+<p>Here is the representation of 87, written as a byte with the powers of two written above each bit: 2</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>72 62 52 42 32 22 12 0 128 64 32 16 8 4 2 1 01010111 Either of the two techniques above will work for converting decimal to binary. Tip: Memorize the first 10 or so powers of 2.</p>
+<p>You’ll be using them extensively in this class.</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>Problem 2: In one episode of the TV show The Simpsons the character Homer Simpson wrote the following: 398712 + 436512 = 447212 . (Leave aside for now the question of whether this is a correct equation.) Represent each of the three numbers 3987, 4365, and 4472 in binary.</p>
+<p>Use as many bits as needed for each number (you will need more than eight). 42 CHAPTER 3.</p>
+<p>DATA REPRESENTATION</p>
+<ul><li>3.6 Addition of Binary Numbers</li></ul>
+<p>In addition to storing data, computers also need to do operations such as addition of data. How do we add numbers in binary representation?</p>
+<p>Addition of bits has four simple rules: 0011</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>+0 + 1 + 0 + 1 0 1 1 10 Now if we have a binary number consisting of multiple bits we use these four rules, plus “carrying”. Here’s an example: 00110101 + 10101100 11100001 Here’s the same example, but with the carried bits listed explicitly, i.e., a 0 if there is no carry, and a 1 if there is: carry : 0111100 00110101 + 10101100 11100001</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>We can check binary operations by converting each number to decimal: with both binary and decimal we’re doing the same operations on the same numbers, but with different representations. If the representations and operations are correct the results should be consistent.</p>
+<p>Converting 00110101 to decimal produces 53 (do the conversion on your own to verify its accuracy), and converting 10101100 gives 172. Adding these yields 225, which, when converted back to binary is indeed 11100001.</p>
+<p>But . .</p>
+<p>. binary addition of two 8-bit numbers doesn’t always work quite right: 01110100 + 10011111 100010011 Note there are 9 bits in the result, but there should only be 8 in a byte.</p>
+<p>Here is the sum in decimal:</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>116 + 159 275 3.4. OTHER REPRESENTATIONS RELATED TO BINARY 43 Note 275 is greater than 255, which is the maximum we can hold in an 8-bit number.</p>
+<p>This results in a condition called overflow. Overflow is not an issue if the computer can go to a 9-bit binary number; however, if the computer only has 8 bits set aside for the result, overflow can result in the program not running, or not running correctly.</p>
+<ul><li>3.7 Subtraction of Binary Numbers</li></ul>
+<p>Once again, let’s start by looking at single bits: 0011 −0 − 1 − 0 − 1 0−110 Notice that in the −1 case what we often want to do is get a bit value 1, and borrow. So</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>let’s apply this to an 8-bit problem: 10011101 − 00100010 01111011 which is the same as (in base 10) 157 − 34 123 Here’s the binary subtraction again with the borrowing shown: borrow : 1100010 10011101 − 00100010</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>01111011 Most people find binary subtraction significantly harder than binary addition. Problem 3: In the last subsection we saw that overflow was a possible problem when two binary numbers were added.</p>
+<p>Can it (or a similar condition) occur when one binary number is subtracted from another?</p>
+<ul><li>4 Other Representations Related to Binary</li></ul>
+<p>You might have had questions about the binary representation in the last section. For example, what about negative numbers?</p>
+<p>What about numbers with a fractional part? 44 CHAPTER 3.</p>
+<p>DATA REPRESENTATION Aren’t all those 0’s and 1’s difficult for humans to work with? Etc.</p>
+<p>These are good questions. In this and the next two sections we’ll look at a few other representations that are used in computer science and are related to binary.</p>
+<ul><li>4.1 Hexadecimal</li></ul>
+<p>Computers are good at binary. Humans aren’t.</p>
+<p>Binary is hard for humans to write, hard</p></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>to read, and hard to understand. But what if we want a number system that is easier to read, etc.</p>
+<p>but still is closely tied to binary in some way? One possibility is hexadecimal, i.e., base 16.</p>
+<p>But using a base greater than 10 immediately presents a problem. Specifically, we run out of digits after 0 to 9 — we can’t use 10, 11, etc.</p>
+<p>because those have multiple digits within them. So instead we use letters: A is 10, B 11, C 12, D 13, E 14, and F 15, as shown in Figure 3.1.</p>
+<p>So the digits we’re using are 0 through F instead of the 0 through 9 in decimal, or the 0 and 1 in binary. Figure 3.1: Hexadecimal digits and their decimal equivalents</p>
+<h3>Hexadecimal Decimal</h3>
+<h3>Digit Equivalent</h3>
+<p>00 11</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>22 33 44 55 66 77 88 99</p>
+<h3>A 10</h3>
+<h3>B 11</h3>
+<h3>C 12</h3>
+<h3>D 13</h3>
+<h3>E 14</h3></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><h3>F 15</h3>
+<p>We also have to reexamine the value of each place. In hexadecimal, each place represents a power of 16.</p>
+<p>A two-digit hexadecimal number has a 16’s place and a 1’s place. 3.4.</p>
+<p>OTHER REPRESENTATIONS RELATED TO BINARY 45 For example, D8 has D in the 16’s place, and 8 in the 1’s place: 161 160 16 1</p>
+<h3>D8</h3>
+<p>So the hexadecimal number D8 equals 13 × 16 + 8 × 1 = 216 in decimal. Note any two digit hexadecimal number, however, can represent the same amount of information as one byte of binary.</p>
+<p>So it’s easier for us to read or write. When working with a number, there are times when which representation is being used isn’t clear.</p>
+<p>For example, does 10 represent the number ten (so the representation is deci-</p></section><section><span class="page-tag">Page 15</span><h2>Section — Page 15</h2><p>mal), the number two (the representation is binary), the number sixteen (hexadecimal), or some other number? Often, the representation is clear from the context.</p>
+<p>However, when it isn’t we use a subscript to clarify which representation is being used, for example 1010 for decimal, versus 102 for binary, versus 1016 for hexadecimal. Hexadecimal numbers can have more hexadecimal digits than two.</p>
+<p>For example, consider F F0581A4, which uses the following powers of 16: 167 166 165 164 163 162 161 160 FF0581A4 So in decimal this is 15 × 167 + 15 × 166 + 0 × 165 + 5 × 164 + 8 × 163 + 1 × 162 + 10 × 161 + 4 × 160 = 15 × 268435456 + 15 × 16777216 + 0 × 1048576 + 5 × 65536 + 8 × 4096 + 1 × 256 + 10 × 16 + 4 × 1 = 4, 278, 550, 948</p></section><section><span class="page-tag">Page 16</span><h2>Section — Page 16</h2><p>Problem 4: How many bits are required to store the hexadecimal number F F0581A4? Hexadecimal doesn’t appear often, but it is used in some places, for example sometimes to represent memory addresses (you’ll see this in a future chapter) or colors.</p>
+<p>Why is it useful in such cases? Consider a 24-bit RGB color with 8 bits each for red, green, and blue.</p>
+<p>Since 8 bits requires 2 hexadecimal digits, a 24-bit color needs 6 hexadecimal digits, rather than 24 bits. For example, F F0088 indicates a 24-bit color with a full red component, no green, and a mid-level blue.</p>
+<p>Now there are additional types of conversion problems:</p>
+<ul><li>Decimal to hexadecimal</li><li>Hexadecimal to decimal</li><li>Binary to hexadecimal</li><li>Hexadecimal to binary 46 CHAPTER 3. DATA REPRESENTATION</li></ul></section><section><span class="page-tag">Page 17</span><h2>Section — Page 17</h2><p>Here are a couple examples involving the last two of these. Let’s convert the binary number 00111100 to hexadecimal.</p>
+<p>To do this, break it into two 4-bit parts: 0011 and 1100. Now convert each part to decimal and get 3 and 12.</p>
+<p>The 3 is a hexadecimal digit, but 12 isn’t. Instead recall that C is the hexadecimal representation for 12.</p>
+<p>So the hexadecimal representation for 00111100 is 3C. Rather than going from binary to decimal (for each 4-bit segment) and then to hexadecimal digits, you could go from binary to hexadecimal directly using Figure 3.2.</p>
+<p>Figure 3.2: Hexadecimal digits and their decimal and binary equivalents</p>
+<h3>Hexadecimal Decimal Binary</h3>
+<h3>Digit Equivalent Equivalent</h3>
+<p>0 0 0000 1 1 0001 2 2 0010</p></section><section><span class="page-tag">Page 18</span><h2>Section — Page 18</h2><p>3 3 0011 4 4 0100 5 5 0101 6 6 0110 7 7 0111 8 8 1000 9 9 1001</p>
+<h3>A 10 1010</h3>
+<h3>B 11 1011</h3>
+<h3>C 12 1100</h3>
+<h3>D 13 1101</h3>
+<h3>E 14 1110</h3></section><section><span class="page-tag">Page 19</span><h2>Section — Page 19</h2><h3>F 15 1111</h3>
+<p>Now let’s convert the hexadecimal number D6 to binary. D is the hexadecimal representation for 1310, which is 1101 in binary.</p>
+<p>6 in binary is 0110. Put these two parts together to get 11010110.</p></section>
+    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Decimal%20to%20Binary%20conversion.pdf" target="_blank" rel="noopener">Download Original PDF</a>
+    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+  </article>
+</div>
+</body></html>
