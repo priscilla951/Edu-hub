@@ -66,40 +66,5 @@
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
 <meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Parallel Programming", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/parallel-programming-83798f.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
-<div class="wrap">
-<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-<article class="card article-body">
-<span class="tag">Study Notes</span>
-<h1>Parallel Programming</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Parallel Programming</li><li>Multi-Threading Parallel Programming</li><li>Designing Parallel Programs</li></ul></aside>
-<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-<section><span aria-hidden="true" class="page-tag">Page 1</span><h3>Parallel Programming</h3>
-<p>Parallel programming involves writing code that divides a program's task into parts, works in parallel on different processors, has the processors report back when they are done, and stops in an orderly fashion. C was not designed with parallel programming in mind, so we need to use third-party libraries for parallel programming in C.</p>
-<p>Some newer languages were designed with parallel programming facilities from the start. Parallel Programming Models and Languages A parallel programming model is a high-level conception of how the programmer can control processors and the data that moves between them.</p>
-<ul><li>Shared Memory: In the shared memory programming model, processes/tasks share a</li></ul>
-<p>common address space, which they read and write to asynchronously. Various mechanisms such as locks/semaphores are used to control access to the shared memory, resolve contentions and to prevent race conditions and deadlocks. One example is SHMEM.</p></section><section><span aria-hidden="true" class="page-tag">Page 2</span>
-<ul><li>Threads: This programming model is a type of shared memory programming. A thread is a</li></ul>
-<p>single "heavyweight" process can have multiple "lightweight", concurrent execution paths. A simple example of a thread includes a chat feature, video, or audio in an application like Microsoft Teams.</p>
-<p>Examples include Pthreads, OpenMP, Microsoft Threads, Java and Python threads, and CUDA threads for GPUs.</p>
-<ul><li>Message Passing: A parallel programming approach where separate processes communicate</li></ul>
-<p>only by sending messages, not sharing memory. Each set of tasks use their own local memory during computation.</p>
-<p>Multiple tasks can reside on the same physical machine and/or across an arbitrary number of machines. One example is the Message Passing Interface (MPI) that was first developed in the 1990s.</p>
-<ul><li>Hybrid Model: A hybrid model combines more than one of the previously described</li></ul>
-<p>programming models;</p></section><section><span aria-hidden="true" class="page-tag">Page 3</span><p>currently, a common example of a hybrid model is the combination of the MPI with the threads model. Other examples of hybrid models include MPI with CPU-GPU using CUDA, MPI with Pthreads, and MPI with non-GPU.</p>
-<p>To program in parallel, you can extend compilers (i.e., translate sequential programs into parallel programs), extend languages (i.e., add parallel operations on top of sequential language), add a parallel language layer on top of sequential language, and define a totally new parallel language and compiler system. The extend language strategy (2) is the most popular, and MPI/OpenMP are examples.</p>
-<p>THINK IT THROUGH</p>
-<h3>Multi-Threading Parallel Programming</h3>
-<p>Why is it important at this time for application developers to turn to the multi-threading parallel</p>
-<ul><li>3 • Parallel Programming Models 175 programming paradigm and new emerging computing</li></ul>
-<p>technologies for their application needs?</p></section><section><span aria-hidden="true" class="page-tag">Page 4</span><h3>Designing Parallel Programs</h3>
-<p>Designing and developing parallel programs has historically been a very manual process. The programmer is typically responsible for both identifying and actually implementing parallelism.</p>
-<p>Developing parallel code is often a time-consuming, complex, error-prone, and iterative process. For a number of years now, various tools have been available to assist the programmer with converting serial programs into parallel programs.</p>
-<p>The most common type of tool used to automatically parallelize a serial program is a parallelizing compiler or preprocessor. A parallelizing compiler generally works in two different ways: fully automatic or programmer directed.</p>
-<p>In the fully automatic method, the compiler analyzes the source code and identifies opportunities for parallelism. The analysis includes identifying inhibitors to parallelism, and it may determine whether the parallelism would actually improve performance.</p>
-<p>Loops (do, for) are the most frequent target for automatic parallelization. In the programmer-directed method, the programmer explicitly tells the compiler how to parallelize the code using "compiler directives" or possibly compiler flags.</p></section><section><span aria-hidden="true" class="page-tag">Page 5</span>
-<p>This approach may be used in conjunction with some degree of automatic parallelization. The most common compiler-generated parallelization is done using onnode shared memory and threads.</p>
-<p>If you are beginning with an existing serial code and have time or budget constraints, then automatic parallelization may be the answer. However, there are several important caveats that apply to automatic parallelization: wrong results may be produced, performance may actually degrade, it can be much less flexible than manual parallelization, is limited to a subset (mostly loops) of code, and it may actually not parallelize code if the compiler analysis suggests there are inhibitors or the code is too complex.</p></section><section><span aria-hidden="true" class="page-tag">Page 6</span><p>The first step in developing parallel software is to (1) understand the problem that you wish to solve in parallel. Next steps include (2) partitioning, or breaking the problem into discrete "chunks" of work; (3) identifying the need for communications between tasks; (4) synchronizing the sequence of work and the tasks being performed; (5) identifying data dependencies between program statements; (6) performing load balancing to distributing approximately equal amounts of work among tasks so that all tasks are kept busy all of the time; (7) establishing granularity as the qualitative measure of the ratio of computation to communication; (8) managing I/O operations that are generally regarded as inhibitors to parallelism; (9) debugging (a technique where the program is read through line-by-line to check for any bugs) parallel code; and (10) analyzing and tuning parallel program performance.</p></section>
-<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Parallel%20Programming.pdf" rel="noopener" target="_blank">Download Original PDF</a>
-<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-</article>
-</div>
+
 </body></html>
