@@ -66,5 +66,128 @@
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
 <meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Python Reference", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/python-reference-05af91.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
-
+<div class="wrap">
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Python Reference</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Python Reference</li><li>Operation Symbol Example Value</li><li>Add + 3 + 5 8</li><li>Subtract - 72 - 21 51</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span aria-hidden="true" class="page-tag">Page 1</span><h3>Python Reference</h3>
+<p>"All programmers are playwrights and all computers are lousy actors."1</p>
+<ul><li>1 Introduction</li></ul>
+<p>This chapter is a quick introduction to Python. It will have a different structure than other chapters, presenting some Python along with examples.</p>
+<p>This chapter is not comprehensive: Python, like most computer languages, is extensive, and the Python programming language has been the topic of many entire books. So the material in this chapter is only an introduction that will focus on the basics of Python you need for the class.</p>
+<p>This material is meant to complement online references and the in-class presentation of Python. Why have a chapter on Python if there are other resources?</p>
+<p>It is often useful to have additional or alternative explanation of programming language concepts, as well as additional examples. The Python site http://www.python.org contains additional reference material, as well as an online tutorial.</p>
+<p>Plan on using that site extensively. The class lectures will present additional examples, some of which will involve more complicated use of Python than in this introductory chapter. So in your study of Python you should also attend those classes and study the additional examples.</p></section><section><span aria-hidden="true" class="page-tag">Page 2</span>
+<p>You should be able to run any of the examples in this section on the Python interpreter.2 Recall that on the lab machines used for this class you can run the interpreter simple by logging in and typing python in a terminal window. More detailed instructions about using the Python interpreter are below.</p>
+<p>As a final note, the best way to learn about computer programming is to program. So rather than just reading this chapter on its own, you are encouraged to try the examples in this chapter in the Python interpreter, vary them and see what happens, make up your own examples, etc.3 1From http://www.cs.cmu.edu/∼pattis/quotations.html; accessed Dec.</p>
+<p>18, 2013.</p></section><section><span aria-hidden="true" class="page-tag">Page 3</span><p>2The Python in this chapter uses version 2.7. 3This chapter contains only a few problems; additional problems are in the next chapter.</p>
+<p>189 190 CHAPTER 12. PYTHON REFERENCE</p>
+<ul><li>2 Getting Started with The Python Interpreter</li></ul>
+<p>To use Python on the CSE lab machines, you can type python after opening a terminal window. This should put you in the interpreter, and you should see a &gt;&gt;&gt; prompt.</p>
+<p>(If this doesn't work, see a TA.) At the Python prompt you can type in Python statements. Here is an example, including what happens if you make a syntax error: &gt;&gt;&gt; snow Depth = 5 &gt;&gt;&gt; print snow Depth 5 &gt;&gt;&gt; set beehive Count = 2 File "&lt;stdin&gt;", line 1 set beehive Count = 2 ^ Syntax Error: invalid syntax &gt;&gt;&gt; beehive Count = 2 &gt;&gt;&gt; print beehive Count 2 To exit the interpreter, type CNTL-d, that is, press the control and (lower case) d at the same time. Section 12.16 below will explain some additional use of the interpreter.</p></section><section><span aria-hidden="true" class="page-tag">Page 4</span>
+<ul><li>3 Basics: Data Types and Operations</li></ul>
+<p>An earlier chapter discussed data and data representation. How does Python deal with data?</p>
+<p>As you might expect from the earlier discussion, Python has many data types. In this section we'll cover a few of them that you'll use in this class.</p></section><section><span aria-hidden="true" class="page-tag">Page 5</span>
+<ul><li>3.1 Numbers</li></ul>
+<p>Recall from the chapter on data representation that computers distinguish between integers and floating point numbers. This is reflected in many languages, including Python: when working with numbers we often need to specify if they are integers or floating point numbers.</p>
+<p>Decimal integers are represented by strings of digits with negative numbers preceded by a minus sign: 42, 0, and -65536 are all integers. However, a few cautions: First, don't include commas in Python numbers.</p>
+<p>For example, the last number above was not written as -65,536. Here is the result from the Python interpreter if you do mistakenly use a comma: &gt;&gt;&gt; 2 * -65,536 (-130, 536) 12.3.</p>
+<p>BASICS: DATA TYPES AND OPERATIONS 191</p></section><section><span aria-hidden="true" class="page-tag">Page 6</span><p>Whatever is happening here, it is very likely not what we want. The second caution is don't include leading zeros in decimal numbers.</p>
+<p>For example, even though 042 base 10 is, strictly speaking, equivalent to 42 base 10, we likely wouldn't write the former. Python doesn't like the 042 either.4 Third, don't include a trailing decimal point, such as writing 42 as 42.</p>
+<p>When Python sees a number with a decimal point, it interprets it as a floating point number: &gt;&gt;&gt; 2 * 4.</p>
+<ul><li>0</li></ul>
+<p>If you wish, you can represent integers in binary or hexadecimal. To represent a number in binary, prefix it with an 0b.</p>
+<p>For example, 0b10 is binary for the decimal value 2. Prefix hexadecimal numbers with an 0x.</p>
+<p>As an example, 0x1af is the hexadecimal for 431 (since 431 = 1×256+10×16+15×1). Note that the leading zero in these representations is telling the Python interpreter to be prepared for a non-decimal representation. Floating point numbers differ from integers in two ways.</p></section><section><span aria-hidden="true" class="page-tag">Page 7</span>
+<p>First, floating point numbers have a decimal point followed by zero or more digits, for example 0.0 or 3.14159. Second, floating point numbers can be larger or smaller than integers.</p>
+<p>To accommodate this, Python allows floating point numbers to be written in scientific notation. This is done by putting an e between the mantissa and the exponent.</p>
+<p>For example, the Python floatingpoint number 5.7e4 is the Python representation for the number 5.7×104, which in turn is the same as the Python floating-point number 57000.0. Much larger numbers, such as</p>
+<ul><li>02e23, (in conventional scientific notation 6.02 × 1023), very negative numbers, such as</li><li>2.0542e45, (−2.0542×1045), and very small numbers, such as 6.626e-34 (6.626×10−34)</li></ul>
+<p>are also possible.</p>
+<ul><li>3.2 Text</li></ul></section><section><span aria-hidden="true" class="page-tag">Page 8</span><p>Working with text in Python is simpler than working with numbers. To indicate a string of text, simply enclose it in either single or double quotes.</p>
+<p>For example, 'King Canute' and "King Canute" are both the same string. Notice you can include spaces within the string.</p>
+<p>One complication with text is that we sometimes want to include special characters in a text string. For example, what if we want to have quotation marks within a string?</p>
+<p>A string attempt such as "He said, "You did well."" does not work: it causes a syntax error in Python. With quotation marks, you can include a single quote within a double-quote delimited string, or vice versa.</p>
+<p>For example, 'He said, "You did well."' does work. But what if you want both single and double quotes in the string?</p>
+<p>Or what if we want other special characters such as a tab or line break? A way to indicate special characters in Python is by prefixing them with a specially designated character, the backslash character \, as shown: 4Actually it doesn't object to it, but it interprets it as an octal or base 8 number. 192 CHAPTER</p></section><section><span aria-hidden="true" class="page-tag">Page 9</span>
+<ul><li>PYTHON REFERENCE</li></ul>
+<p>&gt;&gt;&gt; print "A line with a \t tab and a \n line break" A line with a tab and a line break &gt;&gt;&gt; print "A line with a single quote \', double quote \", and backslash \\." A line with a single quote ', double quote ", and backslash \.</p>
+<ul><li>3.3 Booleans</li></ul>
+<p>Boolean variables are variables whose value can be True or False. They are often used to indicate the status of a condition, for example left Valve Open = True.</p>
+<p>Remember to capitalize the first letter in True and False.</p>
+<ul><li>4 Variables</li></ul></section><section><span aria-hidden="true" class="page-tag">Page 10</span><p>We have met variables before: they are items in algorithms or programs whose values can change. Variables in Python can be of many types, including integer, floating point, boolean, and text.</p>
+<ul><li>4.1 Variable Names</li></ul>
+<p>There are rules for what constitutes a valid variable name in Python. Variable names must start with an uppercase alphabetic character, a lowercase alphabetic character, or an underscore.</p>
+<p>This first character can then be followed by zero or more uppercase alphabetic characters, lowercase characters, underscores, or digits. So, for example, dog, Cat, zebra87, _mandrill Count, and platypus_count are all valid variable names, while 5dog, Cat!, and octop@us are not.</p>
+<p>As mentioned in an earlier chapter, it is better to have descriptive variable names, for example baboon Count rather than just b. This makes programs easier to read and understand. Python allows multiword variable names; it is good practice to separate the words by underscores (e.g., baboon_count) or use "camel Case," that is, capitalizing the first letter of each word (other than perhaps the first).</p></section><section><span aria-hidden="true" class="page-tag">Page 11</span>
+<p>However, including blank spaces within variable names is not allowed.</p>
+<ul><li>4.2 Assignment and Use</li></ul>
+<p>A Python statement such as thread Count = 500 assigns 500 to the variable thread Count. The left side of the assignment statement is a variable name, which is followed by the assignment operator =.</p>
+<p>The right hand side can involve values, operators, and/or variables. For example, each of the following are valid Python assignment statements: mollusk Count = 12 + 8 + 4 animal Count = zebra Count 12.5.</p>
+<p>OPERATORS 193 animal Count = zebra Count + gnu Count + 2 lobster Count = lobster Count + 1</p></section><section><span aria-hidden="true" class="page-tag">Page 12</span><ul><li>5 Operators</li></ul>
+<p>Python, like every computer language, includes a variety of operators. This section provides an overview of commonly used arithmetic, relational, and logical operators.</p>
+<ul><li>5.1 Arithmetic Operations</li></ul>
+<p>Suppose you are constructing a triangular garden plot. The triangular area measures 6 feet in one direction and 8 feet in the other.</p>
+<p>What is the square footage of the area? You remember the area of a triangle is one-half the length of the base times the height.</p>
+<p>You plug this into the Python interpreter and get the following: &gt;&gt;&gt; b = 6 &gt;&gt;&gt; h = 8 &gt;&gt;&gt; (1/2)*b*h 0</p></section><section><span aria-hidden="true" class="page-tag">Page 13</span><p>What went wrong? Python contains the usual arithmetic operations of addition, subtraction, division, and multiplication.</p>
+<p>It also contains a variant of division (floor division) that always rounds down, a remainder operation, and an exponent operation, as shown in the following table:</p>
+<h3>Operation Symbol Example Value</h3>
+<h3>Add + 3 + 5 8</h3>
+<h3>Subtract - 72 - 21 51</h3>
+<h3>Multiply * 7.2 * 4.5 32.4</h3>
+<h3>Divide / 7 / 3.5. 2.0</h3>
+<h3>Rounded Down Divide // 7 / 3.2. 2</h3>
+<h3>Remainder % 7 % 3 1</h3>
+<h3>Exponent ** 7 ** 3 343</h3>
+<p>Most use of these operations is straightforward. However, as the example above illustrates, some further explanation and cautions are needed:</p></section><section><span aria-hidden="true" class="page-tag">Page 14</span>
+<ul><li>There is an order of operations for doing arithmetic. For example, is the addition</li></ul>
+<p>done before the multiplication in 4 + 3 * 2, or is the multiplication done first? The rule is — absent any parentheses — multiplication before addition.</p>
+<p>However, you can avoid memorizing the order of operation rules by using parentheses. Use parentheses.</p>
+<p>It will save you from making some hard-to-find errors, and will make the code easier for you and others to read and understand. 194 CHAPTER 12.</p>
+<p>PYTHON REFERENCE</p>
+<ul><li>Division can be confusing. Specifically, what should 7/3 be? Should it be 2.333333?</li></ul>
+<p>2 1/3? Should we round down to 2?</p>
+<p>Round up to 3? Note part of the problem here is that 7 and 3 are integers; should the result be an integer or a floating point number?</p>
+<p>And what is the // division for? Here are a few examples along with explanations:</p></section><section><span aria-hidden="true" class="page-tag">Page 15</span><p>&gt;&gt;&gt; 7/3 2 &gt;&gt;&gt; -7/3</p>
+<ul><li>3</li></ul>
+<p>&gt;&gt;&gt; 7.0/3</p>
+<ul><li>3333333333333335</li></ul>
+<p>&gt;&gt;&gt; -7.0/3.0</p>
+<ul><li>2.3333333333333335</li></ul>
+<p>&gt;&gt;&gt; 7//3 2 &gt;&gt;&gt; -7//3</p>
+<ul><li>3</li></ul>
+<p>&gt;&gt;&gt; 7.0//3</p></section><section><span aria-hidden="true" class="page-tag">Page 16</span><ul><li>0</li></ul>
+<p>&gt;&gt;&gt; -7.0//3</p>
+<ul><li>3.0</li></ul>
+<p>In the first test here we are doing integer division, and the result is an integer. The result is rounded down to the next lowest integer.</p>
+<p>The rounding is always down, regardless of whether any fractional part is greater than 1/2 or not. For example, 8/3 is 2, not 3.</p>
+<p>Also "rounded down" means what you expect when the result is positive: just drop any fractional part. However, as the second test shows, when the result is negative, "rounded down" means going more negative; so in the case of -7/3 the result is -3, not -2.</p>
+<p>The third and fourth tests show what happens when one or both numbers is a floating point number: the result is a floating point number. The rule with usual division, i.e., with the / operator, is that the result is an integer only if both numbers are integers, otherwise the result is a floating point number. This is true even if the result of dividing two floating point numbers comes out evenly.</p></section><section><span aria-hidden="true" class="page-tag">Page 17</span>
+<p>For example,</p>
+<ul><li>0/3.0 yields 2.0; note this is represented as a floating point number rather than</li></ul>
+<p>as the integer 2. The last four tests show the difference between division using // and division using /.</p>
+<p>When both numbers are integers, there is no difference: compare the fifth and sixth tests with the first two tests. However, when one or both of the two numbers is a floating point number, then // rounds down.</p>
+<p>Note the result is still represented as a floating point number, with a 0 to the right of the decimal point. 12.5.</p>
+<ul><li>5.2 Relational Operators</li></ul>
+<p>Relational operators compare two items. Most of the operators in the table below will be familiar to you: greater than, greater than or equal to, etc.</p>
+<p>Note the result is a value</p></section><section><span aria-hidden="true" class="page-tag">Page 18</span><p>True or False.</p>
+<h3>Operation Symbol Example Value</h3>
+<p>Less than &lt; 4 &lt; 4 False Greater than &gt; 8 &gt; 4 True Less-or-equal &lt;= 4 &lt;= 8 True Greater-or-equal &gt;= 4 &gt;= 8 False</p>
+<h3>Equality == 4 == 5 False</h3>
+<h3>Inequality != 4 != 5 True</h3>
+<p>Three notes:</p>
+<ul><li>As with arithmetic operators, use parentheses to indicate the order of operations.</li><li>The symbol for equality is two equal signs. This is to distinguish it from the assign-</li></ul>
+<p>ment operator. A common mistake is to have a line such as the following, which results in the shown error message: &gt;&gt;&gt; if b = 6: if b = 6: ^ Syntax Error: invalid syntax This error vanishes if you use ==.</p></section><section><span aria-hidden="true" class="page-tag">Page 19</span>
+<ul><li>You can also apply these operators to characters and strings. The ordering used is</li></ul>
+<p>alphabetic order, but capitals are always less than lower case characters. Here are a few examples: &gt;&gt;&gt; print "a" &lt; "c"</p>
+<h3>True</h3>
+<p>&gt;&gt;&gt; print "Z" &lt; "w"</p>
+<h3>True</h3></section><section><span aria-hidden="true" class="page-tag">Page 20</span><p>&gt;&gt;&gt; print "aardvark" == "crustacean"</p>
+<h3>False</h3></section>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Python%20Reference.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
+</div>
 </body></html>

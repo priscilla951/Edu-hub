@@ -66,5 +66,61 @@
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
 <meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Building C Programs", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/building-c-programs-fc5c41.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
-
+<div class="wrap">
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Building C Programs</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Building C Programs</li><li>Learning Objectives</li><li>Managing</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span aria-hidden="true" class="page-tag">Page 1</span><h3>Building C Programs</h3>
+<h3>Learning Objectives</h3>
+<p>By the end of this section, you will be able to:</p>
+<ul><li>Write C code using fundamental elements of the language</li><li>Summarize the steps to develop a C program</li><li>Understand the process to compile and run a C program</li><li>Describe how linking is used in a C program</li><li>Understand how to apply version control management</li></ul>
+<p>As discussed, a programming language is a kind of computational model that is used to write programs. C is a popular middle-level language that is widely used to create systems software.</p>
+<p>This section is a crash course in the essentials of C. Introduction to C</p></section><section><span aria-hidden="true" class="page-tag">Page 2</span><p>The C programming language was invented in 1972 by Dennis Ritchie of Bell Labs (Figure 4.15) and popularized by the book The C Programming Language by Brian Kernighan and Dennis Ritchie. C's peculiar name—a single letter—was a pragmatic choice, since C replaced an earlier language named B.</p>
+<p>C is a procedural, middle-level language that gives programs low-level access to memory. It is a relatively simple language, which makes learning C, and creating a C compiler, easier than for more complex languages.</p>
+<p>This combination of features made C an instant hit, and it has maintained great popularity and import to this day. C has influenced other programming languages, too.</p>
+<p>C++ is a newer language that adds the object</p>
+<ul><li>oriented</li></ul>
+<p>paradigm to C. 156 4 • Linguistic Realization of Algorithms: Low-Level Programming Languages Access for free at openstax.org Figure 4.15 Dennis Ritchie of Bell Labs invented the C programming language.</p>
+<p>(credit: "Dennis Ritchie 2011" by Denise Panyik-Dale/ Wikimedia Commons, CC BY 2.0)</p></section><section><span aria-hidden="true" class="page-tag">Page 3</span><p>Why is C so popular? Mainly because its designers managed to strike a balance between lowlevel and middlelevel features that allows C code to execute at practically the same speed as assembly language, while allowing programmers to be productive enough to create large, dependable, programs.</p>
+<p>C is the programming language behind much of the lower-level software that we depend on, including operating systems, language compilers, assemblers, text editors, print servers, network drivers, language interpreters, and command-line utilities. Here are some specific software products that are written in C:</p>
+<ul><li>The Java virtual machine (ANSI C)</li><li>Linux, an open-source operating system (C, and some assembly)</li><li>Python (C)</li><li>macOS X kernel (C)</li><li>Windows (C, C++)</li></ul></section><section><span aria-hidden="true" class="page-tag">Page 4</span><ul><li>The Oracle database (C, C++)</li><li>Cisco routers (C)</li></ul>
+<p>INDUSTRY SPOTLIGHT Applications of C C is used in a variety of industries. One example is astrophysics, where scientists write programs that simulate the motion of stellar bodies, and control instruments such as telescopes.</p>
+<p>Owing to the large size of the universe, these simulations involve performing calculations on very large arrays of numbers. C's ability to execute fast, and control the layout of large arrays in memory, is advantageous for this application.</p>
+<p>As a relatively simple language, C is approachable to physicists who are not necessarily expert in computer science. Scientific experiments need to be reproducible, which means that code involved in science needs to work even decades in the future.</p>
+<p>The fact that C has been a stable, popular language for</p></section><section><span aria-hidden="true" class="page-tag">Page 5</span><ul><li>2 • Building C Programs 157 so long means that it is very likely to endure, which cannot be</li></ul>
+<p>said of newer niche languages. One notable feature of C is the way it handle memory.</p>
+<p>In a program, we have variables and values. For example, in x = 10, x is a variable and 10 is the value.</p>
+<p>Every value in a program is stored in memory. Memory regions are divided into four blocks: stack, heap, static, and code blocks.</p>
+<p>These regions store various parts of a running program. Running programs create and destroy values extremely rapidly (perhaps millions or billions per second), and memory is finite, so memory locations must be reused, or else would run out quickly.</p>
+<p>When a value is created, memory is set aside as allocated memory to hold that value. Eventually, when the value is no longer needed, that memory becomes freed memory, meaning it is given back so that it can be reused.</p>
+<p>The process of allocating and freeing memory is called memory management. A memory leak happens when some memory is allocated but never freed.</p>
+<p>A memory leak is a bug that causes a program to waste resources; severe leaks can waste all the memory on the computer, causing it to become unresponsive or crash. As a middle-level programming language, C requires programmers to handle memory management manually.</p></section><section><span aria-hidden="true" class="page-tag">Page 6</span>
+<p>This type of flexibility must be used with caution as it may result in creating programs that are not reliable and secure. In high-level languages, memory management is automated.</p>
+<p>Here are some other notable features of C:</p>
+<ul><li>Efficient execution: C is lower in expressive power than some other middle-level languages</li></ul>
+<p>like C++ and yet simple enough that compilers can generate machine code that is comparable in speed to handwritten assembly code. A lot of research and development have focused on creating performanceoriented C compilers.</p>
+<ul><li>Portability: C can run in multiple computing environments, also known as having the property</li></ul>
+<p>of portability. Unix was designed to work on various hardware architectures, so the C language is not hardware-dependent.</p></section><section><span aria-hidden="true" class="page-tag">Page 7</span>
+<p>The same C code can be compiled and executed on different hardware architectures and operating systems.</p>
+<ul><li>Modularity: Modular programming refers to the process of dividing computer programs into</li></ul>
+<p>separate sub-programs. A module is a separate software component, such as an error handler, that may be used by a variety of applications and functions within a system.</p>
+<p>C has language support for modularity.</p>
+<ul><li>Procedural and structured programming support: C adheres to the procedural and structured</li></ul>
+<p>paradigms.</p>
+<ul><li>Data types and operators: Every variable in a C program has a data type. Data types dictate</li></ul>
+<p>how much memory is used to store the variable, and which kinds of operators can be used with the variable.</p>
+<ul><li>Recursion support: Recursion is the phenomenon of a system being defined in terms of itself.</li></ul></section><section><span aria-hidden="true" class="page-tag">Page 8</span><p>In code, this means a function may call itself again and again. C supports recursion.</p>
+<p>However, it does not provide a feature called "tail-calling" that makes recursion efficient, so recursion is not used in C as much as in languages that provide tail-calling. A tail call is a function call performed as the final action of a function.</p>
+<p>If the target function of a tail is the same function, the function is said to be tail recursive, which is a special case of recursion. Tail recursion (also called "tail-end recursion") is useful and helps with code optimizations.</p>
+<ul><li>Pointers: A pointer is a variable that holds the memory address of another variable and points</li></ul>
+<p>to that variable (Figure 4.16). Pointers play a crucial role in the C language.</p>
+<p>They are used to store and manage addresses of dynamically allocated blocks in memory in the underlying computer system.</p>
+<h3>Managing</h3>
+<p>hardware devices involves manipulating certain memory locations, and C's support for pointers is one of the reasons that it is used to implement kernels and device drivers.</p></section><section><span aria-hidden="true" class="page-tag">Page 9</span></section>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Building%20C%20Programs.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
+</div>
 </body></html>
