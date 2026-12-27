@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Mapping A Conceptual Eer Model | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/mapping-a-conceptual-eer-model-22f9e9.html">
+<link href="https://eduhubnotes.com/notes/mapping-a-conceptual-eer-model-22f9e9.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,58 +64,58 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Mapping A Conceptual Eer Model", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/mapping-a-conceptual-eer-model-22f9e9.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Mapping A Conceptual Eer Model</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Mapping a Conceptual EER Model to a Relational Model After designing the ER diagram, we need to convert it to relational models that can be directly implemented by any RDBMS. ER modeling helps create a conceptual model that relies on entities and their interrelationships.</p>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Mapping A Conceptual Eer Model</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>380 8 • Data Management</li><li>Single</li><li>Physical Design</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><p>Mapping a Conceptual EER Model to a Relational Model After designing the ER diagram, we need to convert it to relational models that can be directly implemented by any RDBMS. ER modeling helps create a conceptual model that relies on entities and their interrelationships.</p>
 <p>The degree of a relationship establishes how many entities it interrelates. Therefore, relationships can be unary, binary, ternary, and more generally n-ary.</p>
 <p>Cardinality ratios are used to specify how many tuples are interrelated as part of a binary relationship (i.e., 1-1, 1-N, N-1, M-N). Multivalued attributes are allowed in ER models.</p>
 <p>They are used to represent an attribute that contains a list of values. For example, a car entity may have a color attribute that is multivalued and include a list of all the car colors.</p>
-<p>In ER modeling, a weak entity is a type of entity that cannot be uniquely identified based on its attributes</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>alone and must rely on a strong entity to provide the context necessary for identification. For example, an</p>
+<p>In ER modeling, a weak entity is a type of entity that cannot be uniquely identified based on its attributes alone and must rely on a strong entity to provide the context necessary for identification. For example, an</p></section><section><span class="page-tag">Page 2</span>
 <h3>380 8 • Data Management</h3>
 <p>Access for free at openstax.org employee in a company may have dependents for health insurance purposes. In this case, a dependent entity is a weak entity and the ID of the employee, who is the strong entity, needs to be used to fully identify a dependent.</p>
 <p>The following steps must be followed to map an EER model to a relational model:</p>
 <ul><li>Mapping of Regular Entity Types. Create a table that includes all of its simple attributes and</li></ul>
 <p>select one of the key attributes as the primary key. If the key chosen is from a composite attribute in the EER model, the corresponding set of simple attributes will together form the primary key.</p>
 <ul><li>Mapping of Weak Entity Types. For each weak entity, create a table that includes all of its</li></ul>
-<p>simple attributes, and include the attributes that make up the key of the associated strong entity. The</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>primary key in this case is the combination of the primary key of the associated strong entity and the partial key of the weak entity if any.</p>
+<p>simple attributes, and include the attributes that make up the key of the associated strong entity. The primary key in this case is the combination of the primary key of the associated strong entity and the partial key of the weak entity if any.</p></section><section><span class="page-tag">Page 3</span>
 <ul><li>Mapping of Binary 1:1 Relation Types. One solution is to create a relation for each</li></ul>
 <p>participating entity, choose a primary key in one of the two relations, and make a foreign key referencing the primary key in the second relation. In some cases, it is more appropriate to merge both relations (from the participating entities) into one, or create a cross-reference (i.e., relationship relation) between the two relations.</p>
 <ul><li>Mapping of Binary 1:N Relationship Types. Create a relation for each participating entity. The</li></ul>
-<p>primary key from the “one” side of the relationship is added to the “many” side as a foreign key. An alternative approach is to use a relationship relation, but it is rarely done.</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><ul><li>Mapping of Binary M:N Relationship Types. Create a relation for each participating entity.</li></ul>
+<p>primary key from the “one” side of the relationship is added to the “many” side as a foreign key. An alternative approach is to use a relationship relation, but it is rarely done.</p></section><section><span class="page-tag">Page 4</span><ul><li>Mapping of Binary M:N Relationship Types. Create a relation for each participating entity.</li></ul>
 <p>Also create a relationship relation and include as foreign keys attributes the primary keys of the relations that represent the participating entity types. Their combination will form the primary key of the relationship relation.</p>
 <ul><li>Mapping of Multivalued Attributes. For each multivalued attribute, create a new relation that</li></ul>
 <p>includes an attribute corresponding to the multivalued attribute (in the original entity type) and include as a foreign key the primary key of the relation that represents the entity that includes the multivalued attribute. The primary key in the new relation created is the combination of the attribute that corresponds to the multivalued attribute (in the original entity type) and the foreign key.</p>
 <ul><li>Mapping of n-ary Relationship Types. Create relationship relations for each n-ary relationship</li></ul>
-<p>and include as foreign keys attributes the primary keys of the relations that represent the participating</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>entity types.</p>
+<p>and include as foreign keys attributes the primary keys of the relations that represent the participating entity types.</p></section><section><span class="page-tag">Page 5</span>
 <ul><li>Mapping Specialization or Generalization. Convert each specialization with m subclasses {S1,</li></ul>
-<p>S2, . .</p>
-<p>. , Sm} and generalized superclass C, where the attributes of C are {k, a1, .</p>
-<p>. .</p>
+<p>S2,..</p>
+<p>., Sm} and generalized superclass C, where the attributes of C are {k, a1,.</p>
+<p>..</p>
 <p>an} and k is the (primary) key, into relational schemas using one of the four following options: Option 8A: Multiple relationsSuperclass and subclasses; Option 8B: Multiple relations-Subclass relations only; Option 8C:</p>
 <h3>Single</h3>
 <p>relation with one type attribute; Option 8D: Single relation with multiple type attributes.</p>
 <ul><li>Mapping of Union Types. For mapping a category whose defining superclass has different</li></ul>
 <p>keys, it is customary to specify a new key attribute, called a surrogate key, when creating a relation to correspond to the category.</p>
 <h3>Physical Design</h3>
-<p>Attributing logical concepts to physical constructs is called physical database design. The input to the</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>physical design step is a logical representation of the system. It is a joint responsibility of the database designer and DBA.</p>
+<p>Attributing logical concepts to physical constructs is called physical database design. The input to the physical design step is a logical representation of the system. It is a joint responsibility of the database designer and DBA.</p></section><section><span class="page-tag">Page 6</span>
 <p>The main responsibility of the physical design is optimizing performance while ensuring data integrity. The main issues addressed in physical design are storage media, file structures, and indexes.</p>
 <p>The database is stored on a disk using a “standard” file system, not one “tailored” to the database. The database runs on an unmodified general-purpose operating system.</p>
 <ul><li>3 • Relational Database Management Systems 381 Disk Storage and Basic File Structures</li></ul>
 <p>Database tables are stored in disk storage—which is the memory device that stores the data—such as hard disks, flash memory, magnetic disks, optical disks, and tapes as shown in Figure 8.9. The records in the tables could be of fixed length, which means the records are exactly the same length, or variable length, which means the records differ in their length.</p>
-<p>All records are classified into blocks, and the length of the record can</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>exceed the size of a block, which is called a spanned record. Assume that each relation is stored as a file and each tuple is a record in the file.</p>
+<p>All records are classified into blocks, and the length of the record can exceed the size of a block, which is called a spanned record. Assume that each relation is stored as a file and each tuple is a record in the file.</p></section><section><span class="page-tag">Page 7</span>
 <p>The files could be ordered (i.e., the records are sequenced on some field) or unordered (i.e., the records are not in any order). The average record access time is the average time taken for a system to access the record.</p>
 <p>A redundant array of inexpensive disks (RAID) stores information across an array of low-cost hard disks. Figure 8.9 This storage hierarchy includes primary and secondary storage.</p>
 <p>(attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license) Physical File Organization and Indexing File organization and indexing are used to minimize the number of block accesses for frequent queries. There are many types of file organization, with the most popular being sequential, relative, and indexed organization.</p>
-<p>In a sequential file organization, records are organized in the order they are stored and any</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>new record is added at the end. In a relative organization, each record is assigned a numeric key to rearrange the order of the records at any time.</p>
+<p>In a sequential file organization, records are organized in the order they are stored and any new record is added at the end. In a relative organization, each record is assigned a numeric key to rearrange the order of the records at any time.</p></section><section><span class="page-tag">Page 8</span>
 <p>Similar to the relative organization, indexed organization uses a key, but the key is unique and fixed. In addition, there are many other file organization types such as heap, hash, B+, and cluster file organization.</p>
 <p>A heap in file organization refers to an unordered collection of records where new records are placed wherever there is free space, and no particular ordering is enforced.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Mapping%20a%20conceptual%20EER%20Model.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Mapping%20a%20conceptual%20EER%20Model.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

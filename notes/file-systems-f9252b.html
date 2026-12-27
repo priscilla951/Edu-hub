@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>File Systems | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/file-systems-f9252b.html">
+<link href="https://eduhubnotes.com/notes/file-systems-f9252b.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,62 +64,62 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "File Systems", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/file-systems-f9252b.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>File Systems</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><h3>File Systems</h3>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>File Systems</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>File Systems</li><li>Learning Objectives</li><li>274 6 • Infrastructure Abstraction Layer: Operating Systems</li><li>Disk Devices</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><h3>File Systems</h3>
 <h3>Learning Objectives</h3>
 <p>By the end of this section, you will be able to:</p>
 <ul><li>Explain features of various file systems</li><li>Discuss file system structures and layers</li></ul>
 <p>In this module, we learn about files, file management, disk devices, file systems, file system interface, and distributed file systems. Files, File Systems, Directories, and File Management A file is a collection of related information that is stored on a storage instrument such as a disk or secondary/ virtual storage.</p>
 <p>It is the smallest storage unit from the user’s perspective. The file name includes two parts: name and extension (e.g., filename.txt).</p>
-<p>Each extension is for a specific purpose such as .exe (in Windows OS) to run a program and .txt for text files.</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>A file system is responsible for defining file names, storing files on a storage device, and retrieving files from a storage device. When designing a file system for managing many files, some issues to consider are as follows: most files are small so per-file overheads must be low; most of the disk space is in large files; many of the I/O operations are for large files so performance must be good for large files; files may grow unpredictably over time; users want to use text names to refer to files.</p>
+<p>Each extension is for a specific purpose such as.exe (in Windows OS) to run a program and.txt for text files.</p></section><section><span class="page-tag">Page 2</span><p>A file system is responsible for defining file names, storing files on a storage device, and retrieving files from a storage device. When designing a file system for managing many files, some issues to consider are as follows: most files are small so per-file overheads must be low; most of the disk space is in large files; many of the I/O operations are for large files so performance must be good for large files; files may grow unpredictably over time; users want to use text names to refer to files.</p>
 <p>Special disk structures called directories are used to map names to support hierarchical directory structures. A directory is a set of files that is managed by the OS, and it also contains all the required information about the files, such as attributes, location, and ownership.</p>
 <p>The UNIX/Linux approach is as follows: directories are stored on disk just like regular files except with extra information to indicate that it is a directory. Each directory contains &lt;name, address&gt; pairs.</p>
-<p>The file referred to by the address may be another directory; hence, we can</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>have nested and hierarchical directory structures. The problems facing modern file systems include disk management, naming, and protection.</p>
+<p>The file referred to by the address may be another directory; hence, we can have nested and hierarchical directory structures. The problems facing modern file systems include disk management, naming, and protection.</p></section><section><span class="page-tag">Page 3</span>
 <p>File systems are often trying to improve access to files by minimizing seeks, sharing space between users, and making efficient use of disk space. A system’s ability to reduce faults and ensure that the information in the system survives OS</p>
 <h3>274 6 • Infrastructure Abstraction Layer: Operating Systems</h3>
 <p>Access for free at openstax.org crashes and hardware failures is called its reliability. In addition to improving reliability, a file system should guarantee a high level of protection by maintaining isolation between users and controlling the sharing of resources.</p>
 <h3>Disk Devices</h3>
-<p>While file systems are a layer of abstraction that provides structured storage and defines logical objects such as files and directories, disk devices are considered raw storage. Data that can be directly</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>accessed by the CPU with minimum or no delay and does not survive a power failure is held in primary storage. Persistent memory that survives power failures most of the time, such as spinning disks, SSDs, and USB drives, is considered secondary storage.</p>
+<p>While file systems are a layer of abstraction that provides structured storage and defines logical objects such as files and directories, disk devices are considered raw storage. Data that can be directly accessed by the CPU with minimum or no delay and does not survive a power failure is held in primary storage. Persistent memory that survives power failures most of the time, such as spinning disks, SSDs, and USB drives, is considered secondary storage.</p></section><section><span class="page-tag">Page 4</span>
 <p>Routines that interact with disks are typically at a very low level in the OS and are used by many components such as file systems and virtual machines. These secondary storage devices may handle the scheduling of disk operations, error handling, and often the management of space on disks.</p>
 <p>A trend is for disks to do more of this themselves.</p>
 <h3>File System Architectures</h3>
-<p>Operating systems use various methods to locate files by their names, and the methodology often depends on their underlying file system architecture. To illustrate these concepts, here are some examples from UNIX-like systems and Windows:</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><ul><li>UNIX/Linux (Inodes): In UNIX-like systems, the file system uses a structure called an inode to</li></ul>
+<p>Operating systems use various methods to locate files by their names, and the methodology often depends on their underlying file system architecture. To illustrate these concepts, here are some examples from UNIX-like systems and Windows:</p></section><section><span class="page-tag">Page 5</span><ul><li>UNIX/Linux (Inodes): In UNIX-like systems, the file system uses a structure called an inode to</li></ul>
 <p>represent files and directories. An inode contains metadata about a file or directory but not its name.</p>
 <p>The name-toinode mapping is stored in directories, which are special files that list names of files and their corresponding inodes. When searching for a file by name, the OS starts at the root directory and follows the path specified in the file name.</p>
 <p>Each part of the path is looked up in the current directory’s list of names and their associated inodes. The OS reads the directory file, finds the name, and retrieves the inode number, which then leads to the inode itself.</p>
 <p>The inode provides the location of the data blocks, allowing the OS to access the file’s data. This process may involve multiple steps if the file is in a nested directory structure.</p>
 <ul><li>Windows (File Allocation Table and NTFS): In File Allocation Table (FAT) format, files are</li></ul>
-<p>located using a</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>table that maps file names to the clusters (blocks) on the disk where their data is stored. The FAT is essentially a list, with each entry containing the location of the next part of the file.</p>
+<p>located using a table that maps file names to the clusters (blocks) on the disk where their data is stored. The FAT is essentially a list, with each entry containing the location of the next part of the file.</p></section><section><span class="page-tag">Page 6</span>
 <p>This creates a chain that the OS follows to read the entire file. In New Technology File System (NTFS), files are located using a Master File Table (MFT), and each file and directory on an NTFS volume has an entry in the MFT containing data, including the file name, size, time stamps, permissions, and the locations of the file’s data on disk.</p>
 <p>When searching for a file, the OS consults the MFT to find the entry corresponding to the file name, which then provides the information necessary to access the file’s data. As you may recall, files represent values stored on disk and directories represent file metadata.</p>
-<p>File systems define operations on objects such as create, read, and write, and they may also provide higherlevel services such as accounting and quotas, incremental backup indexing or search, file versioning, and encryption. A</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>quota is the amount of space to store files based on the available memory space. Quotas are used to protect the system from unnecessary load and help in organizing the data in the storage.</p>
+<p>File systems define operations on objects such as create, read, and write, and they may also provide higherlevel services such as accounting and quotas, incremental backup indexing or search, file versioning, and encryption. A quota is the amount of space to store files based on the available memory space. Quotas are used to protect the system from unnecessary load and help in organizing the data in the storage.</p></section><section><span class="page-tag">Page 7</span>
 <p>An incremental backup is a backup image containing the pages that have been updated from the time of the previous backup. The method that converts the data into secret code that hides the data’s true meaning is called encryption.</p>
 <p>The system that allows a file to exist in several versions at the same time, which gives the user complete control over file creation as in the file versioning example, is called file versioning (Figure 6.33).</p>
 <ul><li>5 • File Systems 275 Figure 6.33 In file versioning, the OS saves all copies of a file (in this case,</li></ul>
-<p>a doc or document file) . (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license) File systems are concerned with lower-level characteristics such as performance and failure resilience.</p>
+<p>a doc or document file). (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license) File systems are concerned with lower-level characteristics such as performance and failure resilience.</p>
 <p>Both performance and failure resilience may be strongly affected by hardware characteristics.</p>
-<h3>File System Interface</h3></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>In general, the file system interface defines standard operations such as file (or directory) creation and deletion, manipulation of files and directories, copy, and lock. Remember the various file attributes are name, type, size, and protection.</p>
+<h3>File System Interface</h3></section><section><span class="page-tag">Page 8</span><p>In general, the file system interface defines standard operations such as file (or directory) creation and deletion, manipulation of files and directories, copy, and lock. Remember the various file attributes are name, type, size, and protection.</p>
 <p>The file system uses these attributes to provide system calls for the following operations:</p>
 <ul><li>Create: Find a space for the file in the disk and enter the new file information in the directory.</li><li>Write: Search the directory for a specific file and start writing from where the writing pointer is</li></ul>
 <p>pointing to.</p>
 <ul><li>Read: Specify the name of the file and start reading from where the reading pointer is pointing</li></ul>
 <p>to.</p>
-<ul><li>Seek: Search for the specific byte position in the file.</li><li>Delete: Search for the file in the directory and erase the file from the directory.</li><li>Truncate: Reset the file length to zero and release the allocated space for the file.</li><li>Append: Add new information to the end of the file.</li></ul></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><ul><li>Copy: Create a new file and read the data from an old file, then write it to the new one.</li></ul>
+<ul><li>Seek: Search for the specific byte position in the file.</li><li>Delete: Search for the file in the directory and erase the file from the directory.</li><li>Truncate: Reset the file length to zero and release the allocated space for the file.</li><li>Append: Add new information to the end of the file.</li></ul></section><section><span class="page-tag">Page 9</span><ul><li>Copy: Create a new file and read the data from an old file, then write it to the new one.</li></ul>
 <p>If multiple processes are trying to open a file at the same time, then there is a role for file management that should be applied—namely, lock. LINK TO LEARNING As people and businesses use various types of computers today, the ability to interchange files between various file systems is critical.</p>
 <p>In fact, insurance companies often ask their clients to sign insurance</p>
 <h3>Google</h3>
 <p>Classroom to enable their students to collaborate on assignments or class presentations. Read this overview of common file systems (https://openstax.org/r/76comfile) to see how file systems enable us to seamlessly share documents and files.</p>
-<h3>Inodes</h3></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>As mentioned earlier, inodes are OS data structures used to represent information about files and folders stored on disk along with file data and kept in memory when the file is open. An inode contains information including file size, sectors occupied by file, access times (e.g., last read and last write), and access information (e.g., owner id and group id).</p>
+<h3>Inodes</h3></section><section><span class="page-tag">Page 10</span><p>As mentioned earlier, inodes are OS data structures used to represent information about files and folders stored on disk along with file data and kept in memory when the file is open. An inode contains information including file size, sectors occupied by file, access times (e.g., last read and last write), and access information (e.g., owner id and group id).</p>
 <p>In Linux, whenever the system creates a new file, it gives it an inode unique number called i-number. Internally, the OS uses the i-number as an identifier for the file—in effect, as its name.</p>
 <p>When a file is open, its inode is kept in main memory. When the file is closed, the inode is stored back to disk.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/File%20Systems.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/File%20Systems.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

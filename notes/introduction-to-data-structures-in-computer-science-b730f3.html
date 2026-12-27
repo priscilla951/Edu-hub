@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Introduction To Data Structures In Computer Science | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/introduction-to-data-structures-in-computer-science-b730f3.html">
+<link href="https://eduhubnotes.com/notes/introduction-to-data-structures-in-computer-science-b730f3.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,76 +64,76 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Introduction To Data Structures In Computer Science", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/introduction-to-data-structures-in-computer-science-b730f3.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Introduction To Data Structures In Computer Science</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Introduction to Data Structures and Algorithms</p>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Introduction To Data Structures In Computer Science</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Learning Objectives</li><li>Understanding Data Structures</li><li>Linear Data Structures</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><p>Introduction to Data Structures and Algorithms</p>
 <h3>Learning Objectives</h3>
 <p>By the end of this section, you will be able to:</p>
 <ul><li>Understand the difference between algorithms and programs</li><li>Relate data structures and abstract data types</li><li>Select the data structure that is appropriate to solve a given problem practically</li></ul>
 <p>Data Structures and Algorithms 3 Computer science is the study of computers and computational systems that involve data representation and process automation. Owing to their historical roots as calculators, computers can easily represent numerical data.</p>
 <p>Calculators rely on algorithms to add, subtract, multiply, and divide numbers. But what about more complex data?</p>
 <p>How do computers represent complex objects like graphs, images, videos, or sentences? What complications arise when we represent or process data in certain ways?</p>
-<p>These are some of the</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>foundational questions that computer scientists and programmers focus on when designing software and applications that we use to solve problems. A data type determines how computers process data by defining the possible values for data and the possible functionality or operations on that data.</p>
+<p>These are some of the foundational questions that computer scientists and programmers focus on when designing software and applications that we use to solve problems. A data type determines how computers process data by defining the possible values for data and the possible functionality or operations on that data.</p></section><section><span class="page-tag">Page 2</span>
 <p>For example, the integer data type is defined as values from a certain range of positive or negative whole numbers with functionality including addition, subtraction, multiplication, and division. The string data type is defined as a sequence of characters where each character can be a letter, digit, punctuation, or space, with functionalities that include adding or deleting a character from a string, concatenating strings, and comparing two strings based, for example, on their alphabetical order.</p>
-<p>Data types like strings are an example of abstraction, the process of simplifying a concept in order to represent it in a computer. The string data type takes a complex concept like a sentence and</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>represents it in terms of more basic data that a computer can work with. When a computer compares two strings, it is really comparing the individual numerical character codes (see Chapter 5 Hardware Realizations of Algorithms: Computer Systems Design) corresponding to each pair of characters within the two strings.</p>
+<p>Data types like strings are an example of abstraction, the process of simplifying a concept in order to represent it in a computer. The string data type takes a complex concept like a sentence and represents it in terms of more basic data that a computer can work with. When a computer compares two strings, it is really comparing the individual numerical character codes (see Chapter 5 Hardware Realizations of Algorithms: Computer Systems Design) corresponding to each pair of characters within the two strings.</p></section><section><span class="page-tag">Page 3</span>
 <p>In this section, we will learn how to solve problems by choosing abstractions for complex data. We will see that just as our data grows more complex, so do our algorithms.</p>
 <p>Introduction to Algorithms An algorithm is a sequence of precise instructions that operate on data. We can think of recipes, plans, or instructions from our daily lives as examples of algorithms.</p>
-<p>Computers can only execute a finite pre-defined set of instructions exactly as instructed, which is why programming can feel like such a different way of communicating as compared to our natural human languages. A program is an implementation (realization)</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>of an algorithm written in a formal programming language. Although each programming language is different from all the others, there are still common ideas across all of them.</p>
+<p>Computers can only execute a finite pre-defined set of instructions exactly as instructed, which is why programming can feel like such a different way of communicating as compared to our natural human languages. A program is an implementation (realization)</p></section><section><span class="page-tag">Page 4</span><p>of an algorithm written in a formal programming language. Although each programming language is different from all the others, there are still common ideas across all of them.</p>
 <p>Knowing just a few of these common ideas enables computer scientists to address a wide variety of problems without having to start from scratch every single time. For example, the abstraction of string data enables programmers to write programs that operate on human-readable letters, digits, punctuation, or spaces without having to determine how to delve into each of these concepts.</p>
 <p>Programming languages allow us to define abstractions for representing ideas in a computer (see Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages for more). The study of data structures and algorithms focuses on identifying what is known as a canonical algorithm: a well-known algorithm that showcases design principles helpful across a wide variety of problems.</p>
-<p>In this</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>chapter, rather than focusing on the programming details, we will instead focus on algorithms and the ideas behind them.</p>
+<p>In this chapter, rather than focusing on the programming details, we will instead focus on algorithms and the ideas behind them.</p></section><section><span class="page-tag">Page 5</span>
 <h3>Understanding Data Structures</h3>
 <p>For many real-world problems, the ability to design an algorithm depends on how the data is represented. A data structure is a complex data type with two equally important parts:</p>
 <ul><li>a specific representation or way of organizing a collection of more than one element, which is</li></ul>
 <p>an individual value or data point, and</p>
 <ul><li>a specific functionality or operations such as adding, retrieving, and removing elements.</li></ul>
 <p>In our previous example, a string is a data structure for representing sentences as a sequence of characters. It has specific functionality such as character insertion or deletion, string concatenation, and string comparison.</p>
-<p>90 3 • Data Structures and Algorithms</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>Access for free at openstax.org Although the values for complex data are often diverse, computer scientists have designed data structures so that they can be reused for other problems. For example, rather than designing a specialized data structure for sentences in every human language, we often use a single, universal string data structure to represent sentences, including characters from different languages in the same sentence.</p>
+<p>90 3 • Data Structures and Algorithms</p></section><section><span class="page-tag">Page 6</span><p>Access for free at openstax.org Although the values for complex data are often diverse, computer scientists have designed data structures so that they can be reused for other problems. For example, rather than designing a specialized data structure for sentences in every human language, we often use a single, universal string data structure to represent sentences, including characters from different languages in the same sentence.</p>
 <p>(We will later see some drawbacks of generalizing assumptions in the design of data structures and algorithms.) In addition, computers take time to execute algorithms, so computer scientists are concerned about efficiency in terms of how long an algorithm takes to compute a result. Among the different types of universal data structures, computer scientists have found it helpful to categorize data structures according to their functionality without considering their specific representation.</p>
-<p>An abstract data type (ADT) consists of all data structures that share common functionality but differ in specific</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>representation. Common abstract data types for complex data follow, and list and set types are shown in Figure</p>
+<p>An abstract data type (ADT) consists of all data structures that share common functionality but differ in specific representation. Common abstract data types for complex data follow, and list and set types are shown in Figure</p></section><section><span class="page-tag">Page 7</span>
 <ul><li>2. We will</li></ul>
 <p>discuss each abstract data type in more detail together with their data structure implementations.</p>
 <ul><li>A list represents an ordered sequence of elements and allows adding, retrieving, and removing</li></ul>
-<p>elements from any position in the list. Lists are indexed because they allow access to elements by referring to the element&#x27;s index, which is the position or address for an element in the list.</p>
+<p>elements from any position in the list. Lists are indexed because they allow access to elements by referring to the element's index, which is the position or address for an element in the list.</p>
 <p>For example, a list can be used to represent a to-do list, where each item in the list is the next task to be completed in chronological order.</p>
 <ul><li>A set represents an unordered collection of unique elements and allows adding, retrieving, and</li></ul>
 <p>removing elements from the set. Sets typically offer less functionality than lists, but this reduction in functionality allows for more efficient data structure representations.</p>
-<p>For example, a set can be used to represent the</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>names of all the places that you want to visit in the future.</p>
+<p>For example, a set can be used to represent the names of all the places that you want to visit in the future.</p></section><section><span class="page-tag">Page 8</span>
 <ul><li>A map represents unordered associations between key-value pairs of elements, where each</li></ul>
 <p>key can only appear once in the map. A map is also known as a dictionary since each term (key) has an associated definition (value).</p>
 <p>Maps are often used in combination with other data structures. For example, a map can be used to represent a travel wish list: each place that you want to visit in the future can be associated with the list of things that you want to do when you arrive at a given place.</p>
 <ul><li>A priority queue represents a collection of elements where each element has an associated</li></ul>
 <p>priority value. In addition to adding elements, priority queues focus on retrieving and removing the element with the highest priority.</p>
 <p>For example, a priority queue can be used to represent inpatient processing at a hospital emergency room: the patients with more urgent need for care may be prioritized and dealt with first.</p>
-<ul><li>A graph represents binary relations among a collection of entities. More specifically, the</li></ul></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>entities are represented as vertices in the graph, and a directed or undirected edge is added between two vertices to represent the presence or absence of a certain relation. For example, a friendship graph can be used to represent the friendship relations between people, in which case an undirected edge is added between two persons if they are friends.</p>
+<ul><li>A graph represents binary relations among a collection of entities. More specifically, the</li></ul></section><section><span class="page-tag">Page 9</span><p>entities are represented as vertices in the graph, and a directed or undirected edge is added between two vertices to represent the presence or absence of a certain relation. For example, a friendship graph can be used to represent the friendship relations between people, in which case an undirected edge is added between two persons if they are friends.</p>
 <p>Graphs allow operations such as adding vertices and edges, removing vertices and edges, and retrieving all edges adjacent to a given vertex. Figure 3.2 Lists and sets are common abstract data types used to represent complex data and can be in the form of integers or string data.</p>
 <p>(attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license) Selecting a Data Structure Since data representation is a fundamental task in designing algorithms that solve problems, how do we select</p>
 <ul><li>1 • Introduction to Data Structures and Algorithms 91 data structures for a particular problem?</li></ul>
-<p>Computer scientists apply a top-down approach.</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><ul><li>Select an appropriate abstract data type by analyzing the problem to determine the necessary</li></ul>
+<p>Computer scientists apply a top-down approach.</p></section><section><span class="page-tag">Page 10</span><ul><li>Select an appropriate abstract data type by analyzing the problem to determine the necessary</li></ul>
 <p>functionality and operations.</p>
 <ul><li>Select an appropriate data structure by quantifying the resource constraints (usually program</li></ul>
 <p>running time) for each operation. The primary concern is the data and the operations to be performed on them.</p>
 <p>Thinking back to simple data types like numbers, we focused on addition, subtraction, multiplication, and division as the basic operations. Likewise, to represent complex data types, we also focus on the operations that will most directly support our algorithms.</p>
 <p>After deciding on an abstract data type, we then choose a particular data structure that implements the abstract data type.</p>
 <h3>Linear Data Structures</h3>
-<p>If a problem can be solved with an ordered sequence of elements (e.g., numbers, payroll records, or text</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>messages), the simplest approach might be to store them in a list. Some problems require that actions be performed in a strict chronological order, such as processing items in the order that they arrive or in the reverse order.</p>
+<p>If a problem can be solved with an ordered sequence of elements (e.g., numbers, payroll records, or text messages), the simplest approach might be to store them in a list. Some problems require that actions be performed in a strict chronological order, such as processing items in the order that they arrive or in the reverse order.</p></section><section><span class="page-tag">Page 11</span>
 <p>In these situations, a linear data structure, which is a category of data structures where elements are ordered in a line, is appropriate. There are two possible implementations for the list abstract data type.</p>
 <p>The first, an array list (Figure 3.3), is a data structure that stores list elements next to each other in memory. The other is a linked list (Figure 3.4), which is a list data structure that does not necessarily store list elements next to each other, but instead works by maintaining, for each element, a link to the next element in the list.</p>
 <p>Both array lists and linked lists are linear data structures because their elements are organized in a line, one after the other. An advantage of array lists is that they allow (random) access to every element in the list in a single step.</p>
-<p>This is in sharp contrast with linked lists, which only supports “sequential</p></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>access.” On the other hand, linked lists support fast insertion and deletion operations, which array lists do not. Figure 3.3 An array list stores elements next to each other in memory in the exact list order.</p>
+<p>This is in sharp contrast with linked lists, which only supports “sequential access.” On the other hand, linked lists support fast insertion and deletion operations, which array lists do not. Figure 3.3 An array list stores elements next to each other in memory in the exact list order.</p></section><section><span class="page-tag">Page 12</span>
 <p>(attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license) Figure 3.4 A linked list maintains a link for each element to the next element in the list. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license) Earlier, we introduced sets as offering less functionality than lists.</p>
 <p>Both array lists and linked lists can also implement the set abstract data type. Sets differ from lists in two ways: sets are unordered—so elements are not assigned specific positions—and sets only consist of unique elements.</p>
 <p>In addition to implementing sets, linear data structures can also implement the map, priority queue, and graph abstract data types. If linear data structures can cover such a wide range of abstract data types, why learn other data structures?</p>
-<p>In theory, any</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>complex data can be represented with an array list or a linked list, although it may not be optimal, as we will explain further. One drawback of relying only on linear data structures is related to the concept of efficiency.</p>
+<p>In theory, any complex data can be represented with an array list or a linked list, although it may not be optimal, as we will explain further. One drawback of relying only on linear data structures is related to the concept of efficiency.</p></section><section><span class="page-tag">Page 13</span>
 <p>Even if linear data structures can solve any problem, we might prefer more specialized data structures that can solve fewer problems more efficiently, and help represent real world data arrangements more closely. This is particularly useful when we have large amounts of data like places or roads in an online map of the entire world.</p>
 <p>Linear data structures ultimately organize elements in a line, which is necessary for implementing lists but not necessary for other abstract data types.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Introduction%20to%20data%20structures%20in%20computer%20science.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Introduction%20to%20data%20structures%20in%20computer%20science.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

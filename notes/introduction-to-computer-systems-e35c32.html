@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Introduction To Computer Systems | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/introduction-to-computer-systems-e35c32.html">
+<link href="https://eduhubnotes.com/notes/introduction-to-computer-systems-e35c32.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,14 +64,14 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Introduction To Computer Systems", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/introduction-to-computer-systems-e35c32.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Introduction To Computer Systems</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Introduction to Computer Systems This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10. They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Introduction To Computer Systems</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Systems</li><li>Hierarchies</li><li>Lifecycles</li><li>Requirements</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><p>Introduction to Computer Systems This minisite contains notes taken by Chris Northwood whilst studying Computer Science at the University of York between 2005-09 and the University of Sheffield 2009-10. They are published here in case others find them useful, but I provide no warranty for their accuracy, completeness or whether or not they are up-to-date.</p>
 <p>The contents of this page have dubious copyright status, as great portions of some of my they said. Additionally, lots of the images have been captured from the lecture slides.</p>
 <h3>Systems</h3>
 <p>Inputs -&gt; (System) -&gt; Outputs environment A system is contained within a boundary, either physical or logical. Outside the boundary is the environment, which the system interacts with via inputs and outputs.</p>
@@ -79,14 +79,14 @@
 <p>It gives outputs but has no control over what then happens to them. Systems can be defined in many ways.</p>
 <p>They could have the same boundary, but a different way of looking at it. It could also have a different boundary.</p>
 <p>For example, you could look at a computer system in the following ways: A tool that takes commands and returns data A collection of components that take in electrical signals and returns electrical signals A device for converting characters to binary code A component in an office workflow diagram A system is analogous to mathematical relations. A system maps inputs to outputs.</p>
-<p>This is an abstraction level which is sufficient for many purposes.</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>Systems are nested, therefore decomposition is normally a good way to study a system. Systems can &quot;overlap&quot; (at least logically).</p>
+<p>This is an abstraction level which is sufficient for many purposes.</p></section><section><span class="page-tag">Page 2</span><p>Systems are nested, therefore decomposition is normally a good way to study a system. Systems can "overlap" (at least logically).</p>
 <p>Definitions can be applied to all systems. To design a system: Determine boundary What can be changed What is in the scope of design, what is outside Determine the interfaces/how it interacts with the environment Determine mapping relations Determine what internal data is required to support mappings Data storage To design a system to work into an existing system, you need to think of separate components.</p>
 <p>Each component contains a boundary and an interface, and I/O mappings. How the system works should be transparent to each other module.</p>
 <p>All you need to know is: How to use the interfaces (I/O structures) What the mappings achieve How trustworthy the components are</p>
 <h3>Hierarchies</h3>
 <p>Systems are hierarchical structures. Each level is a component of a higher level, and each component also has components at lower levels.</p>
 <p>Some components and levels are logical. Each topic in Computer Science tries to deal with one level at a time.</p>
-<p>Mixing levels of hierarchy can lead to confusion. Science and Engineering Science explores the physics of computing, i.e., what happens in energy terms, what the</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>components are and why they behave as they do and the theory underpinning hardware and software. Engineering studies ways to build systems.</p>
+<p>Mixing levels of hierarchy can lead to confusion. Science and Engineering Science explores the physics of computing, i.e., what happens in energy terms, what the components are and why they behave as they do and the theory underpinning hardware and software. Engineering studies ways to build systems.</p></section><section><span class="page-tag">Page 3</span>
 <p>It looks at the hardware and software, and the network and systems architectures. Generalisation of Engineering Engineering principles in one area usually apply in some form in other areas (one principle can be applied to, say, civil engineering, just as much as CS).</p>
 <p>For example, good practice in development, documentation and testing principles, the planning and management, dealing with cost effectiveness and professional oversight are all traits of engineers. Students rarely meet reality, however engineering is based in reality.</p>
 <p>Reality is big, messy and imprecise. Reality changes goals and resources during projects, demands evidence of performance and wants things to last forever (but then discards them the following week).</p>
@@ -99,10 +99,10 @@
 <h3>Specifications</h3>
 <h3>Designs</h3>
 <h3>Implementations</h3>
-<h3>Testing</h3></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><h3>Maintenance</h3>
+<h3>Testing</h3></section><section><span class="page-tag">Page 4</span><h3>Maintenance</h3>
 <h3>Decommission</h3>
 <p>We will briefly look at each. You should apply these principles in other modules.</p>
-<p>There are lots of lifecycle models (waterfall, spiral, etc) that can be used. Lifecycles are abstract summaries of a chaotic reality - don&#x27;t expect models to be perfect, but they shouldn&#x27;t be dismissed either.</p>
+<p>There are lots of lifecycle models (waterfall, spiral, etc) that can be used. Lifecycles are abstract summaries of a chaotic reality - don't expect models to be perfect, but they shouldn't be dismissed either.</p>
 <p>Development methods are different to lifecycles. The methods are practical help with the development based on expertise/experience of experts.</p>
 <h3>Requirements</h3>
 <p>This is what the system is required to do. This is a constraint also - you should not be making the system do things that is beyond the requirements.</p>
@@ -113,7 +113,7 @@
 <p>A specification is a contact for a development. It meets the requirements and is an abstract description of the requirements - it is not how the requirements are going to be achieved.</p>
 <p>It could use diagrams, mathematics or logical analysis. It needs to be rigorous and unambiguous.</p>
 <p>It should be checked against the requirements. VVC (Verification, Validation and Certification) Verification - This checks that the data is factually correct.</p>
-<p>Validation - This checks that the data fits in with it&#x27;s intended use. Certification - The checks a system against external documentation and operational standards.</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><h3>Design</h3>
+<p>Validation - This checks that the data fits in with it's intended use. Certification - The checks a system against external documentation and operational standards.</p></section><section><span class="page-tag">Page 5</span><h3>Design</h3>
 <p>This is less abstract than a specification, however still does not contain any code. There may be different design at different levels.</p>
 <p>A design also adds more constraints.</p>
 <h3>Implementation</h3>
@@ -122,12 +122,12 @@
 <p>Write re-usable code Use a good style of coding and document your coding fully Document how procedures and packages are used Document what each component does and the conditions they take.</p>
 <h3>Testing</h3>
 <p>This is the most important part. It is dependent on the earlier parts and consists of various parts: Unit tests - this tests the internal code Module, integration and system tests - testing the individual components and composition verification Acceptance or certification testing - validation that works as intended in context and within standards Testing reveals errors, not correctness; it is impossible to show a program is perfect.</p>
-<p>Tests should be designed to break the system; you should always be testing for unexpected things</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>(e.g., illegal inputs, out-of-range data). Testing should occur close to or on the boundary of the operational envelope.</p>
+<p>Tests should be designed to break the system; you should always be testing for unexpected things</p></section><section><span class="page-tag">Page 6</span><p>(e.g., illegal inputs, out-of-range data). Testing should occur close to or on the boundary of the operational envelope.</p>
 <p>The specification and design should be used to identify meaningful tests.</p>
 <h3>Maintain</h3>
 <p>Most systems change after delivery, perhaps a new platform is introduced, etc... Bug fixes may also need to be applied.</p>
 <p>Documentation and code needs to be maintained.. Regression testing should be performed.</p>
-<p>Work out what tests should and should not still work Run all your tests again and check the results Don&#x27;t just test the changed parts.</p>
+<p>Work out what tests should and should not still work Run all your tests again and check the results Don't just test the changed parts.</p>
 <h3>Decommission</h3>
 <p>Few systems are ever thrown away. If a system is used, it is likely to be replaced.</p>
 <p>You should try to reuse and recycle. There could be lessons to be learnt from an old system, requirements and scenarios could be similar to the new system, components might need to be retained and each of these elements requires careful analysis.</p>
@@ -135,7 +135,7 @@
 <h3>Computer Hierarchy</h3>
 <p>A computer is a hierarchy of parts (a system). There are many overlapping hierarchies and views, logical and physical views are both hierarchical and you can look at things from both a functional and architectural point of view.</p>
 <p>ICS only covers some of the views and hierarchies that exist.</p>
-<h3>Events</h3></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>Any input is an event. A command or data sent may change the system state.</p>
+<h3>Events</h3></section><section><span class="page-tag">Page 7</span><p>Any input is an event. A command or data sent may change the system state.</p>
 <p>How an event is determined depends on your view, for example from the view of the CPU only electrical pulses are valid. Logically this could be a single character, a signal, etc...</p>
 <p>From a human view, this could be a string of text, or a whole mouse movement (which relates to multiple signals).</p>
 <h3>Keyboard Events</h3>
@@ -146,9 +146,9 @@
 <p>Commands are interpreted to machine instructions in the form of bits. Bits are transmitted to the I/O module and memory.</p>
 <p>Transmission of input is identical for all bits. In a window, a window manager interprets key presses and mouse movements to machine instructions or data.</p>
 <p>A filename is a logical reference to a distributed set of addresses. Physically this is an index address and lots of separate data blocks.</p>
-<p>A computer takes well formed commands and then uses context to deduce what&#x27;s intended. Views and Levels</p>
+<p>A computer takes well formed commands and then uses context to deduce what's intended. Views and Levels</p>
 <h3>Stallings 1.1</h3>
-<p>There are different ways you can look at things: Internals - above the hardware level but below the operating system</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>Architecture - how the programmer sees the system Organisation - how features are laid out</p>
+<p>There are different ways you can look at things: Internals - above the hardware level but below the operating system</p></section><section><span class="page-tag">Page 8</span><p>Architecture - how the programmer sees the system Organisation - how features are laid out</p>
 <h3>Architecture</h3>
 <p>Data representation Instruction set</p>
 <h3>Addressing</h3>
@@ -159,29 +159,29 @@
 <p>Hardware support Structures and Functions</p>
 <h3>Stallings 1.2</h3>
 <h3>Structure Functions</h3>
-<p>CPU storage Memory processing I/O movement communications control A system breakdown of a computer to CPU control unit - controls execution cycle ALU - computational core</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>registers - internal memory connections - connections between other units IAS</p>
+<p>CPU storage Memory processing I/O movement communications control A system breakdown of a computer to CPU control unit - controls execution cycle ALU - computational core registers - internal memory connections - connections between other units IAS</p></section><section><span class="page-tag">Page 9</span>
 <h3>Stallings 2.1</h3>
 <p>John von Neumann was at the Princeton Institute for Advanced Studies (IAS). He came up with the theory for a stored-program computer in about 1945.</p>
-<p>The first IAS machine was completed in 1952. Although this is later than Turing&#x27;s efforts in the 1940&#x27;s, the IAS system was public and open from inception so became more well known.</p>
+<p>The first IAS machine was completed in 1952. Although this is later than Turing's efforts in the 1940's, the IAS system was public and open from inception so became more well known.</p>
 <p>The IAS architecture stored data and instructions in a single read/write memory. The memory contents were addressable by locations and sequential execution from one instruction to the next occurred.</p>
 <p>Instruction codes --&gt; Interpreter --&gt; control signals and data --&gt; general A and L functions --&gt; results</p>
 <h3>Main Memory</h3>
 <p>Main memory is a collection of locations, each holding a binary value. Instructions are stored and read sequentially in one set of addresses.</p>
 <p>A logical abstraction of this is a stack. All locations have sequential identities (addresses) which data is stored and accessed by.</p>
-<p>Architecture functions and organisation are built round groups of addresses. instruction 0 instruction 1 instruction 2 instruction .</p>
-<p>instruction . instruction x</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>data x+1 data x+2 data . data .</p>
+<p>Architecture functions and organisation are built round groups of addresses. instruction 0 instruction 1 instruction 2 instruction.</p>
+<p>instruction. instruction x data x+1 data x+2 data. data.</p></section><section><span class="page-tag">Page 10</span>
 <p>data n-1 data n Main memory has n locations. Instructions are in locations 0-x.</p>
 <p>The instruction stack is a logical data structure with input at the top, and reads happen at the top too. Words and Bits Each memory location is 1 word.</p>
 <p>The IAS machine had 1000 words in memory. The Intel 8088 (1979) had 1 MB.</p>
 <p>The current Pentium 4 (IA32) architecture has 64 GB of words. Each word contains a fixed number of bits.</p>
-<p>The IAS had 40-bits words, but most modern systems have 2n bits, for example, Intel processors until the 386 had 16 bit words. Early Pentium&#x27;s had 32 bit words and the Pentium II onwards had 64 bit words.</p>
+<p>The IAS had 40-bits words, but most modern systems have 2n bits, for example, Intel processors until the 386 had 16 bit words. Early Pentium's had 32 bit words and the Pentium II onwards had 64 bit words.</p>
 <p>There are many formats for a word. The simplest is the opcode followed by an operand.</p>
 <p>The opcode identifies one machine instruction (operation). The operand is the address of data to be operated on.</p>
 <h3>Fetch-Execute Cycle</h3>
 <p>Computer operations are in a series of cycles. For example, retrieve a word from main memory, execute instruction in a word, etc..</p>
 <p>Instructions locations number logically from 0. When the computer systems, a program counter (pc) is set (i.e., to 0).</p>
 <p>This causes the 0th instruction to be fetched. Instruction is then executed and the pc is incremented.</p>
-<p>The first instruction is executed next. The fetched instruction is written to the instruction register (ir) for execution.</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>The pc and ir are CPU registers, like main memory, but fast and inside the CPU. pc and ir are CPU registers.</p>
+<p>The first instruction is executed next. The fetched instruction is written to the instruction register (ir) for execution.</p></section><section><span class="page-tag">Page 11</span><p>The pc and ir are CPU registers, like main memory, but fast and inside the CPU. pc and ir are CPU registers.</p>
 <p>The pc only needs to hold an address. CPU buffers are common, for example, between the pc, ir and main memory.</p>
 <p>Buffers could include the mar (memory address register) and the mbr (memory buffer register) The CPU control unit determines when to fetch an instruction. The communication between the main memory and the CPU uses buses for addresses, control signals and data.</p>
 <p>The control uses a clock tick (this is a regular pulse signal). The control units ticks to start the next element of the F-E cycle.</p>
@@ -192,7 +192,7 @@
 <p>ALU invocation</p>
 <h3>Interruptions</h3>
 <p>Assume end-to-end execution of stored programs. The CPU is very efficient compared to other peripherals and the F-E cycle is faster than other devices.</p>
-<p>Rather than the CPU hanging and waiting for a device, interruptions allow the CPU to continue with another instruction and return to one that&#x27;s waiting on a device when the interrupt is called. Different types of interrupts exist: Program Interrupts - Illegal processing attempted (for example, a divide by 0, arithmetic overflow or an illegal memory call)</p></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>Timer Interrupts - Allow regular functions to occur (housekeeping, polling for data, etc) Device Interrupts - Come from device controllers, such as I/O. These signals could be such as &quot;ready&quot;, &quot;error&quot;, etc.</p>
+<p>Rather than the CPU hanging and waiting for a device, interruptions allow the CPU to continue with another instruction and return to one that's waiting on a device when the interrupt is called. Different types of interrupts exist: Program Interrupts - Illegal processing attempted (for example, a divide by 0, arithmetic overflow or an illegal memory call)</p></section><section><span class="page-tag">Page 12</span><p>Timer Interrupts - Allow regular functions to occur (housekeeping, polling for data, etc) Device Interrupts - Come from device controllers, such as I/O. These signals could be such as "ready", "error", etc.</p>
 <p>Hardware Failure Interrupts - Power out, memory parity error, etc.</p>
 <h3>Device Handling</h3>
 <p>A processor fetches an instructiowww.n which involves a device call. The execution calls a setup program (I/O program) which prepares buffers for data, etc...</p>
@@ -204,30 +204,30 @@
 <h3>Computer Connections</h3>
 <p>Devices inside a computer are connected using buses, lines and interfaces. There are many different types of connections - point-to-point (a dedicated link) or a bus (a link shared by many components).</p>
 <p>A bus corresponds to a particular traffic type - data, addresses, etc... Networking can be wired or wireless.</p>
-<p>Conceptually it is different to internal communications, but physically it is becoming similar to buses. Bus and network protocols are slowly converging.</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>Internal and external communications have different emphases. Networking has an emphasis on security, whereas buses tend to emphasise robustness.</p>
+<p>Conceptually it is different to internal communications, but physically it is becoming similar to buses. Bus and network protocols are slowly converging.</p></section><section><span class="page-tag">Page 13</span><p>Internal and external communications have different emphases. Networking has an emphasis on security, whereas buses tend to emphasise robustness.</p>
 <p>Buses link at least two components, and traffic is available to all logical components connected to that bus. Logically, a bus is dedicated to either data, addresses or control signals.</p>
 <p>Physically, a bus comprises of a bundle of separate bus lines. Buses are things passing values - like a flow of communications.</p>
-<p>In reality, it carries current, so has values at all points simultaneously - logically this is either 1 or 0. Unfortunately transfer isn&#x27;t really instant (assuming that it is is a level of abstraction).</p>
-<p>A pulse that is either on or off doesn&#x27;t exist in the real world. There is a leading edge and a trailing edge as voltage rises or falls.</p>
-<p>These edges don&#x27;t carry any data and signals are not relevant here. Buses use serial communications, i.e., 1 bit at a time.</p>
+<p>In reality, it carries current, so has values at all points simultaneously - logically this is either 1 or 0. Unfortunately transfer isn't really instant (assuming that it is is a level of abstraction).</p>
+<p>A pulse that is either on or off doesn't exist in the real world. There is a leading edge and a trailing edge as voltage rises or falls.</p>
+<p>These edges don't carry any data and signals are not relevant here. Buses use serial communications, i.e., 1 bit at a time.</p>
 <p>There are 8 lines for an 8 bit bus. Parallel buses are buses of serial lines.</p>
 <p>Each bus still carries one thing, but a communication may be split over many buses. In theory, parallel is faster and more efficient, however serial buses tend to have higher data rates due to the overhead of parallel (assembly and disassembly of packets).</p>
 <p>Early buses had separated, unsynchronised clocks - CPU time was wasted waiting for devices to catch up. Modern buses are controlled by a single CPU clock, however, variable speeds are being re-introduced according to application.</p>
 <p>Data Bus and Lines Data buses have one bus line per bit in a word (or multiples of this), e.g., 32-bit words have 32 (or a multiple of this) data lines, each requiring its own connection pin. Address Bus and Lines Buses may have a memory-I/O split.</p>
-<p>Most significant bit may say whether it&#x27;s intended for</p></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><p>memory or an I/O address. Control Bus and Lines These are normally sufficient with 1 bit.</p>
+<p>Most significant bit may say whether it's intended for memory or an I/O address. Control Bus and Lines These are normally sufficient with 1 bit.</p></section><section><span class="page-tag">Page 14</span>
 <p>They carry things such as timing signals (clock/reset), command signals and interrupt signals. Modules and Interfaces</p>
 <h3>Stallings 3.3, 3.4, 7.5</h3>
 <p>Each computer component is a module with an interface. It is based on the engineering principle of each module being self-contained with minimal interfaces.</p>
 <p>This is true of modules in any other engineering (software, etc)</p>
 <h3>Memory Interface</h3>
-<p>The memory interface passes fixed length words to the memory. The memory doesn&#x27;t care what it&#x27;s storing, it could be an address or data, or anything.</p>
-<p>Control signals (read signal, write signal) tell the memory module what to do, the address bus carries the address that&#x27;s being considered, and the data bus will either carry the contents of the memory to or from the memory. CPU module The CPU is &quot;intelligent&quot;.</p>
+<p>The memory interface passes fixed length words to the memory. The memory doesn't care what it's storing, it could be an address or data, or anything.</p>
+<p>Control signals (read signal, write signal) tell the memory module what to do, the address bus carries the address that's being considered, and the data bus will either carry the contents of the memory to or from the memory. CPU module The CPU is "intelligent".</p>
 <p>It identifies the content of the data bus to be different types and deals with them accordingly. Coming in, it has control signals (interrupts) and data signals (instructions and data).</p>
-<p>Going out it gives out control signals, addresses and data. DMA To save CPU cycles, an architectural extension called Direct Memory Access allows the I/O</p></section><section><span class="page-tag">Page 15</span><h2>Section — Page 15</h2><p>module to read/write directly to memory. DMA modules control access between I/O and memory.</p>
+<p>Going out it gives out control signals, addresses and data. DMA To save CPU cycles, an architectural extension called Direct Memory Access allows the I/O module to read/write directly to memory. DMA modules control access between I/O and memory.</p></section><section><span class="page-tag">Page 15</span>
 <p>It must avoid clashing with the CPU however - a common approach to solve this is cycle stealing. Cycle stealing happens like this: The CPU is in the normal FE cycle It sends a write signal to the DMA Outputs to the data bus - the address of I/O and memory and the number of words to be written CPU resumes FE cycles The DMA only has 1 data register.</p>
 <p>It only reads one word at a time and writes a word to the I/O device. The DMA also has a data count register.</p>
 <p>It holds the number of words it is supposed to transfer and it is decremented after each transfer. When the data count register is 0, it sends an interrupt to the CPU to signal it is ready.</p>
-<p>This only works for memory to I/O. I/O to memory using DMA isn&#x27;t implemented in most systems, but is essentially the same thing in reverse.</p>
+<p>This only works for memory to I/O. I/O to memory using DMA isn't implemented in most systems, but is essentially the same thing in reverse.</p>
 <p>The DMA tends to interact with the FE cycle like this. The CPU and DMA module share control of devices.</p>
 <p>CPU cycles are suspended before bus access occurs and an interrupt is sent to the DMA. The DMA finishes transferring the current word and releases bus control, sending a signal to the CPU control unit.</p>
 <p>When the CPU finishes using the bus, it signals the DMA to resume.</p>
@@ -235,18 +235,18 @@
 <p>CPU suspend is not the same as an interrupt - context is not saved and the CPU does nothing else whilst it is interrupted. The CPU simply waits one bus cycle then takes control.</p>
 <p>DMA pause is also not an interrupt. The DMA has no other role in computation, so cannot defer tasks to a later date.</p>
 <h3>Module Bus Arrangements</h3>
-<h3>Stallings 3.4</h3></section><section><span class="page-tag">Page 16</span><h2>Section — Page 16</h2><p>A very simple arrangement is as follows: Diagram showing a simple module bus arrangement However, with external buses there are propagation delays. It takes time to co-ordinate bus use.</p>
-<p>More components or devices requite long buses, and this makes co-ordination slower. Buses also tend to be bottlenecks, the classic example of this being the &quot;von Neumann bottleneck&quot;.</p>
+<h3>Stallings 3.4</h3></section><section><span class="page-tag">Page 16</span><p>A very simple arrangement is as follows: Diagram showing a simple module bus arrangement However, with external buses there are propagation delays. It takes time to co-ordinate bus use.</p>
+<p>More components or devices requite long buses, and this makes co-ordination slower. Buses also tend to be bottlenecks, the classic example of this being the "von Neumann bottleneck".</p>
 <p>Ways to alleviate delays may involve deeper hierarchies (using caches and bridges), dedicated buses for high-volume traffic and separation of slow and fast devices. A more accurate bus diagram may look like this, for example: A more traditional bus arrangement However this is still a gross simplification.</p>
 <p>In reality, there are many more layers than this.</p>
 <h3>Memory Hierarchy</h3>
 <p>Memory can be simply split up into two forms, internal (registers, caches, main memory, etc) and external (hard disc drives, memory sticks, etc)... The focus in ICS is on internal.</p>
 <p>Total storage space is typically expressed in bytes. The size of a byte was variable in earlier architectures, but now is standardised on 8 bits.</p>
-<p>An alternative way of expressing memory is using words. A word is a &quot;natural&quot; unit of memory, and is architecture specific.</p>
+<p>An alternative way of expressing memory is using words. A word is a "natural" unit of memory, and is architecture specific.</p>
 <p>Typically, a word is the length required to represent a number or instruction (commonly 8, 16, 32 bits, etc). There are many exceptions to this though - variable/multiple word lengths, word lengths not in the form of 2n, etc...</p>
 <p>Addressable units are the memory locations recognised. Each unit is a word length and the address range is built into the architecture.</p>
 <p>There are many exceptions, however, the most common being byte-level addressing within words. The number of addressable units is 2n where n is the number of address bits.</p>
-<p>16 bit addressing can cope with 216 units, or 65536. These are number from 0 to 65535, for example.</p></section><section><span class="page-tag">Page 17</span><h2>Section — Page 17</h2><p>A unit of transfer is physically the number of data lines connected to memory. There are exceptions to this, for example partial words being read, etc...</p>
+<p>16 bit addressing can cope with 216 units, or 65536. These are number from 0 to 65535, for example.</p></section><section><span class="page-tag">Page 17</span><p>A unit of transfer is physically the number of data lines connected to memory. There are exceptions to this, for example partial words being read, etc...</p>
 <p>External transfer units are called a block. Memory Access and Performance Different architectures have different methods.</p>
 <p>Older forms used external memory, which use sequential/direct access. Newer architectures tend to use random or associative access.</p>
 <h3>Stallings 6</h3>
@@ -258,7 +258,7 @@
 <h3>Cycle Time</h3>
 <p>Cycle time is the gap between memory access - for example waiting for memory to stabilise, buses to reset, etc...</p>
 <h3>Transfer Rate</h3>
-<p>This is the rate at which data can be transferred in and out of memory. It&#x27;s the reciprocal of the cycle time.</p></section><section><span class="page-tag">Page 18</span><h2>Section — Page 18</h2><h3>Physical Media</h3>
+<p>This is the rate at which data can be transferred in and out of memory. It's the reciprocal of the cycle time.</p></section><section><span class="page-tag">Page 18</span><h3>Physical Media</h3>
 <p>This needs to be stable and hold two clearly distinct values, such as semiconductor, magnetic media, optical discs, etc...</p>
 <h3>Memory Volatility</h3>
 <p>Volatile memory requires a power source to maintain state. Memory such as cache is volatile.</p>
@@ -274,40 +274,40 @@
 <p>Errors and Error Correction</p>
 <h3>Stallings 5.2</h3>
 <p>Errors can occur in the semi-conductor. Hard errors are permanent errors where a cell is always stuck at 0 or 1, or a random value.</p>
-<p>Soft errors are unintended events changing cell values, physical causes, power surges, alpha particles, etc.</p></section><section><span class="page-tag">Page 19</span><h2>Section — Page 19</h2><p>Error detection works on the principle of storing two values, m - the data - and k, which is a function of m. If m has M bits and k has K bits, then the stored word is M + K bits.</p>
-<p>When m is read, f(m) is calculated again, giving k&#x27;, which is compared to the stored value of k. If k&#x27; and k are the same, no error has been detected, however if they&#x27;re different, two things can occur.</p>
-<p>m gets sent to the corrector and corrected, if it&#x27;s correctable, and if not, an error is reported. This gives three various levels of detection: no detection, uncorrectable detected error, or correctable detected error.</p>
+<p>Soft errors are unintended events changing cell values, physical causes, power surges, alpha particles, etc.</p></section><section><span class="page-tag">Page 19</span><p>Error detection works on the principle of storing two values, m - the data - and k, which is a function of m. If m has M bits and k has K bits, then the stored word is M + K bits.</p>
+<p>When m is read, f(m) is calculated again, giving k', which is compared to the stored value of k. If k' and k are the same, no error has been detected, however if they're different, two things can occur.</p>
+<p>m gets sent to the corrector and corrected, if it's correctable, and if not, an error is reported. This gives three various levels of detection: no detection, uncorrectable detected error, or correctable detected error.</p>
 <p>However, this is not always accurate. An error could have gone undetected, or a corrected error may not still give the right value.</p>
-<p>An early method of detection was parity, which was 1 bit long. If the stored number is even, parity is 0, otherwise if it&#x27;s odd it&#x27;s 1.</p>
+<p>An early method of detection was parity, which was 1 bit long. If the stored number is even, parity is 0, otherwise if it's odd it's 1.</p>
 <p>If a double bit flip occurs, no error is detected, so it is limited. Also, it can not correct detected errors.</p>
 <h3>Hamming Error Detection</h3>
 <p>This improves detectiblity (known as Hamming distance) and also maximises the data:parity bit ratio (the information rate). The Hamming distance is the minimum number of bit flips that cannot be detected.</p>
 <p>For parity, this is 2. Because there is also the chance that parity is incorrect, embedding parity in the data increases the chance of it being accurate.</p>
 <p>Only one error in parity gives a parity error. If two bits are flipped, but corrections applied then an even more wrong number will be extracted.</p>
-<p>Combining old style parity with Hamming allows you to check between single bit flips and two-bit flips. If parity is right, but Hamming is wrong, you know 2 bit flips have occurred, so</p></section><section><span class="page-tag">Page 20</span><h2>Section — Page 20</h2><p>no correction is possible. This type of method is known as SEC-DED (single error correction, double error detection) and it is considered adequate for most modern systems.</p>
+<p>Combining old style parity with Hamming allows you to check between single bit flips and two-bit flips. If parity is right, but Hamming is wrong, you know 2 bit flips have occurred, so no correction is possible. This type of method is known as SEC-DED (single error correction, double error detection) and it is considered adequate for most modern systems.</p></section><section><span class="page-tag">Page 20</span>
 <p>The probability of error is quite low. Cache Memory and Memory Addressing</p>
 <h3>Stallings 4</h3>
 <p>Caching works on block of memory contents, rather than single words. For example, a 16-bit main memory address may identify a block of data (where a block is 4 words in this example).</p>
 <p>In this case, this make 000016 the start of the first block, 000416 the start of the second, etc... A word is then identified by its offset from the start.</p>
 <p>Caching is used to improve memory performance (it was first introduced in 1968 on the IBM S/360-85) and has become a feature of all modern computing. Cache is typically the fastest memory available and behaves like a module in the CPU.</p>
 <p>All information is still held in main memory. The cache holds copies of some memory blocks (recently accessed data).</p>
-<p>CPU reads are initiated as normal, the cache is checked for that word, and if it&#x27;s not cached, the block is fetched into cache and the CPU gets served directly from cache. Main memory consists of 2n words with unique addresses 0 to 2n - 1 assigned to blocks of K words.</p>
+<p>CPU reads are initiated as normal, the cache is checked for that word, and if it's not cached, the block is fetched into cache and the CPU gets served directly from cache. Main memory consists of 2n words with unique addresses 0 to 2n - 1 assigned to blocks of K words.</p>
 <p>This makes 2n / K blocks. Cache consists of C lines of K words, where C holds a block.</p>
 <p>C &lt;&lt;&lt; M. There are many different ways of implementing cache.</p>
 <p>The most common is that all buses lead to cache and the CPU has no direct memory access (logically). The cache needs to know which memory block contains which word.</p>
 <p>Two ways of accomplishing this is with direct mapping and associative mapping.</p>
-<h3>Direct Mapping</h3></section><section><span class="page-tag">Page 21</span><h2>Section — Page 21</h2><p>A section of memory is mapped to one line in cache. This is simple and cheap.</p>
+<h3>Direct Mapping</h3></section><section><span class="page-tag">Page 21</span><p>A section of memory is mapped to one line in cache. This is simple and cheap.</p>
 <p>However, swapping could happen a lot. Two blocks which are accessed a lot by a program are mapped to the same cache line.</p>
-<p>The program causes these lines to be constantly swapped in and out, this is called &quot;thrashing&quot; and wastes CPU time.</p>
+<p>The program causes these lines to be constantly swapped in and out, this is called "thrashing" and wastes CPU time.</p>
 <h3>Associative Mapping</h3>
 <p>Here, any memory block can map to any cache line. The main memory needs a block tag and word, the cache just needs a block tag.</p>
-<p>This isn&#x27;t as fast to look up, as more lines need to be checked for a particular word. There are further cache issues to consider, for example, what happens when a cache line is overwritten.</p>
+<p>This isn't as fast to look up, as more lines need to be checked for a particular word. There are further cache issues to consider, for example, what happens when a cache line is overwritten.</p>
 <p>A delete/write policy needs to be defined, the block and line size needs to be considered, and there could be multiple caches. CPU The ALU performs computation and the other CPU units exist to service the ALU.</p>
 <p>The ALU is made of simple digital hardware components. It stores bits and performs Boolean logic operations.</p>
 <p>All data comes to and from registers, input is from the control unit and outputs goes to registers, with status flags going to the control unit. As a module, the ALU may be made up of more modules (4 common ones are the status flag, the shifter, the complementer and the boolean logic unit).</p>
 <h3>Status Flag</h3>
 <p>This is linked to the status register, or program status word. All CPUs have at least one.</p>
-<p>Condition codes and other status information may consist of: The sign of the result of the last operation</p></section><section><span class="page-tag">Page 22</span><h2>Section — Page 22</h2><p>A &#x27;zero&#x27; flag (if the last operation returned 0) Carry (for multi-word arithmetic operations) Equal (a logical operation result)</p>
+<p>Condition codes and other status information may consist of: The sign of the result of the last operation</p></section><section><span class="page-tag">Page 22</span><p>A 'zero' flag (if the last operation returned 0) Carry (for multi-word arithmetic operations) Equal (a logical operation result)</p>
 <h3>Overflow</h3>
 <h3>Interrupt</h3>
 <p>Shift and Complement This is a very common ALU component and is a computational function that occurs frequently. It can be solved using addition, but it normally more efficient to use shifts.</p>
@@ -319,80 +319,80 @@
 <p>A computer operates in response to instructions. The lowest representable form is machine code (binary).</p>
 <p>This is normally represented in hex, however, as it is easier to read. The first human-readable form of the code is assembly, which is a textual representation of machine code.</p>
 <p>Instructions have an opcode and an operand(s). The opcode names a particular CPU operation.</p>
-<p>The operand is either data, or related to the data (an address, for example), or a number, etc... In</p></section><section><span class="page-tag">Page 23</span><h2>Section — Page 23</h2><p>some cases, operands may be implicit. Many simple operations combine to form fetch-executions, etc.</p>
+<p>The operand is either data, or related to the data (an address, for example), or a number, etc... In some cases, operands may be implicit. Many simple operations combine to form fetch-executions, etc.</p></section><section><span class="page-tag">Page 23</span>
 <p>Sometimes these are called micro-instructions. Normally, there is 1 opcode and up to 4 operands.</p>
 <p>The format of the instruction is architecture dependent. Architecture designs have different representations for data types and how the CPU distinguishes them.</p>
 <h3>Representations</h3>
 <h3>Representing Integers</h3>
 <p>positive or negative) and normally the msb represents the sign (-ve is binary 1 and +ve is binary</p>
 <ul><li>. Therefore, a binary representation of an integer must contain the sign and the magnitude.</li></ul>
-<p>The advantage to this method is that negation can happen due to a single bit flip, however, there are now two different representations of 0 and arithmetic must consider both sign and magnitude. Another method of representing integers is the two&#x27;s complement method.</p>
+<p>The advantage to this method is that negation can happen due to a single bit flip, however, there are now two different representations of 0 and arithmetic must consider both sign and magnitude. Another method of representing integers is the two's complement method.</p>
 <p>Here, a positive number has msb 0. In 4 bits, 1111 is the largest representable negative and 0111 is the largest representable positive.</p>
 <p>The range of representable numbers is -2n-1 to 2n - 1 - 1. For 4 bits, this gives us +7 to -8.</p>
 <p>0 is always positive. The main advantages to this method of representation is that there is a single representation of 0, and the arithmetic is simpler (for a computer).</p>
 <h3>Representing Real Numbers</h3>
 <p>Real numbers are identified by a 32-bit word. There is a 1 bit sign, 8 bit exponent and 23 bits for the significand.</p>
 <p>This is defined by the IEEE 754 floating point standard. IEEE 754 also defines the 1,11,52-bit standard for 64 bit systems and extended standards which can be used in the internals of a CPU only.</p>
-<p>The standard also gives standard meanings for extreme values, e.g., 0 is represented by all 0s, infinity is represented by all 1s in exponent and 0s in the significand, etc... A de-normalised number should have an all-0 exponent, whereas all 1s in the exponent and a non-0 significand represents &#x27;NaN&#x27; - not a number.</p></section><section><span class="page-tag">Page 24</span><h2>Section — Page 24</h2><p>Underflow (the numbers get too close to 0 - i.e., too precise for the 32-bit word to represent) and overflow (numbers get too large) occurs when the exponent can&#x27;t represent all bits. 0 can not be represented as a floating point.</p>
+<p>The standard also gives standard meanings for extreme values, e.g., 0 is represented by all 0s, infinity is represented by all 1s in exponent and 0s in the significand, etc... A de-normalised number should have an all-0 exponent, whereas all 1s in the exponent and a non-0 significand represents 'NaN' - not a number.</p></section><section><span class="page-tag">Page 24</span><p>Underflow (the numbers get too close to 0 - i.e., too precise for the 32-bit word to represent) and overflow (numbers get too large) occurs when the exponent can't represent all bits. 0 can not be represented as a floating point.</p>
 <p>For integers, a normalised floating point 32-bit word can hold one of 232 values. Some values are too precise to represent so they get rounded to the nearest one - in the case of underflow errors this is 0.</p>
 <p>There is a trade off between precision and range by changing the number of exponent and significand bits.</p>
 <h3>Stallings 9.5</h3>
 <p>Exceptions are errors - where something different happens from normal expectations. Exceptions tend to be raised by a program and can occur at any level - exception handling is an essential part of good programming at all levels.</p>
 <h3>Representing Characters</h3>
-<p>Text is a thing that you don&#x27;t do arithmetic on. It consists of printable characters (such as this text) and non-printing characters (newline, escape, bell, etc).</p>
+<p>Text is a thing that you don't do arithmetic on. It consists of printable characters (such as this text) and non-printing characters (newline, escape, bell, etc).</p>
 <p>Characters are coded in an order and this can be exploited for inequality and mathematical ordering ( 1 &lt; A &lt; a &lt; } ) Computers store binary values, so text must be encoded. The most standard encoding (until recently) was ASCII, but others existed such as the International Reference Alphabet (IRA, IA5), EBCDIC, etc...</p>
 <p>These traditionally used 7-bits, but extended forms were available. Normally, a parity bit was added to pad it to 8 bits for storage.</p>
 <p>International standards have taken longer to develop, and have only recently come to dominate. Most of these standards are derived from ASCII.</p>
 <p>The modern international standard is Unicode, which was developed by ISO. Unicode was originally 16-bit, but nowadays can be up to 32.</p>
-<h3>Representing Other Objects</h3></section><section><span class="page-tag">Page 25</span><h2>Section — Page 25</h2><p>There are far too many to discuss in detail, but other items, such as images, sound, video, etc... needs to be represented also.</p>
+<h3>Representing Other Objects</h3></section><section><span class="page-tag">Page 25</span><p>There are far too many to discuss in detail, but other items, such as images, sound, video, etc... needs to be represented also.</p>
 <p>These are traditionally done using large data structures with special handling procedures.</p>
 <h3>Addressing Modes</h3>
-<p>Addresses have several modes, identified by operand types, special flag bits, etc... Address (A) is the contents of the instructions&#x27; address field.</p>
+<p>Addresses have several modes, identified by operand types, special flag bits, etc... Address (A) is the contents of the instructions' address field.</p>
 <p>Register (R) is used in specialised addressing modes where contents of the address field refers to a register. Effective Address (EA) is address of an actual operand location.</p>
 <p>(X) means the contents of memory location X.</p>
 <h3>Immediate</h3>
 <p>A = Operand. There is no separate memory reference and this can be used to set constants or initialise variables.</p>
-<p>e.g., LOAD 11111001 . Loads a two&#x27;s complement value in an 8-bit address field.</p>
+<p>e.g., LOAD 11111001. Loads a two's complement value in an 8-bit address field.</p>
 <p>When stored, it is padded to word or address size. This mode is not very common due to capacity limitations</p>
 <h3>Direct Addressing</h3>
 <p>The operand holds the effective address. EA = A.</p>
-<p>This means there is one memory reference per operand, however there is still limited address space and for this reason it is not used much.</p></section><section><span class="page-tag">Page 26</span><h2>Section — Page 26</h2><h3>Indirect Addressing</h3>
+<p>This means there is one memory reference per operand, however there is still limited address space and for this reason it is not used much.</p></section><section><span class="page-tag">Page 26</span><h3>Indirect Addressing</h3>
 <p>Operand points to a memory location, which points to EA. EA = (A).</p>
 <p>The operand is smaller than a memory word - but the possible addresses are still limited. The memory location is a full word, and any address is possible.</p>
 <p>This method of addressing is used in virtual memories.</p>
 <h3>Register Addressing</h3>
 <p>The address directly refers to a CPU register.</p>
 <h3>Register Indirect Addressing</h3>
-<p>The address is in a register, not main memory, otherwise it&#x27;s the same as indirect.</p>
+<p>The address is in a register, not main memory, otherwise it's the same as indirect.</p>
 <h3>Displacement Addressing</h3>
 <p>This combines direct and register indirect. EA = A + (R) There are three common variants to this: relative addressing - program counter is the displacement base-register addressing - the register is implicit indexing - the reverse of base-register.</p>
 <p>This is fast for iteration.</p>
 <h3>Stack Memories</h3>
 <p>Stacks are standard computer data structures. A sequence of memory locations are applied to for a stack memory.</p>
-<p>Stacks operate as FILO, so access is only to the top item in memory. You &quot;push&quot; to an empty address above the current top and &quot;pull&quot; to get the current top address.</p></section><section><span class="page-tag">Page 27</span><h2>Section — Page 27</h2><p>Stallings 10 appendix A An area of memory is reserved for stack. A pointer is directed to the current top address in a dedicated stack pointer register, because of this, stacks use register indirect-addressing.</p>
-<p>The top few items in a stack may be in a register or cache for fast access. With stacks, instructions don&#x27;t need addresses.</p>
+<p>Stacks operate as FILO, so access is only to the top item in memory. You "push" to an empty address above the current top and "pull" to get the current top address.</p></section><section><span class="page-tag">Page 27</span><p>Stallings 10 appendix A An area of memory is reserved for stack. A pointer is directed to the current top address in a dedicated stack pointer register, because of this, stacks use register indirect-addressing.</p>
+<p>The top few items in a stack may be in a register or cache for fast access. With stacks, instructions don't need addresses.</p>
 <p>The opcode always operates on the top value. Assembler and Machine Code</p>
 <h3>Stallings 10</h3>
 <p>To execute an instruction, each element is read and decoded in turn. Micro-operations occur for decoding addresses and data and then the instruction cycle is a sub-unit of the execution.</p>
 <p>The CPU and instructions should be designed to remove any ambiguity. The instruction cycle works like this: CPU: Calculate next instruction address Memory: Fetch next instruction CPU: Decode instructions (using micro-instructions, where are arch dependant) and get input operands, opcodes and output operands.</p>
-<p>CPU: Calculate address of input operands Memory: Fetch the address and return the data CPU: Perform the operation (determined by the opcode) on the data. CPU: Calculate the output address Memory: Store the output CPU: Loop to the next item in the F-E cycle.</p></section><section><span class="page-tag">Page 28</span><h2>Section — Page 28</h2><p>The exact instruction cycle varies according to the architecture (there may be multiple operands, implicit operands, etc)... The maximum amount of operands any instruction needs is 4 - two input, 1 result and the next instruction reference.</p>
+<p>CPU: Calculate address of input operands Memory: Fetch the address and return the data CPU: Perform the operation (determined by the opcode) on the data. CPU: Calculate the output address Memory: Store the output CPU: Loop to the next item in the F-E cycle.</p></section><section><span class="page-tag">Page 28</span><p>The exact instruction cycle varies according to the architecture (there may be multiple operands, implicit operands, etc)... The maximum amount of operands any instruction needs is 4 - two input, 1 result and the next instruction reference.</p>
 <p>However, due to implicitness, a 4 operand instruction set is rare. 1 or 2 operands instruction sets are common.</p>
 <h3>Reverse Polish Notation</h3>
 <h3>Wikipedia</h3>
 <p>Reverse Polish Notation is useful when coding for a 1 operand instruction set. The format always gives correct precedence and it is most easily envisaged as a graph.</p>
 <p>There are different ways of representing machine code: Machine code - binary codes that map directly to electrical signals. Symbolic instructions: Assembler - mnemonic codes and addresses (normally hexadecimal).</p>
-<p>This needs to be &quot;assembled&quot; in machine code. High-level programming language - needs to be compiled and assembled.</p>
+<p>This needs to be "assembled" in machine code. High-level programming language - needs to be compiled and assembled.</p>
 <p>The instruction set determines functionality and capabilities, and also how easy programming is. More instructions require more opcodes, and therefore more space, but it makes coding easier.</p>
 <p>There are many issues in dispute about instruction set design, the hardware has never been stable enough for consensus to occur. Types of Operation</p>
 <h3>Stallings 10.3</h3>
-<p>In 1998, J Hayes said there were 7 types of operation which instructions can be grouped into.</p></section><section><span class="page-tag">Page 29</span><h2>Section — Page 29</h2><p>Data Transfer - apply to transfer chunks of data (e.g., MOVE, LOAD, STORE, SET, CLEAR, RESET, PUSH, POP). These are usually the simplest operations to build.</p>
+<p>In 1998, J Hayes said there were 7 types of operation which instructions can be grouped into.</p></section><section><span class="page-tag">Page 29</span><p>Data Transfer - apply to transfer chunks of data (e.g., MOVE, LOAD, STORE, SET, CLEAR, RESET, PUSH, POP). These are usually the simplest operations to build.</p>
 <p>Arithmetic - ADD, SUB, MULT, etc... Logic - like arithmetic, but for any value, for example NOT (bit flipping/twiddling), AND, EQUAL, bit shifting, etc...</p>
 <p>Conversion - translation between numeric formats (floating point/integer, normalised/denormalised), length translations, etc... I/O - can either be memory mapped (the I/O addresses are in memory address space, so only one set of instructions is needed for both I/O and memory) or isolated (separate addresses and opcodes for I/O and memory) System Control - usually only available to CPU and OS, allows access to privileged states and instructions, e.g., modifying special registers (program counter, etc).</p>
 <p>Transfer of Control - breaking the normal F-E cycle, essentially overriding the program counter. Using these instructions you can implement thinks like loops (JMP), conditionals (Branch if).</p>
 <p>You can call procedures with a CALL command, which runs a new program in the F-E cycle. RETURN then goes back to where you CALLed from to continue.</p>
 <p>A stack of CALL locations allows you to implement multiple levels of procedures.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Introduction%20to%20Computer%20systems.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Introduction%20to%20Computer%20systems.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Machine Organization | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/machine-organization-66ce83.html">
+<link href="https://eduhubnotes.com/notes/machine-organization-66ce83.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,52 +64,52 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Machine Organization", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/machine-organization-66ce83.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Machine Organization</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><h3>Machine Organization</h3>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Machine Organization</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Machine Organization</li><li>Theme</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><h3>Machine Organization</h3>
 <p>It is still all 0’s and 1’s.</p>
 <ul><li>1 Introduction</li><li>1.1 Introductory Problem</li></ul>
 <p>Suppose you work at an arboretum. You have a list of 100 data records for trees.</p>
 <p>Each record contains three data: the first is the type of tree, stored as a 6-character string (assume you have abbreviated codes for the tree names so you do not have to store the entire, potentially lengthy, name). The second is the year the tree was planted, stored as a 16-bit integer.</p>
 <p>The third is the diameter of the tree the last time it was measured. This is stored as a 32-bit floating point number.</p>
-<p>(a) How much memory does the list take? (b) Assume all the records are stored one right after the other, with the first record at memory location (given in hexadecimal, since memory locations are often given in</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>hexadecimal) 3b2201aa. What memory location or locations are occupied by the last record?</p>
+<p>(a) How much memory does the list take? (b) Assume all the records are stored one right after the other, with the first record at memory location (given in hexadecimal, since memory locations are often given in hexadecimal) 3b2201aa. What memory location or locations are occupied by the last record?</p></section><section><span class="page-tag">Page 2</span>
 <p>Give your answer in hexadecimal.</p>
 <ul><li>1.2 Overview</li></ul>
 <p>How do computers work? In the past few chapters you’ve seen parts of this puzzle.</p>
 <p>The chapter on data representation used binary numbers for storing different types of data. The chapter on logic briefly mentioned implementing computer operations in circuits containing logic gates.</p>
 <p>And the chapter on algorithms used sequences of (higher-level) instructions to solve problems and perform tasks. But how do the algorithms’ instructions work on a lower level?</p>
 <p>And how do all these parts — data, low-level operations, and high-level instructions — come together? 89 90 CHAPTER 5.</p>
-<p>MACHINE ORGANIZATION</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>Algorithms are implemented in a computer language such as Java, C++, or Python. So one answer to the first question in the last paragraph is that algorithms are entered into the computer as text representing the computer program.</p>
+<p>MACHINE ORGANIZATION</p></section><section><span class="page-tag">Page 3</span><p>Algorithms are implemented in a computer language such as Java, C++, or Python. So one answer to the first question in the last paragraph is that algorithms are entered into the computer as text representing the computer program.</p>
 <p>And in the data representation chapter we saw that computers can represent text in ASCII. But this raises still other questions.</p>
 <p>For example, how does a computer distinguish between text representing computer instructions, and text representing data? And even if an instruction is recognized as an operation and not as data, how does a computer, on a low level, actually perform that operation?</p>
 <p>Computer instructions, on a low level, are still all 0’s and 1’s. While instructions in an algorithm specification are implemented in a computer language such as Java, these instructions are eventually converted into machine instructions, which have a binary equivalent.</p>
-<p>For example, for a particular computer a bitstring 0001101011 might mean “check if the value of the variable I am about to give you (the location of) is equal to 0.”</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>Note this means, on one hand, that computer instructions are another type of data, stored in computer memory along with the other data the computer holds. On the other hand, computer instructions are a special type of data, and do not use ASCII equivalents; instead they use other binary equivalents called operation codes, or opcodes for short.</p>
+<p>For example, for a particular computer a bitstring 0001101011 might mean “check if the value of the variable I am about to give you (the location of) is equal to 0.”</p></section><section><span class="page-tag">Page 4</span><p>Note this means, on one hand, that computer instructions are another type of data, stored in computer memory along with the other data the computer holds. On the other hand, computer instructions are a special type of data, and do not use ASCII equivalents; instead they use other binary equivalents called operation codes, or opcodes for short.</p>
 <p>And computers must work with these operation codes differently than they do “regular” data. The purpose of this chapter is to delve further into the inner workings of computers.</p>
 <p>Although this will be a brief and simplified version of how computers work,1 it will nonetheless cover key ideas about computers, computer science, and computer engineering. In summary, in this chapter we’ll look questions such as</p>
-<ul><li>How, on a low level, do computers work?</li><li>How do computers represent instructions?</li></ul></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><ul><li>How are computer hardware and software related?</li><li>What are the important parts of a computer, and what is important to know about</li></ul>
+<ul><li>How, on a low level, do computers work?</li><li>How do computers represent instructions?</li></ul></section><section><span class="page-tag">Page 5</span><ul><li>How are computer hardware and software related?</li><li>What are the important parts of a computer, and what is important to know about</li></ul>
 <p>them?</p>
 <ul><li>1.3 Motivation</li></ul>
 <p>How do things work? We usually do not need to understand the “inner workings” of technological devices in order to use them: how they work is hidden away behind a simple interface.</p>
 <p>Think, for example, of driving a car. You need to know how to start the car, how to steer it, how to stop it, etc.</p>
 <p>You do not need to know how the engine works, how the electrical system works, or the exact composition of the tires. That all is hidden.</p>
 <p>1How computers work is very complicated. For example, there are entire classes devoted to subparts of this topic.</p>
-<p>Here are a few at the University of Minnesota: CSci 2021, Machine Organization; EE 2001, Introduction to Circuits and Electronics; EE 2301, Introduction to Digital System Design; EE 2361,</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>Introduction to Microcontrollers; CSci 4203/EE 4363, Computer Architecture. 5.1.</p>
+<p>Here are a few at the University of Minnesota: CSci 2021, Machine Organization; EE 2001, Introduction to Circuits and Electronics; EE 2301, Introduction to Digital System Design; EE 2361,</p></section><section><span class="page-tag">Page 6</span><p>Introduction to Microcontrollers; CSci 4203/EE 4363, Computer Architecture. 5.1.</p>
 <p>INTRODUCTION 91 Similarly, to be a computer user of office software such as spreadsheets, of a web browser, or of a statistical analysis package, etc. you do not need to know how the computer works “under the hood.” On the other hand, there are times when it is useful to know about computer hardware and the inner workings of a computer.</p>
 <p>Suppose you are buying a new computer and it is advertised as having “cache memory.” What does that mean? Is it good or bad?</p>
 <p>Or suppose it has a one terabyte hard disk. Is that a large amount of memory?</p>
 <p>Or suppose a program tells you there is a “bus error.” What do busses have to do with computers? Knowing at least a little about computer hardware can be helpful when buying computers, or when working with some programs.</p>
-<p>Moreover, this is a chapter where a number of key ideas in computer science come together. Specifically, this chapter, more than any other chapter, explains how computers</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>pull together algorithms, data, and logic, and actually do things.</p>
+<p>Moreover, this is a chapter where a number of key ideas in computer science come together. Specifically, this chapter, more than any other chapter, explains how computers pull together algorithms, data, and logic, and actually do things.</p></section><section><span class="page-tag">Page 7</span>
 <ul><li>1.4 How This Topic Relates to the Mathematics Requirement</li></ul>
 <p>In this chapter you will again see the connections between computing and mathematics that appeared in previous chapters. These include binary numbers, carefully stepping through a computational process, and doing arithmetic problems related to memory space or access time.</p>
 <ul><li>1.5 How This Topic Relates to the Society and Technology</li></ul>
 <h3>Theme</h3>
 <p>The increasing effects of computers on society are based on computers’ increasing capabilities. Twenty years ago laptops, streaming audio and video, social networks site, etc.</p>
-<p>were uncommon, if they existed at all. However, continual and dramatic improvements in computer capabilities, for example increases in computer speed and in computer memory,</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>have made possible what we take for granted nowadays. To understand how computers have advanced — and what further advances are likely in the future — we need to know the basics of how computers work.</p>
+<p>were uncommon, if they existed at all. However, continual and dramatic improvements in computer capabilities, for example increases in computer speed and in computer memory, have made possible what we take for granted nowadays. To understand how computers have advanced — and what further advances are likely in the future — we need to know the basics of how computers work.</p></section><section><span class="page-tag">Page 8</span>
 <p>So, for example, we need to know what the main parts of a computer are, we need to know something about computer speed, we need to know about computer memory, etc. This chapter discusses those basics.</p>
 <p>And in the next chapter, which is on Moore’s Law, we will focus specifically on how computer hardware has advanced and is advancing.</p>
 <ul><li>1.6 Goals</li></ul>
@@ -117,36 +117,36 @@
 <ul><li>Be able to list different parts of a computer (this includes explaining any relevant</li></ul>
 <p>terms), why they are important, and how they are related. 92 CHAPTER 5.</p>
 <p>MACHINE ORGANIZATION</p>
-<ul><li>Be able to explain, on a low level, how computers work.</li><li>Be able to relate computer component characteristics to common tasks. (Example:</li></ul></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>is 256K of memory enough to store the text from a normal sized book?).</p>
+<ul><li>Be able to explain, on a low level, how computers work.</li><li>Be able to relate computer component characteristics to common tasks. (Example:</li></ul></section><section><span class="page-tag">Page 9</span><p>is 256K of memory enough to store the text from a normal sized book?).</p>
 <ul><li>Be able to solve arithmetic problems involving computer components. (Example:</li></ul>
 <p>Suppose you download a 3MB file over a 250Kbps connection. How long will it take?).</p>
 <ul><li>Be able to read, translate, and trace through the execution of a given short sequence</li></ul>
 <p>of machine instructions.</p>
 <ul><li>2 An Analogy</li></ul>
 <p>Understanding the terminology, motivation for, and important characteristics of computer parts can be difficult. So we will start with an analogy.</p>
-<p>Suppose you do woodworking, and have a work area including a workbench, a set of tools and supplies adjacent to your workbench, and lesser-used supplies and tools located elsewhere in the room. Suppose further you are creating a holiday decoration (pick your</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>favorite holiday). To construct the decoration you are following a set of instructions.</p>
+<p>Suppose you do woodworking, and have a work area including a workbench, a set of tools and supplies adjacent to your workbench, and lesser-used supplies and tools located elsewhere in the room. Suppose further you are creating a holiday decoration (pick your favorite holiday). To construct the decoration you are following a set of instructions.</p></section><section><span class="page-tag">Page 10</span>
 <p>You put a printed copy of the instructions on the workbench so you can easily follow it. And you put the wood and other supplies you will be using on the side of the workbench.</p>
 <p>(If woodworking doesn’t appeal to you, then think about any process using materials, tools, and instructions; possibilities include creating a garden, constructing a floral arrangement, or restringing a guitar.) The instructions are step-by-step, so you follow them one at a time. Sometimes a step involves taking material and performing an operation on it (e.g., “cut a 1/4 inch diameter dowel to a length of 4 inches”).</p>
-<p>Note this involves finding the specific piece, getting the tool (a saw, presumably) from the nearby set of tools, cutting the piece, returning the saw to its place (or you might set it down directly on the workbench if you will be using it again very soon), and setting the cut piece aside (unless it is being used again very soon). Sometimes the step involves a number of substeps (consider, for example, all the substeps</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>involved in drilling a hole in a piece of wood: marking the location of the hole, finding the right size drill bit, etc.). Usually a step requires getting supplies or tools that are at hand; but sometimes it involves supplies or tools farther away.</p>
+<p>Note this involves finding the specific piece, getting the tool (a saw, presumably) from the nearby set of tools, cutting the piece, returning the saw to its place (or you might set it down directly on the workbench if you will be using it again very soon), and setting the cut piece aside (unless it is being used again very soon). Sometimes the step involves a number of substeps (consider, for example, all the substeps involved in drilling a hole in a piece of wood: marking the location of the hole, finding the right size drill bit, etc.). Usually a step requires getting supplies or tools that are at hand; but sometimes it involves supplies or tools farther away.</p></section><section><span class="page-tag">Page 11</span>
 <p>For example, suppose a step asks you to use a clamp that you use so infrequently that you store it in a drawer on the other side of the room. Then you need to move to the other side of the room, locate the clamp, and carry it back to the workbench.</p>
 <p>Sometimes you might even need to go farther away (e.g., to a hardware store) to get additional material or tools. How is this like a computer running a program?</p>
 <p>Like all analogies, this one isn’t an exact parallel, but it does serve to illustrate several key points:</p>
 <ul><li>There is a center of activity (the workbench) where you do the work. In a computer</li></ul>
 <p>there is a CPU (central processing unit) where most of the operations are done. 5.3.</p>
-<p>CHAPTER STRUCTURE 93</p>
-<ul><li>The overall operation is broken into a sequence of steps. Most steps involve reading</li></ul></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>the current instruction, understanding what it means, retrieving any needed supplies and tools, performing the operations, placing the result somewhere, returning any tools used to their designated locations, and then going to the next instruction. This process is repeated again and again until all the needed steps have been performed.</p>
+
+<ul><li>The overall operation is broken into a sequence of steps. Most steps involve reading</li></ul></section><section><span class="page-tag">Page 12</span><p>the current instruction, understanding what it means, retrieving any needed supplies and tools, performing the operations, placing the result somewhere, returning any tools used to their designated locations, and then going to the next instruction. This process is repeated again and again until all the needed steps have been performed.</p>
 <p>Similarly a computer loads a program into memory, and follows the program’s instructions one by one. Individual steps involve decoding the instruction, fetching any needed values from wherever they are stored, performing the specified operation, and then placing the results somewhere they can be accessed later.</p>
 <ul><li>There are different locations where items are kept. Sometimes supplies or tools</li></ul>
 <p>are set near the center of the workbench when they are part of the current or an upcoming step. Sometimes they are kept on the side of the workbench for easy access.</p>
 <p>Some are in the adjacent storage area. Some are elsewhere.</p>
-<p>Note the closer an item is, the less time it takes to find and fetch it. Ideally, all items you need are</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>located nearby and are easy to find. However, many projects will involve getting at least some items from further away.</p>
+<p>Note the closer an item is, the less time it takes to find and fetch it. Ideally, all items you need are located nearby and are easy to find. However, many projects will involve getting at least some items from further away.</p></section><section><span class="page-tag">Page 13</span>
 <p>Similarly, computers contain different types of memory such as register memory, cache memory, main memory, and secondary memory (these types will be explained later in this chapter). Some memory can be accessed very quickly, but is smaller and more expensive in cost.</p>
 <p>Other memory is cheaper and more plentiful, but has a significantly slower access time.</p>
 <ul><li>There are a variety of different types of supplies and tools. Similarly, a computer</li></ul>
 <p>program involves data (including different types of data), program instructions from the program the computer is running, and instructions from other helper programs that are needed for the program to run.</p>
-<ul><li>You are “managing the process” by gathering all the needed items, putting them in</li></ul></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><p>the appropriate locations, finding and fetching items as needed, stepping through the instructions one-by-one and remembering where you are in the instruction list, returning items to their locations when you are done with them, etc. Similarly in a computer there is a “manager” — the operating system — that keeps track of everything and performs those higher-level operations such as moving data from memory to the CPU.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Machine%20Organization.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<ul><li>You are “managing the process” by gathering all the needed items, putting them in</li></ul></section><section><span class="page-tag">Page 14</span><p>the appropriate locations, finding and fetching items as needed, stepping through the instructions one-by-one and remembering where you are in the instruction list, returning items to their locations when you are done with them, etc. Similarly in a computer there is a “manager” — the operating system — that keeps track of everything and performs those higher-level operations such as moving data from memory to the CPU.</p></section>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Machine%20Organization.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

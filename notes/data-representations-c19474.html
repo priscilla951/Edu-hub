@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Data Representations | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/data-representations-c19474.html">
+<link href="https://eduhubnotes.com/notes/data-representations-c19474.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,31 +64,31 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Data Representations", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/data-representations-c19474.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Data Representations</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><h3>Data Representation</h3>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Data Representations</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Data Representation</li><li>CHAPTER 3. DATA REPRESENTATION</li><li>Optical</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><h3>Data Representation</h3>
 <p>It is all 0’s and 1’s.</p>
 <ul><li>1 Introductory Problem</li></ul>
 <p>Computers often represent colors as an RGB (red-green-blue) triple of numbers, where each of the red, green, and blue components is an integer between 0 and 255. For example, the color (255, 0, 10) has full red, no green, and a small amount of blue.</p>
 <p>Write an algorithm that takes as input the RGB components for a color, and returns a message indicating the largest component or components. For example, if the input color is (100, 255, 0), the algorithm should output “Largest component(s): green”.</p>
 <p>And if the input color is (255, 255, 255), then the algorithm should output “Largest component(s): red, green, blue”.</p>
 <ul><li>2 Overview</li></ul>
-<p>One amazing aspect of computers is they can store so many different types of data. Of</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>course computers can store numbers. But unlike simple calculators they can also store text; and they can store colors, and images, and audio, and video, and many other types of data.</p>
+<p>One amazing aspect of computers is they can store so many different types of data. Of course computers can store numbers. But unlike simple calculators they can also store text; and they can store colors, and images, and audio, and video, and many other types of data.</p></section><section><span class="page-tag">Page 2</span>
 <p>And not only can they store many different types, but they can also analyze them, and they can transmit them to other computers. This versatility is one reason why computers are so useful, and affect so many areas of our lives.</p>
 <p>To understand computers and computer science, it is important to know something about how computers deal with different types of data. Let’s return to colors.</p>
 <p>How are colors stored in a computer? The introductory problem states one way, namely as an RGB triple.</p>
 <p>This is not the only possible way: RGB is just one of many color systems. For example, sometimes colors are represented as an HSV triple: by hue, saturation, and value.</p>
 <p>However, RGB is the most common color representation in computer programs. This leads to a deeper issue: how are numbers stored in a computer?</p>
-<p>And why is it</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><p>35 36 CHAPTER 3. DATA REPRESENTATION important anyway that we understand how numbers, and other different types of data, are stored and processed in a computer?</p>
+<p>And why is it</p></section><section><span class="page-tag">Page 3</span><p>35 36 CHAPTER 3. DATA REPRESENTATION important anyway that we understand how numbers, and other different types of data, are stored and processed in a computer?</p>
 <p>This chapter deals with these and related questions. In particular, we will look at the following:</p>
 <ul><li>Why is this an important topic?</li><li>How do computers represent numbers?</li><li>How do computers represent text?</li><li>How do computers represent other types of data such as images?</li><li>What is the binary number system and why is it important in computer science?</li><li>How do computers do basic operations such as addition and subtraction?</li><li>2.1 Goals</li></ul>
 <p>Upon completing this chapter, you should be able to do the following:</p>
-<ul><li>Be able to explain how, on the lowest level, computers represent both numeric and</li></ul></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>text data, as well as other types of data such as color data.</p>
+<ul><li>Be able to explain how, on the lowest level, computers represent both numeric and</li></ul></section><section><span class="page-tag">Page 4</span><p>text data, as well as other types of data such as color data.</p>
 <ul><li>Be able to explain and use the basic terminology in this area: bit, byte, megabyte,</li></ul>
 <p>RGB triple, ASCII, etc.</p>
 <ul><li>Be able to convert numbers and text from one representation to another.</li><li>Be able to convert integers from one representation to another, for example from</li></ul>
@@ -98,62 +98,62 @@
 <ul><li>Be able to explain how the number of bits used to represent data affects the range</li></ul>
 <p>and precision of the representation.</p>
 <ul><li>Be able to explain in general how computers represent different types of data such</li></ul>
-<p>as images.</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><ul><li>Be able to do calculations involving amounts of memory or download times for</li></ul>
+<p>as images.</p></section><section><span class="page-tag">Page 5</span><ul><li>Be able to do calculations involving amounts of memory or download times for</li></ul>
 <p>certain datasets. 3.2.</p>
-<p>OVERVIEW 37</p>
+
 <ul><li>2.2 Data Representation and Mathematics</li></ul>
 <p>How is data representation related to the liberal education mathematics requirement? As you might guess, there is a strong connection.</p>
 <p>Computers store all data in terms of binary (i.e., base 2) numbers. So to understand computers it is necessary to understand binary.</p>
 <p>Moreover, you need to understand not only binary basics, but also some of the complications such as the “two’s complement” notation discussed below. Binary representation is important not only because it is how computers represent data, but also because so much of computers and computing is based on it.</p>
 <p>For example, we will see it again in the chapter on machine organization.</p>
 <ul><li>2.3 Data Representation and Society and Technology</li></ul>
-<p>The computer revolution. That is a phrase you often hear used to describe the many ways</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>computers are affecting our lives. Another phrase you might hear is the digital revolution.</p>
+<p>The computer revolution. That is a phrase you often hear used to describe the many ways computers are affecting our lives. Another phrase you might hear is the digital revolution.</p></section><section><span class="page-tag">Page 6</span>
 <p>What does the digital revolution mean? Nowadays, many of our devices are digital.</p>
 <p>We have digital watches, digital phones, digital radio, digital TVs, etc. However, previously many devices were analog.</p>
 <p>According to the Merriam-Webster online dictionary1 “analog” means “of or relating to a device or process in which data is represented by physical quantities that change continuously.” Think, for example, of an old watch with second, minute, and hour hands that moved continuously (although very slowly for the minute and hour hands). Compare this with many modern-day watches that shows a digital representation of the time such as 2:03:23.</p>
-<p>This example highlights a key difference between analog and digital devices: analog devices rely on a continuous phenomenon and digital on a discrete one. As a second example of this difference, an analog radio receives audio radio broadcast signals which</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>are transmitted as radio waves, while a digital radio receives signals which are streams of numbers.2 The digital revolution refers to the many digital devices, their uses, and their effects. These devices include not only computers, but also other devices or systems that play a major role in our lives, such as communication systems.</p>
+<p>This example highlights a key difference between analog and digital devices: analog devices rely on a continuous phenomenon and digital on a discrete one. As a second example of this difference, an analog radio receives audio radio broadcast signals which are transmitted as radio waves, while a digital radio receives signals which are streams of numbers.2 The digital revolution refers to the many digital devices, their uses, and their effects. These devices include not only computers, but also other devices or systems that play a major role in our lives, such as communication systems.</p></section><section><span class="page-tag">Page 7</span>
 <p>Because digital devices usually store numbers using the binary number system, a major theme in this chapter is binary representation of data. Binary is fundamental to computers and computer science: to understand how computers work, and how computer scientists think, you need to understand binary.</p>
 <p>The first part of this chapter therefore covers binary basics. The second part then builds on the first and explains how computers store different types of data.</p>
 <p>1http://www.merriam-webster.com/dictionary/. Accessed Oct.</p>
-<p>1, 2013. 2Actually, it’s more complicated than that because some devices, including some digital radios, in-</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>termix digital and analog. For example, a digital radio broadcast might start in digital form, i.e., as a stream of numbers, then be converted into and transmitted as radio waves, then received and converted back into digital form.</p>
+<p>1, 2013. 2Actually, it’s more complicated than that because some devices, including some digital radios, in- termix digital and analog. For example, a digital radio broadcast might start in digital form, i.e., as a stream of numbers, then be converted into and transmitted as radio waves, then received and converted back into digital form.</p></section><section><span class="page-tag">Page 8</span>
 <p>Technically speaking the signal was modulated and demodulated. If you have a modem (modulator-demodulator) on your computer it fulfills a similar function.</p>
-<p>38 CHAPTER 3. DATA REPRESENTATION</p>
+<h2>CHAPTER 3. DATA REPRESENTATION</h2>
 <ul><li>3 Representation Basics</li><li>3.1 Introduction</li></ul>
 <p>The algorithms chapter discussed ways to describe a sequence of operations. Computer scientists use algorithms to specify behavior of computers.</p>
 <p>But for these algorithms to be useful they need data, and so computers need ways to represent data.3 People have many ways to represent even a very simple number. For example, the number four can be represented as 4 or IV or |||| or 2 + 2, etc.</p>
-<p>How do computers</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>represent numbers? (Or text?</p>
+<p>How do computers represent numbers? (Or text?</p></section><section><span class="page-tag">Page 9</span>
 <p>Or audio files?) The way computers represent and work with numbers is different from how we do. Since early computer history the standard has been the binary number system.</p>
 <p>Computers “like” binary because it is extremely easy for them. However, binary is not easy for humans.</p>
 <p>Most of the time people do not need to be concerned with the internal representations that computers use; however, sometimes they do.</p>
 <ul><li>3.2 Why Binary?</li></ul>
 <p>Suppose you and some friends are spending the weekend at a cabin. The group will travel in two separate cars, and you all agree that the first group to arrive will leave the front light on to make it easier for the later group.</p>
-<p>When the car you are in arrives at the cabin you will be able to tell by the light if your car arrived first. The light therefore encodes two possibilities: on (the other group has already arrived) or off (the other group hasn’t arrived yet).</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>To convey more information you could use two lights. For example, both off could mean the first group hasn’t arrived yet, the first light off and second on indicate the first group has arrived but left to get supplies, the first on and second off that the group arrived but left to go fishing, and both on that the group has arrived and hasn’t left.</p>
+<p>When the car you are in arrives at the cabin you will be able to tell by the light if your car arrived first. The light therefore encodes two possibilities: on (the other group has already arrived) or off (the other group hasn’t arrived yet).</p></section><section><span class="page-tag">Page 10</span><p>To convey more information you could use two lights. For example, both off could mean the first group hasn’t arrived yet, the first light off and second on indicate the first group has arrived but left to get supplies, the first on and second off that the group arrived but left to go fishing, and both on that the group has arrived and hasn’t left.</p>
 <p>Note the key ideas here: a light can be on or off (we don’t allow different level of light, multiple colors, etc.), just two possibilities. But the second is that if we want to represent more than two choices we can use more lights.</p>
 <p>This on or off idea is a powerful one. There are two and only two distinct choices or states: on or off, 0 or 1, black or white, present or absent, large or small, rough or smooth, etc.</p>
 <p>— all of these are different ways of representing possibilities. One reason the two-choice idea is so powerful is it is easier to build objects — computers, cameras, CDs, etc.</p>
-<p>— where the data at the lowest level is in two possible states, either a 0 or a</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><ul><li>4</li></ul>
+<p>— where the data at the lowest level is in two possible states, either a 0 or a</p></section><section><span class="page-tag">Page 11</span><ul><li>4</li></ul>
 <p>3Actually we need not only data, but a way to represent the algorithms within the computer as well. How computers store algorithm instructions is discussed in a later chapter.</p>
 <p>4Of course how a 0 or 1 is represented varies according to the device. For example, in a computer the common way to differentiate a 0 from a 1 is by electrical properties, such as using different voltage levels.</p>
 <p>In a fiber optic cable, the presence or absence of a light pulse can differentiate 0’s from 1’s.</p>
 <h3>Optical</h3>
 <p>storage devices can differentiate 0’s and 1’s by the presence or absence of small “dents” that affect the 3.3. REPRESENTATION BASICS 39 In computer representation, a bit (i.e., a binary digit) can be a 0 or a 1.</p>
 <p>A collection of bits is called a bitstring. A bitstring that is 8 bits long is called a byte.</p>
-<p>Bits and bytes are important concepts in computer storage and data transmission, and later on we’ll explain them further along with some related terminology and concepts. But first let’s look at</p></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>the basic question of how a computer represents numbers.</p>
+<p>Bits and bytes are important concepts in computer storage and data transmission, and later on we’ll explain them further along with some related terminology and concepts. But first let’s look at the basic question of how a computer represents numbers.</p></section><section><span class="page-tag">Page 12</span>
 <ul><li>3.3 Review of the Decimal Number System</li></ul>
 <p>We all know decimal (i.e., base 10) representation and use it every day. So, for example, the number one hundred and twenty-four is 1 × 100 + 2 × 10 + 4 × 1.</p>
 <p>We can emphasize this by writing the powers of 10 over the digits in 124: 102 101 100 124 So if we take what we know about base 10 and apply it to base 2 we can figure out binary. But first recall that a bit is a binary digit and a byte is 8 bits.</p>
 <p>In this file most of the binary numbers we talk about will be one byte long. (Computers actually use more than one byte to represent most numbers.</p>
-<p>For example, most numbers are actually represented using 32 bits (4 bytes) or 64 bits (8 bytes). The more bits, the more different values you can represent: a single bit permits 2 values, 2 bits</p></section><section><span class="page-tag">Page 13</span><h2>Section — Page 13</h2><p>give 4 values, 3 bits gives 8 values, . .</p>
+<p>For example, most numbers are actually represented using 32 bits (4 bytes) or 64 bits (8 bytes). The more bits, the more different values you can represent: a single bit permits 2 values, 2 bits give 4 values, 3 bits gives 8 values,..</p></section><section><span class="page-tag">Page 13</span>
 <p>., 8 bits give 256 values, and in general n bits gives 2 n values. When looking at binary examples we’ll usually use 8 bit numbers to make the examples manageable.)</p>
 <ul><li>3.4 Unsigned Binary</li></ul>
 <p>When we talk about decimal, we deal with 10 digits — 0 through 9 (that’s where decimal comes from). In binary we only have two digits, that’s why it’s binary.</p>
 <p>The digits in binary are 0 and 1. You will never see any 2’s or 3’s, etc.</p>
 <p>If you do, something is wrong. A bit will always be a 0 or 1.</p>
-<p>Counting in binary proceeds as follows: 0 (decimal 0) 1 (decimal 1)</p></section><section><span class="page-tag">Page 14</span><h2>Section — Page 14</h2><p>10 (decimal 2) 11 (decimal 3) 100 (decimal 4) 101 (decimal 5) reflectivity of locations on the disk surface. 40 CHAPTER 3.</p>
+<p>Counting in binary proceeds as follows: 0 (decimal 0) 1 (decimal 1)</p></section><section><span class="page-tag">Page 14</span><p>10 (decimal 2) 11 (decimal 3) 100 (decimal 4) 101 (decimal 5) reflectivity of locations on the disk surface. 40 CHAPTER 3.</p>
 <p>DATA REPRESENTATION (Old joke: “There are 10 types of people in the world. Those who understand binary and those who don’t.”) The next thing to think about is what values are possible in one byte.</p>
-<p>Let’s write out the powers of two in a byte: 2 72 62</p></section><section><span class="page-tag">Page 15</span><h2>Section — Page 15</h2><p>52 42 32 22 12 0 128 64 32 16 8 4 2 1 As an example, the binary number 10011001 is 1 × 128 + 0 × 64 + 0 × 32 + 1 × 16 + 1 × 8 + 0 × 4 + 0 × 2 + 1 × 1 = 153.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Data%20Representations.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<p>Let’s write out the powers of two in a byte: 2 72 62</p></section><section><span class="page-tag">Page 15</span><p>52 42 32 22 12 0 128 64 32 16 8 4 2 1 As an example, the binary number 10011001 is 1 × 128 + 0 × 64 + 0 × 32 + 1 × 16 + 1 × 8 + 0 × 4 + 0 × 2 + 1 × 1 = 153.</p></section>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Data%20Representations.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

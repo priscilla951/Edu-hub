@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Models Of Computation | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/models-of-computation-820e6b.html">
+<link href="https://eduhubnotes.com/notes/models-of-computation-820e6b.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,54 +64,54 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Models Of Computation", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/models-of-computation-820e6b.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Models Of Computation</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Models of Computation Computers include basic algorithms for solving problems like adding, subtracting, or comparing two numbers. Computers, owing to their roots in calculators, are optimized to solve these problems; these basic algorithms are constant-time operations.</p>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Models Of Computation</h1><aside class="key-takeaways"><h2>Key Takeaways</h2><ul><li>Turing Machines</li><li>Analytical Engine</li><li>Complexity Classes</li></ul></aside>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><p>Models of Computation Computers include basic algorithms for solving problems like adding, subtracting, or comparing two numbers. Computers, owing to their roots in calculators, are optimized to solve these problems; these basic algorithms are constant-time operations.</p>
 <p>What programming offers is the ability to define our own algorithms that can be used to solve more complex problems, such as searching, sorting, and hashing. Unfortunately, these programmed algorithms are not as fast as basic operations.</p>
 <p>We have even seen certain problems deal with a combinatorial explosion in the number of potential solutions. For many of these problems, the best-known algorithms do not do much better than brute-force, which takes exponential time.</p>
 <p>In the bigger picture, computer science engages the central question of how humans can encode intelligence. Our discussion of algorithm design grounded the activity in problem modeling, the process of encoding a complex real-world phenomenon or problem in a more abstract or simple form.</p>
-<p>How is problem</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>modeling constrained by the model of computation, or the rules of the underlying computer that executes an algorithm? Why are certain problems challenging for computers to execute?</p>
+<p>How is problem modeling constrained by the model of computation, or the rules of the underlying computer that executes an algorithm? Why are certain problems challenging for computers to execute?</p></section><section><span class="page-tag">Page 2</span>
 <p>Combinatorial explosion poses a problem for computer algorithms because our model of computation assumes computers only have a single thread of execution and only execute one basic operation on each step. If we overturn some part of this assumption, either by creating computers with multiple processors or by creating more sophisticated operations, then it might be possible to deal with combinatorial explosion.</p>
-<p>Almost all of today’s computer hardware, ranging from massive supercomputers to handheld smartphones, rely at least to some degree on expanding the model of computation to compute solutions to problems more efficiently. Even so, much of today’s computer hardware still relies on the same fundamental programming assumptions: that there are variables to represent data and arithmetic or logical operations.</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><h3>Turing Machines</h3>
+<p>Almost all of today’s computer hardware, ranging from massive supercomputers to handheld smartphones, rely at least to some degree on expanding the model of computation to compute solutions to problems more efficiently. Even so, much of today’s computer hardware still relies on the same fundamental programming assumptions: that there are variables to represent data and arithmetic or logical operations.</p></section><section><span class="page-tag">Page 3</span><h3>Turing Machines</h3>
 <p>In the 1800s, Charles Babbage imagined a mechanical machine—the Analytical Engine—that could automatically calculate mathematical formulas. Ada Lovelace then extrapolated that the</p>
 <h3>Analytical Engine</h3>
 <p>could solve more general algorithms by using loops to repeat processes and variables to represent data. Lovelace’s vision of algorithms represented a synthesis between human intuition and mathematical reasoning.</p>
 <p>In the mid-1900s, Lovelace’s ideas inspired Alan Turing to imagine a more general notion of algorithms and machines that could run those algorithms. A Turing machine is an abstract model of computation for executing any computer algorithm.</p>
 <p>A Turing machine describes computers in terms of three key ideas:</p>
-<ul><li>a memory bank for storing data.</li><li>an instruction table, where each instruction can either:</li></ul></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>a. store a value to the memory bank.</p>
+<ul><li>a memory bank for storing data.</li><li>an instruction table, where each instruction can either:</li></ul></section><section><span class="page-tag">Page 4</span><p>a. store a value to the memory bank.</p>
 <p>b. retrieve a value from the memory bank.</p>
 <p>c. perform a basic operation on a value.</p>
 <p>d. set which instruction will be executed next by modifying the program counter.</p>
 <ul><li>a program counter that keeps track of the current instruction in the instruction table.</li></ul>
 <p>A Turing machine executes a computer algorithm by following each instruction specified by the program counter. An algorithm can use these basic operations to compute the sum of 1 and 1.</p>
 <ul><li>Store the value 1 to address A in the memory bank.</li><li>Store the value 1 to address B in the memory bank.</li><li>Add the values at addresses A and B and then store the result at address A.</li></ul>
-<p>What makes computers useful is not just the fact that they can calculate numbers, but that they can encode logic in the instructions. Instead of just computing the sum of 1 and 1, this program continues adding 1 to a</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>growing sum stored at address A.</p>
+<p>What makes computers useful is not just the fact that they can calculate numbers, but that they can encode logic in the instructions. Instead of just computing the sum of 1 and 1, this program continues adding 1 to a growing sum stored at address A.</p></section><section><span class="page-tag">Page 5</span>
 <ul><li>Store the value 1 to address A in the memory bank.</li></ul>
 <p>124 3 • Data Structures and Algorithms Access for free at openstax.org 2. Store the value 1 to address B in the memory bank.</p>
 <ul><li>Add the values at addresses A and B and then store the result at address A.</li><li>Set the program counter to execute step 3 next.</li></ul>
 <p>The Turing machine abstract model of computation assumes a single thread of execution following each instruction in an algorithm. Although today’s computers are much more efficient than the first computers that realized the Turing machine, most computers still rely on the same fundamental assumptions about how to execute algorithms.</p>
-<p>The O(N)-time sequential search algorithm, though it might execute 1,000 times faster on today’s computers, still grows linearly with respect to the size of the input. An O(2N)-time bruteforce</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>algorithm, though it might execute 1,000 times faster on today’s computers, still grows exponentially with respect to the size of the input. Even as computers become faster over time, inefficient algorithms still cannot be used to solve any problems larger than a few thousand elements.</p>
+<p>The O(N)-time sequential search algorithm, though it might execute 1,000 times faster on today’s computers, still grows linearly with respect to the size of the input. An O(2N)-time bruteforce algorithm, though it might execute 1,000 times faster on today’s computers, still grows exponentially with respect to the size of the input. Even as computers become faster over time, inefficient algorithms still cannot be used to solve any problems larger than a few thousand elements.</p></section><section><span class="page-tag">Page 6</span>
 <h3>Complexity Classes</h3>
 <p>One subfield of computer science is theoretical computer science, which studies models of computation, their application to algorithms, and the complexity of problems. The complexity of a problem is the complexity (in terms of time or memory resources required) of the most efficient algorithms for solving the problem.</p>
 <p>Theoretical computer scientists are interested in understanding the difficulty of a problem in terms of time complexity, space complexity, and some other complexity measures. In this chapter, we have focused on solving problems known to have polynomial time algorithms.</p>
-<p>Searching, sorting, hashing, traversal, minimum spanning trees, or shortest paths are all examples of problems in the</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>polynomial (P) time complexity class because they are all problems that have runtimes with a polynomial expression such as O(1), O(log N), O(N), O(N log N), ). In general, these problems are considered tractable because computers can solve them in a reasonable amount of time.</p>
+<p>Searching, sorting, hashing, traversal, minimum spanning trees, or shortest paths are all examples of problems in the polynomial (P) time complexity class because they are all problems that have runtimes with a polynomial expression such as O(1), O(log N), O(N), O(N log N), ). In general, these problems are considered tractable because computers can solve them in a reasonable amount of time.</p></section><section><span class="page-tag">Page 7</span>
 <p>But there are many problems that are considered intractable because they do not have efficient, polynomial-time algorithms. The nondeterministic polynomial (NP) time complexity class refers to all problems that can be solved in polynomial time by a nondeterministic algorithm.</p>
-<p>A nondeterministic algorithm is a special kind of Turing machine, which at each step can nondeterministically choose which instruction to execute, and is considered to successfully find a solution if any combination of these nondeterministic choices eventually lead to a correct solution. In other words, in contrast to a deterministic algorithm, such as a greedy algorithm, which must repeatedly apply a simple rule to deterministically select the next element in a solution, a nondeterministic</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>algorithm is able to simultaneously explore all the possible choices. We do not yet have computers that can execute nondeterministic algorithms, but if we did, then we would be able to efficiently solve any combinatorial problem by relying on the special power of nondeterminism.</p>
+<p>A nondeterministic algorithm is a special kind of Turing machine, which at each step can nondeterministically choose which instruction to execute, and is considered to successfully find a solution if any combination of these nondeterministic choices eventually lead to a correct solution. In other words, in contrast to a deterministic algorithm, such as a greedy algorithm, which must repeatedly apply a simple rule to deterministically select the next element in a solution, a nondeterministic algorithm is able to simultaneously explore all the possible choices. We do not yet have computers that can execute nondeterministic algorithms, but if we did, then we would be able to efficiently solve any combinatorial problem by relying on the special power of nondeterminism.</p></section><section><span class="page-tag">Page 8</span>
 <p>Technically, all P problems are also NP problems because we already have deterministic algorithms for solving them and therefore do not need to rely on the special power of nondeterminism. For example, Dijkstra’s algorithm provides a deterministic polynomial-time solution to the shortest paths problem by building up a shortest paths tree from the start vertex outward.</p>
-<p>This application of the greedy algorithmic paradigm relies on the structure of the shortest paths tree, since the shortest path to a point further away from the start must build on the shortest path to a point closer to the start. NP-complete Problems</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>NP-complete refers to all the hardest NP problems—the combinatorial problems for which we do not have deterministic polynomial-time algorithms. More precisely, a problem PI is said to be NPcomplete if PI is in NP and for every problem in NP, there is a reduction that reduces the problem to PI.</p>
+<p>This application of the greedy algorithmic paradigm relies on the structure of the shortest paths tree, since the shortest path to a point further away from the start must build on the shortest path to a point closer to the start. NP-complete Problems</p></section><section><span class="page-tag">Page 9</span><p>NP-complete refers to all the hardest NP problems—the combinatorial problems for which we do not have deterministic polynomial-time algorithms. More precisely, a problem PI is said to be NPcomplete if PI is in NP and for every problem in NP, there is a reduction that reduces the problem to PI.</p>
 <p>For example, a longest path, or the problem of finding the highest-cost way to get from one vertex to another without repeating vertices, is an NP-complete problem opposite to shortest paths (Figure 3.32). What makes longest paths so much harder to solve than shortest paths?</p>
 <p>For one, there is no underlying structure to the solution that we can use to repeatedly apply a simple rule as in a greedy algorithm. With the shortest paths problem, we could rely on the</p>
 <ul><li>6 • Computer Science Theory 125 shortest paths tree to inform the solution. But in longest</li></ul>
 <p>paths, the goal is to wander around the graph. The longest path between any two vertices will probably involve traversing as many edges as possible to maximize distance, visiting many vertices along the way.</p>
-<p>For some graphs, the longest paths might even visit all the</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>vertices in the graph. In this situation, the longest paths do not form a tree and instead involve ordering all the vertices in the graph for each longest path.</p>
+<p>For some graphs, the longest paths might even visit all the vertices in the graph. In this situation, the longest paths do not form a tree and instead involve ordering all the vertices in the graph for each longest path.</p></section><section><span class="page-tag">Page 10</span>
 <p>Identifying the correct longest path then requires listing out all the possible paths in the graph—a combinatorial explosion in the combinations of edges and vertices that can be selected to form a solution.</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Models%20of%20Computation.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Models%20of%20Computation.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>

@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Introduction To Cryptography | EduHub Notes</title>
-<link rel="canonical" href="https://eduhubnotes.com/notes/introduction-to-cryptography-91908a.html">
+<link href="https://eduhubnotes.com/notes/introduction-to-cryptography-91908a.html" rel="canonical"/>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}.wrap{max-width:760px;margin:0 auto;padding:24px 16px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px}.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:.85rem}.btn{display:inline-block;margin-top:14px;background:#1d4ed8;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.meta{color:#64748b;font-size:.9rem;margin-top:16px}</style>
 <style id="note-page-polish">
   .note-summary { max-width: 800px; margin: 24px auto; padding: 24px; border: 1px solid #e2e8f0; border-left: 5px solid var(--accent, #2563eb); border-radius: 14px; background: #ffffff; line-height: 1.72; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
@@ -54,7 +55,6 @@
     font-size: 1.03rem;
   }
 </style>
-
 <style id="article-upgrade">
   .lead{font-size:1.06rem;line-height:1.65;color:#1e293b;font-weight:500}
   .article-body p{line-height:1.68;margin:10px 0}
@@ -64,60 +64,60 @@
   .article-body li{margin:5px 0}
   .page-tag{display:inline-block;font-size:.76rem;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px;margin-top:18px}
 </style>
-</head><body>
+<meta content="Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed." name="description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Introduction To Cryptography", "description": "Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.", "mainEntityOfPage": "https://eduhubnotes.com/notes/introduction-to-cryptography-91908a.html", "publisher": {"@type": "Organization", "name": "EduHub Notes"}}</script></head><body>
 <div class="wrap">
-  <p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
-  <article class="card article-body">
-    <span class="tag">Study Notes</span>
-    <h1>Introduction To Cryptography</h1>
-    <p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
-    <section><span class="page-tag">Page 1</span><h2>Section — Page 1</h2><p>Introduction to Cryptography When you log into a computer system remotely, you don’t want your password to be transmitted over a computer network in its usual form: it is too easy for someone to snoop on Internet traffic and discover your password. Instead, you want it to be encrypted, and any reasonable computer system encrypts passwords.</p>
+<p><a href="/">Back to catalog</a> · <a href="/notes/">All notes</a></p>
+<article class="card article-body">
+<span class="tag">Study Notes</span>
+<h1>Introduction To Cryptography</h1>
+<p class="lead">Full-text article conversion with scannable headings, short paragraphs, and personal identifiers removed.</p>
+<section><span class="page-tag">Page 1</span><p>Introduction to Cryptography When you log into a computer system remotely, you don’t want your password to be transmitted over a computer network in its usual form: it is too easy for someone to snoop on Internet traffic and discover your password. Instead, you want it to be encrypted, and any reasonable computer system encrypts passwords.</p>
 <p>Similarly, you don’t want to send your credit card information unencrypted over the Internet, you don’t want your bank doing financial transactions insecurely, and you don’t want sensitive medical information stored where anyone can access it. For example, suppose a medical worker has a laptop containing medical records.</p>
 <p>Laptops are often stolen or lost, so extremely sensitive data should not be stored on them. But if it is, then it should be encrypted to make it more difficult for a thief to use it maliciously.</p>
-<p>In this course we’ll look in particular at encryption/decryption. This is not because this is the only important subarea of computer security; as the last section mentioned, it</p></section><section><span class="page-tag">Page 2</span><h2>Section — Page 2</h2><p>is only one of many. But it is an important subarea, and has a nice connection to the mathematical requirements of our course.</p>
+<p>In this course we’ll look in particular at encryption/decryption. This is not because this is the only important subarea of computer security; as the last section mentioned, it is only one of many. But it is an important subarea, and has a nice connection to the mathematical requirements of our course.</p></section><section><span class="page-tag">Page 2</span>
 <p>Cryptography, the science and practice of encrypting information,2 is a complicated area. Large financial transactions, military communications, etc.</p>
 <p>use extremely sophisticated encryption techniques, which are beyond the scope of this chapter. So here we will focus on some of the basics.</p>
 <p>Suppose Bob wants to send a message to Alice. However, Bob and Alice’s archnemesis, Charlie, wants to intercept this message.</p>
 <p>How can Bob send Alice a message securely? This involves a number of steps if Bob and Alice use encryption:</p>
 <ul><li>Bob must take the original message, called the plaintext, then encrypt it using an</li></ul>
-<p>encryption key or cipher. The result is called ciphertext.</p></section><section><span class="page-tag">Page 3</span><h2>Section — Page 3</h2><ul><li>Bob then sends the ciphertext to Alice.</li></ul>
+<p>encryption key or cipher. The result is called ciphertext.</p></section><section><span class="page-tag">Page 3</span><ul><li>Bob then sends the ciphertext to Alice.</li></ul>
 <p>2There is a large amount of special terminology in the area of computer security. Since this is an introductory class we will, for the most part, avoid much of the terminology.</p>
 <p>However, if you are interested, there are a number of online glossaries. 7.3.</p>
-<p>INTRODUCTION TO CRYPTOGRAPHY 127</p>
+
 <ul><li>Alice receives the message, then applies a decryption key to the ciphertext to recover</li></ul>
 <p>the original plaintext. For this to work, Alice must have a decryption key that reverses what Bob’s encryption key does.</p>
-<p>For example, if Bob’s key advances each letter three places forward in the alphabet, then Alice’s key would move each letter back three places.3 Or if Bob’s key is an alphabetic substitution cipher and it takes ‘A’ to ‘K’, then the decryption key would take ‘K’ to ‘A’. This presents a problem, however: how does Bob let Alice know what the key is</p></section><section><span class="page-tag">Page 4</span><h2>Section — Page 4</h2><p>without letting Charlie also know? If Bob and Alice are in different locations, having Bob send the key introduces the same problem as sending the original plaintext without encrypting it: Charlie might intercept the message.</p>
+<p>For example, if Bob’s key advances each letter three places forward in the alphabet, then Alice’s key would move each letter back three places.3 Or if Bob’s key is an alphabetic substitution cipher and it takes ‘A’ to ‘K’, then the decryption key would take ‘K’ to ‘A’. This presents a problem, however: how does Bob let Alice know what the key is without letting Charlie also know? If Bob and Alice are in different locations, having Bob send the key introduces the same problem as sending the original plaintext without encrypting it: Charlie might intercept the message.</p></section><section><span class="page-tag">Page 4</span>
 <p>This is a problem with traditional cryptography: how to get the key securely to the receiver? Note Charlie’s aim is likely to discover what message Bob is sending to Alice.</p>
 <p>But this is not the only possibility. He might prevent the message from getting to Alice by stopping the transmission somehow.</p>
 <p>He might change the message to say something different, for example, instead of “Bid up to $2,000,000 for the rare manuscript” he might change it to “Bid up to $20,000,000 for the rare manuscript.” You have probably played games similar to the introductory problem in this chapter. These games might involve simple encryption techniques such as transposing pairs of adjacent letters, or advancing letters forward in the alphabet a set number of places.</p>
-<p>For example, suppose you have the message ARRIVE IN DUBLIN and move each letter forward</p></section><section><span class="page-tag">Page 5</span><h2>Section — Page 5</h2><p>13 places in the alphabet (wrapping around if you go beyond the end). Just encrypt the letters; leave the spaces as they are.4 What do you get?</p>
+<p>For example, suppose you have the message ARRIVE IN DUBLIN and move each letter forward</p></section><section><span class="page-tag">Page 5</span><p>13 places in the alphabet (wrapping around if you go beyond the end). Just encrypt the letters; leave the spaces as they are.4 What do you get?</p>
 <p>The answer is at the end of the next paragraph. This method takes ‘A’ to ‘N’, ‘R’ to ‘E’, etc.</p>
 <p>This is an example of an alphabetic rotation cipher. This particular one, advancing every character 13 places, is called ROT-</p>
 <ul><li>It is often used in non-secure settings, for example, to encrypt a “spoiler” comment</li></ul>
 <p>in an online discussion of books or movies. Note that to decrypt ROT-13 ciphertext we merely shift all characters back 13 characters.</p>
 <p>However, also note we can advance them 13 characters; that is, since our alphabet has 26 characters, the ROT-13 encryption key is identical to the ROT-13 decryption key. (The answer to the problem above is NEEVIR VA QHOYVA.</p>
-<p>) Problem 1: Suppose you know the ciphertext SWPAN WJZ NQOP was obtained through an</p></section><section><span class="page-tag">Page 6</span><h2>Section — Page 6</h2><p>alphabetic rotation technique, but don’t know how many places each letter was advanced. What is the maximum number of possible rotations you’d need to try, and what is the plaintext?</p>
+<p>) Problem 1: Suppose you know the ciphertext SWPAN WJZ NQOP was obtained through an alphabetic rotation technique, but don’t know how many places each letter was advanced. What is the maximum number of possible rotations you’d need to try, and what is the plaintext?</p></section><section><span class="page-tag">Page 6</span>
 <p>The problem at the start of this chapter uses alphabetic substitution. Although significantly more complicated than alphabetic rotation, substitution is still not secure.</p>
 <p>Is 3This extremely simple technique is called the Caesar cipher. 4 In serious encryption all characters including spaces and punctuation are encrypted so they do not provide clues to word length, sentence structure, etc.</p>
 <p>128 CHAPTER 7. COMPUTER SECURITY this because alphabetic substitution does not provide enough possibilities?</p>
 <p>There are 26 × 25 × 24 × · · · × 3 × 2 × 1 different alphabetic substitution options. This is a very large number.</p>
-<p>The problem is not that there are so few possibilities that the computer can check all of them. Instead, the problem is that the computer can use other informa-</p></section><section><span class="page-tag">Page 7</span><h2>Section — Page 7</h2><p>tion. For example, certain letters appear more frequently than others.</p>
+<p>The problem is not that there are so few possibilities that the computer can check all of them. Instead, the problem is that the computer can use other informa- tion. For example, certain letters appear more frequently than others.</p></section><section><span class="page-tag">Page 7</span>
 <p>If you are familiar with the board game Scrabble, think about the low scoring letters such as ‘E’,‘N’, and ‘S’. These letters appear much more frequently than the high-scoring letters such as ‘Z’, ‘Q’, and ‘J’.</p>
 <p>This frequency information suggests some likely correspondences, which an analyst can use to decrypt ciphertext obtained through alphabetical substitution. In summary, alphabetic substitution and other simple techniques are not secure.</p>
 <ul><li>4 Public Key Encryption</li></ul>
 <p>One problem mentioned above is the “key distribution” problem: how does Bob securely send Alice a key so that she can decrypt messages that he sends? There is an ingenious technique called public key encryption that avoids the key distribution problem.</p>
 <p>Public key encryption relies on the idea of irreversible (or, more accurately, difficult to reverse) processes. Some things are much easier to do than undo.</p>
-<p>In particular, it</p></section><section><span class="page-tag">Page 8</span><h2>Section — Page 8</h2><p>is easier to do mathematical operations such as multiplying two large numbers than the reverse operation: given a large number, factor it. Public key encryption relies on this in producing public key/private key pairs.</p>
+<p>In particular, it is easier to do mathematical operations such as multiplying two large numbers than the reverse operation: given a large number, factor it. Public key encryption relies on this in producing public key/private key pairs.</p></section><section><span class="page-tag">Page 8</span>
 <p>If Bob and Alice plan to use public key encryption, then Alice would first need to use a program to generate a public and a private key. She can “publish” the public key, so Bob can get it.</p>
 <p>However, only she should know the private key. Bob and Alice then do the following steps:</p>
 <ul><li>Bob encrypts the message using Alice’s public key.</li><li>Bob send the ciphertext to Alice.</li><li>Alice decrypts the message using her private key.</li></ul>
 <p>Note that anyone (including Bob) can send Alice a message using her public key. However, only she should be able to decrypt those messages.</p>
-<p>As an alternative, sometimes public key encryption is used to send another key. This</p></section><section><span class="page-tag">Page 9</span><h2>Section — Page 9</h2><p>still avoids the key distribution problem, but allows using a less computationally intensive key for encrypting and decrypting long messages. So in this case there are two sets of encryption and decryption keys — the public key encryption and decryption keys, and the “regular” encryption and decryption keys.</p>
+<p>As an alternative, sometimes public key encryption is used to send another key. This still avoids the key distribution problem, but allows using a less computationally intensive key for encrypting and decrypting long messages. So in this case there are two sets of encryption and decryption keys — the public key encryption and decryption keys, and the “regular” encryption and decryption keys.</p></section><section><span class="page-tag">Page 9</span>
 <p>The steps are then as follows:</p>
 <ul><li>Bob encrypts the regular decryption key using Alice’s public key.</li><li>Bob sends the ciphertext version of the regular decryption key to Alice. 7.4. PUBLIC KEY</li></ul>
-<p>ENCRYPTION 129</p>
+
 <ul><li>Alice decrypts the regular decryption key using her private key.</li><li>Bob encrypts a message using the regular encryption key.</li><li>Bob send the ciphertext version of the message to Alice.</li><li>Alice decrypts the message using the regular decryption key.</li></ul>
-<p>Problem 2: Is public key encryption foolproof? Does it defend against all types of attacks?</p></section><section><span class="page-tag">Page 10</span><h2>Section — Page 10</h2><p>Here is a further explanation of how public key encryption works, using a type called RSA encryption. It relies on a number of mathematical concepts:</p>
+<p>Problem 2: Is public key encryption foolproof? Does it defend against all types of attacks?</p></section><section><span class="page-tag">Page 10</span><p>Here is a further explanation of how public key encryption works, using a type called RSA encryption. It relies on a number of mathematical concepts:</p>
 <ul><li>Prime numbers: Prime numbers are positive integers that are greater than 1, and</li></ul>
 <p>that are evenly divisible only by 1 and themselves. So, for example, 7 is prime since it has no divisors other than 1 and itself.</p>
 <p>However, 6 is composite (i.e., not prime) since it is also divisible by 2 and 3.</p>
@@ -125,7 +125,7 @@
 <p>is the largest integer that evenly divides both. For example, the greatest common divisor of 30 and 36 is 6, since 6 divides both, and no larger integer does.</p>
 <p>The greatest common divisor is often abbreviated as gcd. For example, gcd(10, 15) = 5.</p>
 <ul><li>Relative primeness: Two positive integers are said to be relatively prime if their</li></ul>
-<p>greatest common divisor is 1, i.e., if no positive integer greater than 1 divides both evenly. For example, 9 and 14 are relatively prime, but 10 and 28 are not since 2</p></section><section><span class="page-tag">Page 11</span><h2>Section — Page 11</h2><p>divides both.</p>
+<p>greatest common divisor is 1, i.e., if no positive integer greater than 1 divides both evenly. For example, 9 and 14 are relatively prime, but 10 and 28 are not since 2 divides both.</p></section><section><span class="page-tag">Page 11</span>
 <ul><li>Modular arithmetic: The process below uses modular arithmetic, that is, the remain-</li></ul>
 <p>der operator. Specifically, a mod b is the remainder when you divide the integer a by the integer b.</p>
 <p>For example 22 mod 10 is 2.</p>
@@ -133,12 +133,12 @@
 <p>Here is an example. It is not important to follow all the details and arithmetic in the example.</p>
 <p>But you should get a feeling for the amount of computation involved, and how the mathematical items mentioned above play a role. This example illustrates the underlying mathematics; but in practice these steps are actually done by computer.</p>
 <p>So this is an illustrative example rather than what people actually do when using public key cryptography.</p>
-<ul><li>To generate a public/private key pair I take any two relatively large primes p and q</li></ul></section><section><span class="page-tag">Page 12</span><h2>Section — Page 12</h2><p>(we’ll use 1063 and 8501 for this example, although primes actually used are much larger) and multiply them together to get n = pq: 9036563. 130 CHAPTER 7.</p>
+<ul><li>To generate a public/private key pair I take any two relatively large primes p and q</li></ul></section><section><span class="page-tag">Page 12</span><p>(we’ll use 1063 and 8501 for this example, although primes actually used are much larger) and multiply them together to get n = pq: 9036563. 130 CHAPTER 7.</p>
 <p>COMPUTER SECURITY</p>
 <ul><li>I next take any number e with the property that gcd(e,(p − 1)(q − 1)) = 1 (e.g.,</li></ul>
 <p>e = 43 works since gcd(43,(1063 − 1) × (8501 − 1)) = 1).</p></section>
-    <a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Introduction%20to%20cryptography.pdf" target="_blank" rel="noopener">Download Original PDF</a>
-    <p class="meta">Continuous article format · Personal names and signatures omitted.</p>
-  </article>
+<a class="btn" href="https://eduhubnotes.com/pdfs/computer-science/Introduction%20to%20cryptography.pdf" rel="noopener" target="_blank">Download Original PDF</a>
+<p class="meta">Continuous article format · Personal names and signatures omitted.</p>
+</article>
 </div>
 </body></html>
